@@ -1,0 +1,51 @@
+{{- if .Values.ollama.enabled }}
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: ollama-pull-model
+  namespace: {{ include "infex.namespace" . }}
+  labels:
+    app: ollama-pull
+    {{- include "infex.labels" . | nindent 4 }}
+  annotations:
+    "helm.sh/hook": post-install,post-upgrade
+    "helm.sh/hook-weight": "5"
+    "helm.sh/hook-delete-policy": before-hook-creation
+spec:
+  backoffLimit: 5
+  template:
+    metadata:
+      labels:
+        app: ollama-pull
+    spec:
+      {{- with .Values.ollama.nodeSelector }}
+      nodeSelector:
+        {{- toYaml . | nindent 8 }}
+      {{- end }}
+      {{- with .Values.ollama.tolerations }}
+      tolerations:
+        {{- toYaml . | nindent 8 }}
+      {{- end }}
+      restartPolicy: OnFailure
+      containers:
+        - name: pull-model
+          image: {{ .Values.ollama.image }}
+          command:
+            - sh
+            - -c
+            - |
+              echo "Waiting for Ollama to start..."
+              until wget -qO- http://ollama:{{ .Values.ollama.port }}/ > /dev/null 2>&1; do
+                sleep 5
+              done
+              echo "Pulling model {{ .Values.ollama.model }}..."
+              OLLAMA_HOST=http://ollama:{{ .Values.ollama.port }} ollama pull {{ .Values.ollama.model }}
+              echo "Model pulled successfully"
+          resources:
+            requests:
+              cpu: 100m
+              memory: 128Mi
+            limits:
+              cpu: 500m
+              memory: 256Mi
+{{- end }}

@@ -1,0 +1,42 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: infex-config
+  namespace: infex
+data:
+  # API Configuration
+  API_PORT: "4000"
+  APP_URL: "https://rag.chorus-ai.co"
+  BETTER_AUTH_URL: "https://api-rag.chorus-ai.co"
+  
+  # Database Configuration
+  DATABASE_URL: "postgresql://postgres:postgres@postgres-primary:5432/infex?sslmode=disable"
+  DATABASE_READ_URL: "postgresql://postgres:postgres@postgres-replica:5432/infex?sslmode=disable"
+  
+  # Redis Configuration
+  REDIS_URL: "redis://redis-cluster:6379"
+  
+  # Qdrant Configuration
+  QDRANT_URL: "http://qdrant-cluster:6333"
+  
+  # Ollama Configuration
+  OLLAMA_URL: "http://ollama:11434"
+  EMBEDDING_PROVIDER: "ollama"
+  OLLAMA_MODEL: "nomic-embed-text-v2-moe"
+  
+  # OpenRouter Configuration (override in secrets)
+  OPENROUTER_MODEL: "openai/gpt-oss-120b:free"
+  
+  # Upload Configuration
+  UPLOADS_DIR: "/app/uploads"
+  S3_ENDPOINT: "http://minio:9000"
+  S3_BUCKET: "infex-uploads"
+  
+  # Performance Tuning
+  NODE_ENV: "production"
+  LOG_LEVEL: "info"
+  
+  # Queue Configuration
+  QUEUE_CONCURRENCY: "10"
+  QUEUE_RATE_LIMIT_MAX: "100"
+  QUEUE_RATE_LIMIT_DURATION: "60000"

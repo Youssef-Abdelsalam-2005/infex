@@ -1,0 +1,16 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: infex-app
+  namespace: {{ include "infex.namespace" . }}
+  labels:
+    app: infex-app
+    {{- include "infex.labels" . | nindent 4 }}
+spec:
+  type: ClusterIP
+  ports:
+    - port: {{ .Values.app.port }}
+      targetPort: {{ .Values.app.port }}
+      name: http
+  selector:
+    app: infex-app

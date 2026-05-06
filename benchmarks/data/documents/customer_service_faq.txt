@@ -1,0 +1,139 @@
+CUSTOMER SERVICE FAQ - COMPLETE GUIDE FOR SUPPORT AGENTS
+
+=== GENERAL POLICIES ===
+
+Q: What are your business hours?
+A: We're available Monday-Friday, 9 AM to 6 PM EST. Weekend support is available 10 AM to 4 PM EST. We're closed on major US holidays. For urgent issues outside business hours, customers can submit tickets through our portal.
+
+Q: How long does shipping take?
+A: Standard shipping takes 5-7 business days within the continental US. Express shipping (2-3 days) is available for $15 additional. International orders take 10-14 business days. Orders placed on weekends are processed Monday morning.
+
+Q: What's your return policy?
+A: We offer 30-day returns for unopened items in original packaging. Used items can be returned within 14 days if in resalable condition. Refunds are processed within 5-7 business days. Return shipping must be paid by customer unless it's our error.
+
+Q: Do you offer warranty on products?
+A: All products come with a 1-year manufacturer's warranty covering defects. The warranty does NOT cover damage from misuse, accidents, water damage, or unauthorized repairs. Extended 2-year and 3-year warranties are available for $20 and $35 respectively.
+
+=== BILLING & PAYMENT ===
+
+Q: What payment methods do you accept?
+A: We accept all major credit cards (Visa, Mastercard, American Express, Discover), PayPal, Apple Pay, Google Pay, and bank transfers for orders over $500. We do NOT accept checks or money orders.
+
+Q: Why was I charged twice?
+A: Double charges are usually authorization holds that take 3-5 days to clear. Check your bank account - one charge should disappear. If both charges remain after 7 days, contact our billing team immediately with your order number and transaction IDs.
+
+Q: Can I change my billing address after placing an order?
+A: If the order hasn't shipped yet, yes. Contact us within 2 hours of purchase. Once shipped, we cannot change the address, but you can refuse delivery and we'll reship to the correct address (customer pays return shipping). Check "Order Status" in your account for shipping status.
+
+Q: Do you offer payment plans?
+A: For orders over $500, we partner with Affirm for 3, 6, and 12-month payment plans. You can apply during checkout. There's no interest if paid on time. Other payment plans are not available.
+
+Q: Is there a minimum order amount?
+A: No minimum order amount. However, orders under $25 may have higher proportional shipping costs. Free shipping on orders $100+ (some exclusions apply for oversized items).
+
+=== PRODUCT-SPECIFIC ISSUES ===
+
+Q: My product arrived damaged. What should I do?
+A: DO NOT OPEN IT. Take photos of the exterior packaging showing damage. Contact us within 24 hours with photos and your order number. We'll send a replacement immediately and provide a prepaid return label. If you've already opened it, we can still help - provide photos of the damage inside.
+
+Q: The product doesn't work/is defective. What's your process?
+A: First, try these basic troubleshooting steps: 1) Check all connections, 2) Restart the device, 3) Check for firmware updates. If still not working, contact us with your order number. We'll either send a replacement or issue a refund, your choice. No RMA number needed for the first replacement.
+
+Q: Do you have product recalls?
+A: Check our website's Recalls page or your email (we notify customers of recalls). If your product is recalled, contact us immediately. We'll send a replacement free of charge with a prepaid return label. Do not use recalled products.
+
+Q: Can I upgrade my product to a newer model?
+A: We offer trade-in credits (20-40% of original purchase price) toward newer models. Ship the old unit to us using a prepaid label. Credit is applied once we receive and verify condition. This takes 10-14 days total.
+
+Q: Where can I find the serial number for warranty registration?
+A: Serial numbers are on the back/bottom of most products, often on a white sticker. For devices, also check Settings > About > Serial Number. Registration is optional but recommended for warranty coverage verification.
+
+=== ACCOUNT & LOGIN ===
+
+Q: I forgot my password. How do I reset it?
+A: Go to the login page and click "Forgot Password". Enter your email. You'll receive a reset link within 2 minutes. The link expires in 24 hours. If you don't see the email, check spam folder. If still not found, contact support with your order number.
+
+Q: I can't log into my account. What should I do?
+A: Try these: 1) Clear browser cookies, 2) Try a different browser, 3) Use incognito/private mode, 4) Try from a different device. If still stuck, contact us. We can temporarily unlock your account. We'll never ask for your password via email or chat.
+
+Q: How do I update my personal information?
+A: Log in to your account and go to Profile Settings. You can change name, email, phone, and address. Changes to email require verification. Changes to billing address apply to future orders only - it doesn't affect orders already placed.
+
+Q: Can I merge multiple accounts?
+A: Yes, we can merge accounts if both have the same email verification. Contact support with both account emails. This takes 24 hours. Merged account keeps the older account number for historical reference.
+
+=== SHIPPING & DELIVERY ===
+
+Q: Where's my order? How do I track it?
+A: Log into your account and go to "Orders" - you'll see tracking information there. You should also receive an email with a tracking link once it ships. Most carriers update tracking every 2-4 hours. Orders typically ship within 1-2 business days.
+
+Q: My tracking shows "out for delivery" but I'm not home. Can I reschedule?
+A: Yes! Most carriers (FedEx, UPS) allow you to reschedule on their website using the tracking number. You can also request delivery to a neighbor or hold at a local facility. Check your carrier's options - we can't intervene once it's with the carrier.
+
+Q: Can I change my delivery address after ordering?
+A: Only if the order hasn't left our warehouse yet (typically first 2 hours). Contact us immediately with your order number and new address. Once shipped, you'd need to refuse delivery and we'd reship to the correct address. Fastest option: refuse and reship.
+
+Q: Do you ship to PO boxes?
+A: Only for certain items. Check at checkout - it will warn you if your address is a PO box. Most physical products cannot go to PO boxes. Use a physical address instead. For UPS/FedEx deliveries, PO boxes don't work.
+
+Q: What if my package gets lost?
+A: If tracking shows "delivered" but you didn't receive it, file a claim with the carrier using the tracking number. We'll also investigate on our end. Once confirmed lost, we'll send a replacement free of charge (takes 7-10 days for claim process, then 5-7 days for replacement).
+
+=== TECHNICAL SUPPORT ===
+
+Q: How do I get technical support?
+A: Call 1-800-555-0123 (M-F 9-6 EST), email support@company.com, or use live chat on our website. Response times: Phone ~5 min, Chat ~2 min, Email ~24 hours. For complex issues, we may request remote access to diagnose.
+
+Q: Does your product work with [device/OS]?
+A: Check the product specifications on the website or in the manual. Most products work with Windows 10+, macOS 10.14+, iOS 12+, Android 8+. If unsure, contact support with your device details. We maintain a compatibility database.
+
+Q: How do I update firmware/software?
+A: Check Settings > About for an Update button, or visit our website's Support page for your product model. Download the latest version and follow the manual's update instructions. DO NOT disconnect power during updates or you may brick the device.
+
+Q: My software license expired. Can I renew it?
+A: Yes. Log into your account and go to Licenses. You can renew for 1, 3, or 5 years. Renewal pricing is cheaper than new licenses. If you don't renew, the software will continue working but won't receive security updates.
+
+Q: Do you offer remote support?
+A: Yes, for technical issues. An agent will send you a secure link to share your screen. This helps us troubleshoot faster. We can only see what you allow and it's fully encrypted. Remote sessions are logged for security.
+
+=== SPECIAL REQUESTS & EXCEPTIONS ===
+
+Q: Can I get a discount for buying in bulk?
+A: Yes! Bulk pricing available for 10+ units. Email bulk@company.com with quantity and product details. We typically offer 10-20% discounts depending on volume. Minimum order $1,000 may apply.
+
+Q: Do you offer educator or non-profit discounts?
+A: Yes! Educators and non-profits get 15% off with verification. Non-profits need 501(c)(3) documentation. Educators need a valid school email. Discounts don't stack with other offers. Apply at education.discount@company.com
+
+Q: Can I get a refund if the price dropped?
+A: Price drops within 14 days of purchase: we'll refund the difference. After 14 days, we cannot match prices. Best practice: sign up for price alerts on products you're interested in.
+
+Q: Do you price match competitors?
+A: Yes, we match prices from authorized retailers (not third-party marketplaces). Price match applies to the same model and condition. Submit a request with proof (screenshot + link) within 7 days of purchase.
+
+Q: What if I received someone else's order?
+A: Contact us immediately with the order number you received and the name/address on the package. We'll investigate and send you the correct order. Usually resolves within 48 hours. Do not open someone else's package if possible.
+
+Q: Do you offer gift cards?
+A: Yes! Gift cards available in $25, $50, and $100 denominations (also custom amounts). Purchasable online, valid for 3 years. Digital delivery via email is instant. No expiration on balances; no restocking fees.
+
+=== ESCALATION & COMPLAINTS ===
+
+Q: I want to speak to a manager/supervisor.
+A: We have a manager on call 9-6 EST M-F. Tell the agent "I'd like to request manager review" - they'll document your issue and a manager will call within 2 hours. For written escalations, email executive@company.com with "ESCALATION" in subject.
+
+Q: Where can I leave a review or file a complaint?
+A: Reviews on our website (Reviews tab after purchase) or third-party sites (Trustpilot, Google). Complaints should go to support@company.com or customer.relations@company.com. We take all feedback seriously and investigate formal complaints within 48 hours.
+
+Q: What if I'm still not satisfied after resolution attempts?
+A: We offer a satisfaction guarantee. If truly unsatisfied after we've tried to fix it, contact our customer relations team. They have authority to offer additional refunds, credits, or replacements beyond standard policy. Provide order number and detailed explanation of the issue.
+
+=== EMERGENCY & URGENT ISSUES ===
+
+Q: What's the process for urgent issues?
+A: Call 1-800-555-0123 and say "URGENT" - you'll be priority routed. For safety/health issues with products, we have a 24/7 emergency line: 1-800-555-0124. For billing fraud, call 1-800-555-0125. Have your order number ready.
+
+Q: My product is defective/dangerous. What should I do immediately?
+A: STOP using the product. Call 1-800-555-0124 immediately. Do not attempt to repair it. Take photos and store in a safe place. We'll arrange immediate replacement or refund. Safety issues are our top priority.
+
+Q: My account was compromised/fraudulent charges appeared.
+A: Call 1-800-555-0125 immediately. We'll freeze your account, investigate charges, and issue refunds if fraudulent. Change your password. Enable two-factor authentication (Account Settings > Security). Fraud cases are resolved within 10 business days.

@@ -1,0 +1,241 @@
+BANKING & FINANCIAL SERVICES
+
+=== ACCOUNT TYPES & FEATURES ===
+
+CHECKING ACCOUNTS
+- Features: Debit card, unlimited transactions, check writing, direct deposit, mobile app
+- Interest: Usually 0% APY (interest-bearing options available with higher minimum balance)
+- Minimum balance: $500-$2,500 depending on tier
+- Monthly fee: $10-25 (waived if minimum balance maintained)
+- Best for: Daily banking, paycheck deposits, bill payments
+
+SAVINGS ACCOUNTS
+- Features: Interest-bearing, limited transactions (6 per month), mobile access, automatic transfers
+- Interest rate: Currently 4.5-5.0% APY (market dependent)
+- Minimum balance: $100-$1,000
+- Monthly fee: Usually $0-5
+- Best for: Emergency fund, goal-based savings (vacation, down payment)
+
+MONEY MARKET ACCOUNTS
+- Features: Higher interest rates, limited check writing (3-6 checks/month), debit card
+- Interest rate: 4.75-5.25% APY
+- Minimum balance: $2,500-$10,000
+- Monthly fee: $15-25
+- Best for: Large savings amounts (>$50,000)
+
+CREDIT CARDS
+- Types: Rewards (cash back, points, miles), travel, business, student, secured
+- Interest rates: 12-24% APR depending on credit score
+- Rewards: 1-5% cash back on categories
+- Annual fees: $0-500 depending on card
+- Credit limit: $500-$50,000+ based on creditworthiness
+
+HOME LOANS
+- Types: Fixed-rate (30/15 year), ARM (adjustable rate mortgage)
+- Rates: Currently 6-7% depending on credit/market
+- Down payment: 3-20%
+- Pre-approval needed before house shopping
+- Close in 30-45 days after offer
+
+AUTO LOANS
+- Terms: 36-84 months
+- Rates: 4-10% depending on credit score and down payment
+- Down payment: 10-20%
+- APR: Varies significantly by credit
+- Best rates: Customers with 750+ credit score
+
+=== OPENING ACCOUNTS ===
+
+CUSTOMER WANTS TO OPEN A CHECKING ACCOUNT
+
+Agent: "I can help you get set up with a checking account. Let me walk you through this"
+
+Step 1: Account type selection
+- "We have several checking options. Basic Checking is $12/month with no minimum balance"
+- "Premium Checking is $25/month but waives the fee if you keep $2,500"
+- "Which sounds better for you?"
+- Customer chooses
+
+Step 2: Personal information
+- "I'll need some information. Full name?"
+- "Date of birth?"
+- "Social security number?"
+- "Email address?"
+- "Phone number?"
+- "Current address?"
+
+Step 3: Funding & setup
+- "How would you like to fund the account? Direct transfer from another bank, cash at branch, or check deposit?"
+- "What's your initial deposit amount?"
+- "When can you come in, or would you like to do this online?"
+
+Step 4: Additional features
+- "Would you like a debit card? We can have it mailed in 7-10 business days"
+- "Want to set up direct deposit? I can walk you through that"
+- "Mobile banking is free - I'll send you download link"
+
+Step 5: Confirmation
+- "Your account is now active. Number is [XXXXX]. Your debit card arrives in 7 days"
+- "You're all set to start using it. Welcome!"
+
+CUSTOMER WANTS TO APPLY FOR CREDIT CARD
+
+Agent: "I can walk you through a credit card application. What type are you interested in?"
+
+Customer: "I don't know, what do you recommend?"
+
+Agent: "Let me ask a few questions. Do you fly a lot or take vacations?"
+Customer: "Yeah, a few times a year"
+
+Agent: "Travel card would be great - you earn 3 miles per dollar on flights and hotels. No annual fee for the first year. Or our cash back card earns 2% on everything flat. Most people prefer travel if they fly. Interest?"
+
+Customer: "Yeah, travel card sounds good"
+
+Agent: "Perfect. Now I'll need some information for the application:
+- Annual income?
+- Employment status?
+- Any other credit cards? How many?
+- Ever been late on payments?
+
+Then we'll do a credit check and you'll know immediately if you're approved. Ready?"
+
+[After collecting info]
+
+Agent: "Excellent news - you're approved! Your credit limit is $10,000. You'll get the card in 7-10 days. Anything else?"
+
+=== COMMON ACCOUNT QUESTIONS ===
+
+Q: "What's the current interest rate on savings?"
+A: "Our regular savings account is currently earning 4.5% APY. If you have $25,000+, our Premium Savings earns 5.0% APY. Would either work for you?"
+
+Q: "Why was I charged a fee if I maintained minimum balance?"
+A: "Let me check your account... I see the fee from [date]. [Check reason] Looks like your balance dipped below $2,500 on [date] - just for one day. We have a strict policy where balance must never go below minimum. But I can refund this one-time. Consider it a courtesy."
+
+Q: "Can you transfer money from my other bank?"
+A: "Yes, absolutely. We can do an external transfer. Is it from another major bank? [Answer] Perfect. I can set that up for you. Just give me your routing number and account number from the other bank and we can initiate a transfer. Takes 1-3 business days"
+
+Q: "What's your overdraft policy?"
+A: "If your account goes negative, we charge $35 overdraft fee per occurrence. You can opt into overdraft protection which pulls from your savings automatically for no fee. Want to enable that?"
+
+Q: "Do you offer ACH/wire transfers?"
+A: "Yes, we do both. ACH transfers take 1-3 business days, cost $1-5 per transfer. Wire transfers are instant but cost $20-30. What's your destination?"
+
+Q: "Can I set up automatic bill pay?"
+A: "Yes, we have free bill pay. You can pay any business or individual. Set it up in mobile app under 'Payments'. You can schedule it for any date"
+
+Q: "I need to dispute a charge on my debit card"
+A: "I can help with that. What transaction are you disputing? [Get details] I'm opening a dispute case immediately. We'll investigate and get back to you within 10 business days. In the meantime, I can credit your account temporarily"
+
+=== LOANS & FINANCING ===
+
+CUSTOMER ASKS ABOUT MORTGAGE
+
+Agent: "I can definitely help with home financing. A few questions first:
+- What price range are you looking at?
+- Is this your first home?
+- When do you plan to buy?
+- What's your down payment?"
+
+Customer: "Around $400,000, first time, within 6 months, 10% down"
+
+Agent: "Okay, so you'd need to borrow $360,000. Let me walk you through pre-approval:
+1. We check your credit (won't hurt your score)
+2. Verify income and assets
+3. Get you a pre-approval letter you can use when house hunting
+4. Rate lock (currently 6.5% for 30-year fixed)
+
+For $360,000 at 6.5% for 30 years, your monthly payment would be ~$2,280, plus property tax/insurance which varies by area.
+
+Want to apply?"
+
+CUSTOMER ASKS ABOUT AUTO LOAN
+
+Agent: "I can help with auto financing. Tell me:
+- What car are you looking to buy?
+- What price?
+- Down payment?
+- How long do you want the loan (36, 48, 60, 72 months)?"
+
+Customer: "Honda Civic, about $28,000, $5,000 down, 60 months"
+
+Agent: "So you'd borrow $23,000 over 60 months. Your credit score determines rate, but typically 5-8% depending on history. That would be $440-480/month. Acceptable?"
+
+Customer: "Yeah, that works"
+
+Agent: "I'll run your credit and get you a rate. Takes 5 minutes. Ready?"
+
+=== FRAUD & SECURITY ===
+
+CUSTOMER SAYS ACCOUNT WAS COMPROMISED
+
+Step 1: Immediate action
+- "I'm very sorry. Your security is our priority"
+- "I'm immediately freezing your account to prevent further unauthorized transactions"
+- "I'm also sending you a new debit card with rush shipping"
+
+Step 2: Review fraud
+- "Let me check for unauthorized transactions"
+- "I see these charges that don't look legitimate: [list]"
+- "Are these yours or unauthorized?"
+
+Step 3: Dispute charges
+- "I'm disputing these immediately. You won't be liable for unauthorized transactions"
+- "These credits are pending - should be back in account within 5-10 business days"
+- "I'm filing a fraud report with our security team"
+
+Step 4: Secure account
+- "Change your online banking password to something strong and unique"
+- "Enable multi-factor authentication in your account settings"
+- "Never share your PIN or password with anyone"
+- "If you see more suspicious activity, call immediately"
+
+CUSTOMER ASKS: "How do I know this is a secure banking call?"
+
+Answer: "That's a smart question. Here's how to verify:
+1. Hang up this call
+2. Call our official number on the back of your debit card (not a number I provide)
+3. Ask to speak with someone about your account
+4. We can verify it's you and continue from there
+
+This protects you from scammers impersonating banks. Always verify by calling the number on your card!"
+
+=== INVESTMENT SERVICES ===
+
+CUSTOMER ASKS ABOUT BROKERAGE ACCOUNT
+
+Agent: "We offer brokerage accounts where you can invest in stocks, bonds, mutual funds, ETFs. A few types:
+- Taxable account: Can withdraw anytime, pay taxes on gains
+- IRA (retirement): Contributions may be tax-deductible, grow tax-free, withdraw at 59.5+
+- 401k (through employer): Employer matching available, automatic payroll deduction
+
+What interests you?"
+
+Customer: "I have a 401k through work, but want taxable for other investing"
+
+Agent: "Perfect. We can set up a taxable brokerage account. Minimum $500. You get online trading platform, $0 commissions, research tools. Want to open one?"
+
+CUSTOMER ASKS: "What if the market crashes and I lose everything?"
+
+Answer: "Great question. Markets do fluctuate - over 10+ years they historically go up, but short term they can drop 20-30%. Key is diversification: mix stocks, bonds, mutual funds so one bad asset doesn't sink you. And don't panic sell when market drops. Long-term investors have always recovered. Want me to suggest a diversified portfolio based on your goals?"
+
+=== RED FLAGS - WHEN TO ESCALATE ===
+
+- Customer reporting large fraud (>$10,000)
+- Account taken over by criminal
+- Customer threatening to sue
+- International fraud
+- Unusual patterns suggesting account not secure
+- → "This requires our security specialist. Let me connect you"
+
+=== SAMPLE ACCOUNT OPENING ===
+
+Agent: "Welcome! I'm here to help you open an account today. What brings you in?"
+Customer: "I'm tired of my current bank, want to switch"
+Agent: "We'd love to have you. Let me ask a few questions to get you set up right:
+1. How much do you typically keep in checking vs savings?
+2. Do you need a credit card?
+3. Do you do much online banking?
+Customer: "Checking for bills, maybe $5k. No credit card, but yes to online"
+Agent: "Perfect. Our Basic Checking is $12/month with $0 minimum, or Premium is $25/month but waives the fee at $2,500 minimum. At $5k checking, Premium makes sense - the fee waives. Plus you get a higher savings rate and priority support. Sound good?"
+Customer: "Sure"
+Agent: "Great. Let me collect your info quickly and we'll get you funded..."

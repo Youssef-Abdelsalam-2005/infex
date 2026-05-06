@@ -1,0 +1,2629 @@
+{
+  "label": "new-ingestion-pipeline",
+  "timestamp": "2026-02-09T22:03:57.628982",
+  "total_queries": 50,
+  "summary": {
+    "k1": {
+      "precision": 0.92,
+      "recall": 0.76,
+      "f1": 0.8133333333333332
+    },
+    "k3": {
+      "precision": 0.4066666666666666,
+      "recall": 0.93,
+      "f1": 0.552
+    },
+    "k5": {
+      "precision": 0.252,
+      "recall": 0.95,
+      "f1": 0.39047619047619053
+    },
+    "k10": {
+      "precision": 0.128,
+      "recall": 0.96,
+      "f1": 0.22303030303030305
+    },
+    "latency": {
+      "mean_ms": 54.76673692008262,
+      "median_ms": 52.427503999751934,
+      "p95_ms": 65.87235899951338,
+      "min_ms": 48.37191000024177,
+      "max_ms": 103.54192700015119
+    }
+  },
+  "results": [
+    {
+      "query": "My battery drains too fast, what should I do?",
+      "k": 1,
+      "system": "Infex",
+      "latency_ms": 103.54192700015119,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    {
+      "query": "My battery drains too fast, what should I do?",
+      "k": 3,
+      "system": "Infex",
+      "latency_ms": 103.54192700015119,
+      "precision": 0.3333333333333333,
+      "recall": 1.0,
+      "f1": 0.5
+    },
+    {
+      "query": "My battery drains too fast, what should I do?",
+      "k": 5,
+      "system": "Infex",
+      "latency_ms": 103.54192700015119,
+      "precision": 0.2,
+      "recall": 1.0,
+      "f1": 0.33333333333333337
+    },
+    {
+      "query": "My battery drains too fast, what should I do?",
+      "k": 10,
+      "system": "Infex",
+      "latency_ms": 103.54192700015119,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f1": 0.18181818181818182
+    },
+    {
+      "query": "How do I return something I bought?",
+      "k": 1,
+      "system": "Infex",
+      "latency_ms": 63.080511999942246,
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1": 0.6666666666666666
+    },
+    {
+      "query": "How do I return something I bought?",
+      "k": 3,
+      "system": "Infex",
+      "latency_ms": 63.080511999942246,
+      "precision": 0.3333333333333333,
+      "recall": 0.5,
+      "f1": 0.4
+    },
+    {
+      "query": "How do I return something I bought?",
+      "k": 5,
+      "system": "Infex",
+      "latency_ms": 63.080511999942246,
+      "precision": 0.2,
+      "recall": 0.5,
+      "f1": 0.28571428571428575
+    },
+    {
+      "query": "How do I return something I bought?",
+      "k": 10,
+      "system": "Infex",
+      "latency_ms": 63.080511999942246,
+      "precision": 0.1,
+      "recall": 0.5,
+      "f1": 0.16666666666666669
+    },
+    {
+      "query": "I was charged twice on my credit card",
+      "k": 1,
+      "system": "Infex",
+      "latency_ms": 54.988697999760916,
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1": 0.6666666666666666
+    },
+    {
+      "query": "I was charged twice on my credit card",
+      "k": 3,
+      "system": "Infex",
+      "latency_ms": 54.988697999760916,
+      "precision": 0.6666666666666666,
+      "recall": 1.0,
+      "f1": 0.8
+    },
+    {
+      "query": "I was charged twice on my credit card",
+      "k": 5,
+      "system": "Infex",
+      "latency_ms": 54.988697999760916,
+      "precision": 0.4,
+      "recall": 1.0,
+      "f1": 0.5714285714285715
+    },
+    {
+      "query": "I was charged twice on my credit card",
+      "k": 10,
+      "system": "Infex",
+      "latency_ms": 54.988697999760916,
+      "precision": 0.2,
+      "recall": 1.0,
+      "f1": 0.33333333333333337
+    },
+    {
+      "query": "Where is my package? I ordered it last week",
+      "k": 1,
+      "system": "Infex",
+      "latency_ms": 56.205651999334805,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    {
+      "query": "Where is my package? I ordered it last week",
+      "k": 3,
+      "system": "Infex",
+      "latency_ms": 56.205651999334805,
+      "precision": 0.3333333333333333,
+      "recall": 1.0,
+      "f1": 0.5
+    },
+    {
+      "query": "Where is my package? I ordered it last week",
+      "k": 5,
+      "system": "Infex",
+      "latency_ms": 56.205651999334805,
+      "precision": 0.2,
+      "recall": 1.0,
+      "f1": 0.33333333333333337
+    },
+    {
+      "query": "Where is my package? I ordered it last week",
+      "k": 10,
+      "system": "Infex",
+      "latency_ms": 56.205651999334805,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f1": 0.18181818181818182
+    },
+    {
+      "query": "I need to schedule a doctor's appointment",
+      "k": 1,
+      "system": "Infex",
+      "latency_ms": 74.0964280003027,
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1": 0.6666666666666666
+    },
+    {
+      "query": "I need to schedule a doctor's appointment",
+      "k": 3,
+      "system": "Infex",
+      "latency_ms": 74.0964280003027,
+      "precision": 0.6666666666666666,
+      "recall": 1.0,
+      "f1": 0.8
+    },
+    {
+      "query": "I need to schedule a doctor's appointment",
+      "k": 5,
+      "system": "Infex",
+      "latency_ms": 74.0964280003027,
+      "precision": 0.4,
+      "recall": 1.0,
+      "f1": 0.5714285714285715
+    },
+    {
+      "query": "I need to schedule a doctor's appointment",
+      "k": 10,
+      "system": "Infex",
+      "latency_ms": 74.0964280003027,
+      "precision": 0.2,
+      "recall": 1.0,
+      "f1": 0.33333333333333337
+    },
+    {
+      "query": "What's the difference between the Pro and Standard model?",
+      "k": 1,
+      "system": "Infex",
+      "latency_ms": 65.23260200083314,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    {
+      "query": "What's the difference between the Pro and Standard model?",
+      "k": 3,
+      "system": "Infex",
+      "latency_ms": 65.23260200083314,
+      "precision": 0.3333333333333333,
+      "recall": 1.0,
+      "f1": 0.5
+    },
+    {
+      "query": "What's the difference between the Pro and Standard model?",
+      "k": 5,
+      "system": "Infex",
+      "latency_ms": 65.23260200083314,
+      "precision": 0.2,
+      "recall": 1.0,
+      "f1": 0.33333333333333337
+    },
+    {
+      "query": "What's the difference between the Pro and Standard model?",
+      "k": 10,
+      "system": "Infex",
+      "latency_ms": 65.23260200083314,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f1": 0.18181818181818182
+    },
+    {
+      "query": "My internet keeps disconnecting every few minutes",
+      "k": 1,
+      "system": "Infex",
+      "latency_ms": 52.427503999751934,
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1": 0.6666666666666666
+    },
+    {
+      "query": "My internet keeps disconnecting every few minutes",
+      "k": 3,
+      "system": "Infex",
+      "latency_ms": 52.427503999751934,
+      "precision": 0.6666666666666666,
+      "recall": 1.0,
+      "f1": 0.8
+    },
+    {
+      "query": "My internet keeps disconnecting every few minutes",
+      "k": 5,
+      "system": "Infex",
+      "latency_ms": 52.427503999751934,
+      "precision": 0.4,
+      "recall": 1.0,
+      "f1": 0.5714285714285715
+    },
+    {
+      "query": "My internet keeps disconnecting every few minutes",
+      "k": 10,
+      "system": "Infex",
+      "latency_ms": 52.427503999751934,
+      "precision": 0.2,
+      "recall": 1.0,
+      "f1": 0.33333333333333337
+    },
+    {
+      "query": "Can I change my hotel reservation to a different date?",
+      "k": 1,
+      "system": "Infex",
+      "latency_ms": 52.79303900078958,
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1": 0.6666666666666666
+    },
+    {
+      "query": "Can I change my hotel reservation to a different date?",
+      "k": 3,
+      "system": "Infex",
+      "latency_ms": 52.79303900078958,
+      "precision": 0.6666666666666666,
+      "recall": 1.0,
+      "f1": 0.8
+    },
+    {
+      "query": "Can I change my hotel reservation to a different date?",
+      "k": 5,
+      "system": "Infex",
+      "latency_ms": 52.79303900078958,
+      "precision": 0.4,
+      "recall": 1.0,
+      "f1": 0.5714285714285715
+    },
+    {
+      "query": "Can I change my hotel reservation to a different date?",
+      "k": 10,
+      "system": "Infex",
+      "latency_ms": 52.79303900078958,
+      "precision": 0.2,
+      "recall": 1.0,
+      "f1": 0.33333333333333337
+    },
+    {
+      "query": "How do I open a savings account?",
+      "k": 1,
+      "system": "Infex",
+      "latency_ms": 50.036687000101665,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    {
+      "query": "How do I open a savings account?",
+      "k": 3,
+      "system": "Infex",
+      "latency_ms": 50.036687000101665,
+      "precision": 0.3333333333333333,
+      "recall": 1.0,
+      "f1": 0.5
+    },
+    {
+      "query": "How do I open a savings account?",
+      "k": 5,
+      "system": "Infex",
+      "latency_ms": 50.036687000101665,
+      "precision": 0.2,
+      "recall": 1.0,
+      "f1": 0.33333333333333337
+    },
+    {
+      "query": "How do I open a savings account?",
+      "k": 10,
+      "system": "Infex",
+      "latency_ms": 50.036687000101665,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f1": 0.18181818181818182
+    },
+    {
+      "query": "My device won't turn on at all",
+      "k": 1,
+      "system": "Infex",
+      "latency_ms": 50.64212600063911,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    {
+      "query": "My device won't turn on at all",
+      "k": 3,
+      "system": "Infex",
+      "latency_ms": 50.64212600063911,
+      "precision": 0.3333333333333333,
+      "recall": 1.0,
+      "f1": 0.5
+    },
+    {
+      "query": "My device won't turn on at all",
+      "k": 5,
+      "system": "Infex",
+      "latency_ms": 50.64212600063911,
+      "precision": 0.2,
+      "recall": 1.0,
+      "f1": 0.33333333333333337
+    },
+    {
+      "query": "My device won't turn on at all",
+      "k": 10,
+      "system": "Infex",
+      "latency_ms": 50.64212600063911,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f1": 0.18181818181818182
+    },
+    {
+      "query": "Is my prescription covered by insurance?",
+      "k": 1,
+      "system": "Infex",
+      "latency_ms": 49.38038000000233,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    {
+      "query": "Is my prescription covered by insurance?",
+      "k": 3,
+      "system": "Infex",
+      "latency_ms": 49.38038000000233,
+      "precision": 0.3333333333333333,
+      "recall": 1.0,
+      "f1": 0.5
+    },
+    {
+      "query": "Is my prescription covered by insurance?",
+      "k": 5,
+      "system": "Infex",
+      "latency_ms": 49.38038000000233,
+      "precision": 0.2,
+      "recall": 1.0,
+      "f1": 0.33333333333333337
+    },
+    {
+      "query": "Is my prescription covered by insurance?",
+      "k": 10,
+      "system": "Infex",
+      "latency_ms": 49.38038000000233,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f1": 0.18181818181818182
+    },
+    {
+      "query": "I want to cancel my subscription",
+      "k": 1,
+      "system": "Infex",
+      "latency_ms": 52.50725899986719,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    {
+      "query": "I want to cancel my subscription",
+      "k": 3,
+      "system": "Infex",
+      "latency_ms": 52.50725899986719,
+      "precision": 0.3333333333333333,
+      "recall": 1.0,
+      "f1": 0.5
+    },
+    {
+      "query": "I want to cancel my subscription",
+      "k": 5,
+      "system": "Infex",
+      "latency_ms": 52.50725899986719,
+      "precision": 0.2,
+      "recall": 1.0,
+      "f1": 0.33333333333333337
+    },
+    {
+      "query": "I want to cancel my subscription",
+      "k": 10,
+      "system": "Infex",
+      "latency_ms": 52.50725899986719,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f1": 0.18181818181818182
+    },
+    {
+      "query": "The package arrived but it's damaged",
+      "k": 1,
+      "system": "Infex",
+      "latency_ms": 49.81906600005459,
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1": 0.6666666666666666
+    },
+    {
+      "query": "The package arrived but it's damaged",
+      "k": 3,
+      "system": "Infex",
+      "latency_ms": 49.81906600005459,
+      "precision": 0.6666666666666666,
+      "recall": 1.0,
+      "f1": 0.8
+    },
+    {
+      "query": "The package arrived but it's damaged",
+      "k": 5,
+      "system": "Infex",
+      "latency_ms": 49.81906600005459,
+      "precision": 0.4,
+      "recall": 1.0,
+      "f1": 0.5714285714285715
+    },
+    {
+      "query": "The package arrived but it's damaged",
+      "k": 10,
+      "system": "Infex",
+      "latency_ms": 49.81906600005459,
+      "precision": 0.2,
+      "recall": 1.0,
+      "f1": 0.33333333333333337
+    },
+    {
+      "query": "Can you recommend a good restaurant nearby?",
+      "k": 1,
+      "system": "Infex",
+      "latency_ms": 55.73505699976522,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    {
+      "query": "Can you recommend a good restaurant nearby?",
+      "k": 3,
+      "system": "Infex",
+      "latency_ms": 55.73505699976522,
+      "precision": 0.3333333333333333,
+      "recall": 1.0,
+      "f1": 0.5
+    },
+    {
+      "query": "Can you recommend a good restaurant nearby?",
+      "k": 5,
+      "system": "Infex",
+      "latency_ms": 55.73505699976522,
+      "precision": 0.2,
+      "recall": 1.0,
+      "f1": 0.33333333333333337
+    },
+    {
+      "query": "Can you recommend a good restaurant nearby?",
+      "k": 10,
+      "system": "Infex",
+      "latency_ms": 55.73505699976522,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f1": 0.18181818181818182
+    },
+    {
+      "query": "I need to add a line to my family phone plan",
+      "k": 1,
+      "system": "Infex",
+      "latency_ms": 52.95926700000564,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    {
+      "query": "I need to add a line to my family phone plan",
+      "k": 3,
+      "system": "Infex",
+      "latency_ms": 52.95926700000564,
+      "precision": 0.3333333333333333,
+      "recall": 1.0,
+      "f1": 0.5
+    },
+    {
+      "query": "I need to add a line to my family phone plan",
+      "k": 5,
+      "system": "Infex",
+      "latency_ms": 52.95926700000564,
+      "precision": 0.2,
+      "recall": 1.0,
+      "f1": 0.33333333333333337
+    },
+    {
+      "query": "I need to add a line to my family phone plan",
+      "k": 10,
+      "system": "Infex",
+      "latency_ms": 52.95926700000564,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f1": 0.18181818181818182
+    },
+    {
+      "query": "What's your return policy for electronics?",
+      "k": 1,
+      "system": "Infex",
+      "latency_ms": 49.2412459998377,
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1": 0.6666666666666666
+    },
+    {
+      "query": "What's your return policy for electronics?",
+      "k": 3,
+      "system": "Infex",
+      "latency_ms": 49.2412459998377,
+      "precision": 0.3333333333333333,
+      "recall": 0.5,
+      "f1": 0.4
+    },
+    {
+      "query": "What's your return policy for electronics?",
+      "k": 5,
+      "system": "Infex",
+      "latency_ms": 49.2412459998377,
+      "precision": 0.2,
+      "recall": 0.5,
+      "f1": 0.28571428571428575
+    },
+    {
+      "query": "What's your return policy for electronics?",
+      "k": 10,
+      "system": "Infex",
+      "latency_ms": 49.2412459998377,
+      "precision": 0.1,
+      "recall": 0.5,
+      "f1": 0.16666666666666669
+    },
+    {
+      "query": "I forgot my password and can't log in",
+      "k": 1,
+      "system": "Infex",
+      "latency_ms": 49.93752000063978,
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1": 0.6666666666666666
+    },
+    {
+      "query": "I forgot my password and can't log in",
+      "k": 3,
+      "system": "Infex",
+      "latency_ms": 49.93752000063978,
+      "precision": 0.6666666666666666,
+      "recall": 1.0,
+      "f1": 0.8
+    },
+    {
+      "query": "I forgot my password and can't log in",
+      "k": 5,
+      "system": "Infex",
+      "latency_ms": 49.93752000063978,
+      "precision": 0.4,
+      "recall": 1.0,
+      "f1": 0.5714285714285715
+    },
+    {
+      "query": "I forgot my password and can't log in",
+      "k": 10,
+      "system": "Infex",
+      "latency_ms": 49.93752000063978,
+      "precision": 0.2,
+      "recall": 1.0,
+      "f1": 0.33333333333333337
+    },
+    {
+      "query": "How much will my monthly payment be for a car loan?",
+      "k": 1,
+      "system": "Infex",
+      "latency_ms": 51.03072300062195,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    {
+      "query": "How much will my monthly payment be for a car loan?",
+      "k": 3,
+      "system": "Infex",
+      "latency_ms": 51.03072300062195,
+      "precision": 0.3333333333333333,
+      "recall": 1.0,
+      "f1": 0.5
+    },
+    {
+      "query": "How much will my monthly payment be for a car loan?",
+      "k": 5,
+      "system": "Infex",
+      "latency_ms": 51.03072300062195,
+      "precision": 0.2,
+      "recall": 1.0,
+      "f1": 0.33333333333333337
+    },
+    {
+      "query": "How much will my monthly payment be for a car loan?",
+      "k": 10,
+      "system": "Infex",
+      "latency_ms": 51.03072300062195,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f1": 0.18181818181818182
+    },
+    {
+      "query": "My camera is taking blurry photos",
+      "k": 1,
+      "system": "Infex",
+      "latency_ms": 50.84581299979618,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    {
+      "query": "My camera is taking blurry photos",
+      "k": 3,
+      "system": "Infex",
+      "latency_ms": 50.84581299979618,
+      "precision": 0.3333333333333333,
+      "recall": 1.0,
+      "f1": 0.5
+    },
+    {
+      "query": "My camera is taking blurry photos",
+      "k": 5,
+      "system": "Infex",
+      "latency_ms": 50.84581299979618,
+      "precision": 0.2,
+      "recall": 1.0,
+      "f1": 0.33333333333333337
+    },
+    {
+      "query": "My camera is taking blurry photos",
+      "k": 10,
+      "system": "Infex",
+      "latency_ms": 50.84581299979618,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f1": 0.18181818181818182
+    },
+    {
+      "query": "I need a referral to see a specialist",
+      "k": 1,
+      "system": "Infex",
+      "latency_ms": 52.36503299965989,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    {
+      "query": "I need a referral to see a specialist",
+      "k": 3,
+      "system": "Infex",
+      "latency_ms": 52.36503299965989,
+      "precision": 0.3333333333333333,
+      "recall": 1.0,
+      "f1": 0.5
+    },
+    {
+      "query": "I need a referral to see a specialist",
+      "k": 5,
+      "system": "Infex",
+      "latency_ms": 52.36503299965989,
+      "precision": 0.2,
+      "recall": 1.0,
+      "f1": 0.33333333333333337
+    },
+    {
+      "query": "I need a referral to see a specialist",
+      "k": 10,
+      "system": "Infex",
+      "latency_ms": 52.36503299965989,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f1": 0.18181818181818182
+    },
+    {
+      "query": "Can I get a discount if I pay annually?",
+      "k": 1,
+      "system": "Infex",
+      "latency_ms": 51.82629900082247,
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1": 0.6666666666666666
+    },
+    {
+      "query": "Can I get a discount if I pay annually?",
+      "k": 3,
+      "system": "Infex",
+      "latency_ms": 51.82629900082247,
+      "precision": 0.3333333333333333,
+      "recall": 0.5,
+      "f1": 0.4
+    },
+    {
+      "query": "Can I get a discount if I pay annually?",
+      "k": 5,
+      "system": "Infex",
+      "latency_ms": 51.82629900082247,
+      "precision": 0.2,
+      "recall": 0.5,
+      "f1": 0.28571428571428575
+    },
+    {
+      "query": "Can I get a discount if I pay annually?",
+      "k": 10,
+      "system": "Infex",
+      "latency_ms": 51.82629900082247,
+      "precision": 0.2,
+      "recall": 1.0,
+      "f1": 0.33333333333333337
+    },
+    {
+      "query": "My screen keeps flickering",
+      "k": 1,
+      "system": "Infex",
+      "latency_ms": 49.97790800007351,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    {
+      "query": "My screen keeps flickering",
+      "k": 3,
+      "system": "Infex",
+      "latency_ms": 49.97790800007351,
+      "precision": 0.3333333333333333,
+      "recall": 1.0,
+      "f1": 0.5
+    },
+    {
+      "query": "My screen keeps flickering",
+      "k": 5,
+      "system": "Infex",
+      "latency_ms": 49.97790800007351,
+      "precision": 0.2,
+      "recall": 1.0,
+      "f1": 0.33333333333333337
+    },
+    {
+      "query": "My screen keeps flickering",
+      "k": 10,
+      "system": "Infex",
+      "latency_ms": 49.97790800007351,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f1": 0.18181818181818182
+    },
+    {
+      "query": "I want to book a room for my anniversary",
+      "k": 1,
+      "system": "Infex",
+      "latency_ms": 50.53301699990698,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    {
+      "query": "I want to book a room for my anniversary",
+      "k": 3,
+      "system": "Infex",
+      "latency_ms": 50.53301699990698,
+      "precision": 0.3333333333333333,
+      "recall": 1.0,
+      "f1": 0.5
+    },
+    {
+      "query": "I want to book a room for my anniversary",
+      "k": 5,
+      "system": "Infex",
+      "latency_ms": 50.53301699990698,
+      "precision": 0.2,
+      "recall": 1.0,
+      "f1": 0.33333333333333337
+    },
+    {
+      "query": "I want to book a room for my anniversary",
+      "k": 10,
+      "system": "Infex",
+      "latency_ms": 50.53301699990698,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f1": 0.18181818181818182
+    },
+    {
+      "query": "Why is my medication so expensive?",
+      "k": 1,
+      "system": "Infex",
+      "latency_ms": 50.24722500002099,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    {
+      "query": "Why is my medication so expensive?",
+      "k": 3,
+      "system": "Infex",
+      "latency_ms": 50.24722500002099,
+      "precision": 0.3333333333333333,
+      "recall": 1.0,
+      "f1": 0.5
+    },
+    {
+      "query": "Why is my medication so expensive?",
+      "k": 5,
+      "system": "Infex",
+      "latency_ms": 50.24722500002099,
+      "precision": 0.2,
+      "recall": 1.0,
+      "f1": 0.33333333333333337
+    },
+    {
+      "query": "Why is my medication so expensive?",
+      "k": 10,
+      "system": "Infex",
+      "latency_ms": 50.24722500002099,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f1": 0.18181818181818182
+    },
+    {
+      "query": "I think someone hacked my account",
+      "k": 1,
+      "system": "Infex",
+      "latency_ms": 51.990725999530696,
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1": 0.6666666666666666
+    },
+    {
+      "query": "I think someone hacked my account",
+      "k": 3,
+      "system": "Infex",
+      "latency_ms": 51.990725999530696,
+      "precision": 0.6666666666666666,
+      "recall": 1.0,
+      "f1": 0.8
+    },
+    {
+      "query": "I think someone hacked my account",
+      "k": 5,
+      "system": "Infex",
+      "latency_ms": 51.990725999530696,
+      "precision": 0.4,
+      "recall": 1.0,
+      "f1": 0.5714285714285715
+    },
+    {
+      "query": "I think someone hacked my account",
+      "k": 10,
+      "system": "Infex",
+      "latency_ms": 51.990725999530696,
+      "precision": 0.2,
+      "recall": 1.0,
+      "f1": 0.33333333333333337
+    },
+    {
+      "query": "What time is checkout?",
+      "k": 1,
+      "system": "Infex",
+      "latency_ms": 53.00321499998972,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    {
+      "query": "What time is checkout?",
+      "k": 3,
+      "system": "Infex",
+      "latency_ms": 53.00321499998972,
+      "precision": 0.3333333333333333,
+      "recall": 1.0,
+      "f1": 0.5
+    },
+    {
+      "query": "What time is checkout?",
+      "k": 5,
+      "system": "Infex",
+      "latency_ms": 53.00321499998972,
+      "precision": 0.2,
+      "recall": 1.0,
+      "f1": 0.33333333333333337
+    },
+    {
+      "query": "What time is checkout?",
+      "k": 10,
+      "system": "Infex",
+      "latency_ms": 53.00321499998972,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f1": 0.18181818181818182
+    },
+    {
+      "query": "I received the wrong item in my order",
+      "k": 1,
+      "system": "Infex",
+      "latency_ms": 56.30363199998101,
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1": 0.6666666666666666
+    },
+    {
+      "query": "I received the wrong item in my order",
+      "k": 3,
+      "system": "Infex",
+      "latency_ms": 56.30363199998101,
+      "precision": 0.6666666666666666,
+      "recall": 1.0,
+      "f1": 0.8
+    },
+    {
+      "query": "I received the wrong item in my order",
+      "k": 5,
+      "system": "Infex",
+      "latency_ms": 56.30363199998101,
+      "precision": 0.4,
+      "recall": 1.0,
+      "f1": 0.5714285714285715
+    },
+    {
+      "query": "I received the wrong item in my order",
+      "k": 10,
+      "system": "Infex",
+      "latency_ms": 56.30363199998101,
+      "precision": 0.2,
+      "recall": 1.0,
+      "f1": 0.33333333333333337
+    },
+    {
+      "query": "How do I transfer money to another bank?",
+      "k": 1,
+      "system": "Infex",
+      "latency_ms": 56.22975200003566,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    {
+      "query": "How do I transfer money to another bank?",
+      "k": 3,
+      "system": "Infex",
+      "latency_ms": 56.22975200003566,
+      "precision": 0.3333333333333333,
+      "recall": 1.0,
+      "f1": 0.5
+    },
+    {
+      "query": "How do I transfer money to another bank?",
+      "k": 5,
+      "system": "Infex",
+      "latency_ms": 56.22975200003566,
+      "precision": 0.2,
+      "recall": 1.0,
+      "f1": 0.33333333333333337
+    },
+    {
+      "query": "How do I transfer money to another bank?",
+      "k": 10,
+      "system": "Infex",
+      "latency_ms": 56.22975200003566,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f1": 0.18181818181818182
+    },
+    {
+      "query": "My phone keeps dropping calls",
+      "k": 1,
+      "system": "Infex",
+      "latency_ms": 54.44599000020389,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    {
+      "query": "My phone keeps dropping calls",
+      "k": 3,
+      "system": "Infex",
+      "latency_ms": 54.44599000020389,
+      "precision": 0.3333333333333333,
+      "recall": 1.0,
+      "f1": 0.5
+    },
+    {
+      "query": "My phone keeps dropping calls",
+      "k": 5,
+      "system": "Infex",
+      "latency_ms": 54.44599000020389,
+      "precision": 0.2,
+      "recall": 1.0,
+      "f1": 0.33333333333333337
+    },
+    {
+      "query": "My phone keeps dropping calls",
+      "k": 10,
+      "system": "Infex",
+      "latency_ms": 54.44599000020389,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f1": 0.18181818181818182
+    },
+    {
+      "query": "Can I exchange this for a different size?",
+      "k": 1,
+      "system": "Infex",
+      "latency_ms": 54.01159299981373,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    {
+      "query": "Can I exchange this for a different size?",
+      "k": 3,
+      "system": "Infex",
+      "latency_ms": 54.01159299981373,
+      "precision": 0.3333333333333333,
+      "recall": 1.0,
+      "f1": 0.5
+    },
+    {
+      "query": "Can I exchange this for a different size?",
+      "k": 5,
+      "system": "Infex",
+      "latency_ms": 54.01159299981373,
+      "precision": 0.2,
+      "recall": 1.0,
+      "f1": 0.33333333333333337
+    },
+    {
+      "query": "Can I exchange this for a different size?",
+      "k": 10,
+      "system": "Infex",
+      "latency_ms": 54.01159299981373,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f1": 0.18181818181818182
+    },
+    {
+      "query": "I have chest pain and difficulty breathing",
+      "k": 1,
+      "system": "Infex",
+      "latency_ms": 53.527529000348295,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    {
+      "query": "I have chest pain and difficulty breathing",
+      "k": 3,
+      "system": "Infex",
+      "latency_ms": 53.527529000348295,
+      "precision": 0.3333333333333333,
+      "recall": 1.0,
+      "f1": 0.5
+    },
+    {
+      "query": "I have chest pain and difficulty breathing",
+      "k": 5,
+      "system": "Infex",
+      "latency_ms": 53.527529000348295,
+      "precision": 0.2,
+      "recall": 1.0,
+      "f1": 0.33333333333333337
+    },
+    {
+      "query": "I have chest pain and difficulty breathing",
+      "k": 10,
+      "system": "Infex",
+      "latency_ms": 53.527529000348295,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f1": 0.18181818181818182
+    },
+    {
+      "query": "What's the warranty on this product?",
+      "k": 1,
+      "system": "Infex",
+      "latency_ms": 50.620383999557816,
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1": 0.6666666666666666
+    },
+    {
+      "query": "What's the warranty on this product?",
+      "k": 3,
+      "system": "Infex",
+      "latency_ms": 50.620383999557816,
+      "precision": 0.6666666666666666,
+      "recall": 1.0,
+      "f1": 0.8
+    },
+    {
+      "query": "What's the warranty on this product?",
+      "k": 5,
+      "system": "Infex",
+      "latency_ms": 50.620383999557816,
+      "precision": 0.4,
+      "recall": 1.0,
+      "f1": 0.5714285714285715
+    },
+    {
+      "query": "What's the warranty on this product?",
+      "k": 10,
+      "system": "Infex",
+      "latency_ms": 50.620383999557816,
+      "precision": 0.2,
+      "recall": 1.0,
+      "f1": 0.33333333333333337
+    },
+    {
+      "query": "I need to reschedule my haircut appointment",
+      "k": 1,
+      "system": "Infex",
+      "latency_ms": 50.3166919997966,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    {
+      "query": "I need to reschedule my haircut appointment",
+      "k": 3,
+      "system": "Infex",
+      "latency_ms": 50.3166919997966,
+      "precision": 0.3333333333333333,
+      "recall": 1.0,
+      "f1": 0.5
+    },
+    {
+      "query": "I need to reschedule my haircut appointment",
+      "k": 5,
+      "system": "Infex",
+      "latency_ms": 50.3166919997966,
+      "precision": 0.2,
+      "recall": 1.0,
+      "f1": 0.33333333333333337
+    },
+    {
+      "query": "I need to reschedule my haircut appointment",
+      "k": 10,
+      "system": "Infex",
+      "latency_ms": 50.3166919997966,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f1": 0.18181818181818182
+    },
+    {
+      "query": "Why is my bill higher than usual this month?",
+      "k": 1,
+      "system": "Infex",
+      "latency_ms": 53.1484269995417,
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1": 0.6666666666666666
+    },
+    {
+      "query": "Why is my bill higher than usual this month?",
+      "k": 3,
+      "system": "Infex",
+      "latency_ms": 53.1484269995417,
+      "precision": 0.6666666666666666,
+      "recall": 1.0,
+      "f1": 0.8
+    },
+    {
+      "query": "Why is my bill higher than usual this month?",
+      "k": 5,
+      "system": "Infex",
+      "latency_ms": 53.1484269995417,
+      "precision": 0.4,
+      "recall": 1.0,
+      "f1": 0.5714285714285715
+    },
+    {
+      "query": "Why is my bill higher than usual this month?",
+      "k": 10,
+      "system": "Infex",
+      "latency_ms": 53.1484269995417,
+      "precision": 0.2,
+      "recall": 1.0,
+      "f1": 0.33333333333333337
+    },
+    {
+      "query": "Do you have any payment plan options?",
+      "k": 1,
+      "system": "Infex",
+      "latency_ms": 48.37191000024177,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    {
+      "query": "Do you have any payment plan options?",
+      "k": 3,
+      "system": "Infex",
+      "latency_ms": 48.37191000024177,
+      "precision": 0.3333333333333333,
+      "recall": 0.5,
+      "f1": 0.4
+    },
+    {
+      "query": "Do you have any payment plan options?",
+      "k": 5,
+      "system": "Infex",
+      "latency_ms": 48.37191000024177,
+      "precision": 0.2,
+      "recall": 0.5,
+      "f1": 0.28571428571428575
+    },
+    {
+      "query": "Do you have any payment plan options?",
+      "k": 10,
+      "system": "Infex",
+      "latency_ms": 48.37191000024177,
+      "precision": 0.1,
+      "recall": 0.5,
+      "f1": 0.16666666666666669
+    },
+    {
+      "query": "The app keeps crashing on my phone",
+      "k": 1,
+      "system": "Infex",
+      "latency_ms": 62.75914600064425,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    {
+      "query": "The app keeps crashing on my phone",
+      "k": 3,
+      "system": "Infex",
+      "latency_ms": 62.75914600064425,
+      "precision": 0.3333333333333333,
+      "recall": 1.0,
+      "f1": 0.5
+    },
+    {
+      "query": "The app keeps crashing on my phone",
+      "k": 5,
+      "system": "Infex",
+      "latency_ms": 62.75914600064425,
+      "precision": 0.2,
+      "recall": 1.0,
+      "f1": 0.33333333333333337
+    },
+    {
+      "query": "The app keeps crashing on my phone",
+      "k": 10,
+      "system": "Infex",
+      "latency_ms": 62.75914600064425,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f1": 0.18181818181818182
+    },
+    {
+      "query": "I want to upgrade my internet speed",
+      "k": 1,
+      "system": "Infex",
+      "latency_ms": 51.40891399969405,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    {
+      "query": "I want to upgrade my internet speed",
+      "k": 3,
+      "system": "Infex",
+      "latency_ms": 51.40891399969405,
+      "precision": 0.3333333333333333,
+      "recall": 1.0,
+      "f1": 0.5
+    },
+    {
+      "query": "I want to upgrade my internet speed",
+      "k": 5,
+      "system": "Infex",
+      "latency_ms": 51.40891399969405,
+      "precision": 0.2,
+      "recall": 1.0,
+      "f1": 0.33333333333333337
+    },
+    {
+      "query": "I want to upgrade my internet speed",
+      "k": 10,
+      "system": "Infex",
+      "latency_ms": 51.40891399969405,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f1": 0.18181818181818182
+    },
+    {
+      "query": "Can I keep my phone number if I switch carriers?",
+      "k": 1,
+      "system": "Infex",
+      "latency_ms": 51.87792400010949,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    {
+      "query": "Can I keep my phone number if I switch carriers?",
+      "k": 3,
+      "system": "Infex",
+      "latency_ms": 51.87792400010949,
+      "precision": 0.3333333333333333,
+      "recall": 1.0,
+      "f1": 0.5
+    },
+    {
+      "query": "Can I keep my phone number if I switch carriers?",
+      "k": 5,
+      "system": "Infex",
+      "latency_ms": 51.87792400010949,
+      "precision": 0.2,
+      "recall": 1.0,
+      "f1": 0.33333333333333337
+    },
+    {
+      "query": "Can I keep my phone number if I switch carriers?",
+      "k": 10,
+      "system": "Infex",
+      "latency_ms": 51.87792400010949,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f1": 0.18181818181818182
+    },
+    {
+      "query": "What's my deductible for this procedure?",
+      "k": 1,
+      "system": "Infex",
+      "latency_ms": 57.141000000228814,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    {
+      "query": "What's my deductible for this procedure?",
+      "k": 3,
+      "system": "Infex",
+      "latency_ms": 57.141000000228814,
+      "precision": 0.3333333333333333,
+      "recall": 1.0,
+      "f1": 0.5
+    },
+    {
+      "query": "What's my deductible for this procedure?",
+      "k": 5,
+      "system": "Infex",
+      "latency_ms": 57.141000000228814,
+      "precision": 0.2,
+      "recall": 1.0,
+      "f1": 0.33333333333333337
+    },
+    {
+      "query": "What's my deductible for this procedure?",
+      "k": 10,
+      "system": "Infex",
+      "latency_ms": 57.141000000228814,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f1": 0.18181818181818182
+    },
+    {
+      "query": "I accidentally deleted important files, can I recover them?",
+      "k": 1,
+      "system": "Infex",
+      "latency_ms": 60.223903999940376,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    {
+      "query": "I accidentally deleted important files, can I recover them?",
+      "k": 3,
+      "system": "Infex",
+      "latency_ms": 60.223903999940376,
+      "precision": 0.3333333333333333,
+      "recall": 1.0,
+      "f1": 0.5
+    },
+    {
+      "query": "I accidentally deleted important files, can I recover them?",
+      "k": 5,
+      "system": "Infex",
+      "latency_ms": 60.223903999940376,
+      "precision": 0.2,
+      "recall": 1.0,
+      "f1": 0.33333333333333337
+    },
+    {
+      "query": "I accidentally deleted important files, can I recover them?",
+      "k": 10,
+      "system": "Infex",
+      "latency_ms": 60.223903999940376,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f1": 0.18181818181818182
+    },
+    {
+      "query": "Do you ship internationally?",
+      "k": 1,
+      "system": "Infex",
+      "latency_ms": 65.87235899951338,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    {
+      "query": "Do you ship internationally?",
+      "k": 3,
+      "system": "Infex",
+      "latency_ms": 65.87235899951338,
+      "precision": 0.3333333333333333,
+      "recall": 1.0,
+      "f1": 0.5
+    },
+    {
+      "query": "Do you ship internationally?",
+      "k": 5,
+      "system": "Infex",
+      "latency_ms": 65.87235899951338,
+      "precision": 0.2,
+      "recall": 1.0,
+      "f1": 0.33333333333333337
+    },
+    {
+      "query": "Do you ship internationally?",
+      "k": 10,
+      "system": "Infex",
+      "latency_ms": 65.87235899951338,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f1": 0.18181818181818182
+    },
+    {
+      "query": "I need to speak to a manager",
+      "k": 1,
+      "system": "Infex",
+      "latency_ms": 50.036809000630456,
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1": 0.6666666666666666
+    },
+    {
+      "query": "I need to speak to a manager",
+      "k": 3,
+      "system": "Infex",
+      "latency_ms": 50.036809000630456,
+      "precision": 0.3333333333333333,
+      "recall": 0.5,
+      "f1": 0.4
+    },
+    {
+      "query": "I need to speak to a manager",
+      "k": 5,
+      "system": "Infex",
+      "latency_ms": 50.036809000630456,
+      "precision": 0.2,
+      "recall": 0.5,
+      "f1": 0.28571428571428575
+    },
+    {
+      "query": "I need to speak to a manager",
+      "k": 10,
+      "system": "Infex",
+      "latency_ms": 50.036809000630456,
+      "precision": 0.1,
+      "recall": 0.5,
+      "f1": 0.16666666666666669
+    },
+    {
+      "query": "What credit score do I need for a mortgage?",
+      "k": 1,
+      "system": "Infex",
+      "latency_ms": 51.043180000306165,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    {
+      "query": "What credit score do I need for a mortgage?",
+      "k": 3,
+      "system": "Infex",
+      "latency_ms": 51.043180000306165,
+      "precision": 0.3333333333333333,
+      "recall": 1.0,
+      "f1": 0.5
+    },
+    {
+      "query": "What credit score do I need for a mortgage?",
+      "k": 5,
+      "system": "Infex",
+      "latency_ms": 51.043180000306165,
+      "precision": 0.2,
+      "recall": 1.0,
+      "f1": 0.33333333333333337
+    },
+    {
+      "query": "What credit score do I need for a mortgage?",
+      "k": 10,
+      "system": "Infex",
+      "latency_ms": 51.043180000306165,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f1": 0.18181818181818182
+    },
+    {
+      "query": "My package says delivered but I never got it",
+      "k": 1,
+      "system": "Infex",
+      "latency_ms": 51.7701130002024,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    {
+      "query": "My package says delivered but I never got it",
+      "k": 3,
+      "system": "Infex",
+      "latency_ms": 51.7701130002024,
+      "precision": 0.3333333333333333,
+      "recall": 1.0,
+      "f1": 0.5
+    },
+    {
+      "query": "My package says delivered but I never got it",
+      "k": 5,
+      "system": "Infex",
+      "latency_ms": 51.7701130002024,
+      "precision": 0.2,
+      "recall": 1.0,
+      "f1": 0.33333333333333337
+    },
+    {
+      "query": "My package says delivered but I never got it",
+      "k": 10,
+      "system": "Infex",
+      "latency_ms": 51.7701130002024,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f1": 0.18181818181818182
+    },
+    {
+      "query": "Can I use my rewards points for this purchase?",
+      "k": 1,
+      "system": "Infex",
+      "latency_ms": 51.328625000678585,
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1": 0.6666666666666666
+    },
+    {
+      "query": "Can I use my rewards points for this purchase?",
+      "k": 3,
+      "system": "Infex",
+      "latency_ms": 51.328625000678585,
+      "precision": 0.3333333333333333,
+      "recall": 0.5,
+      "f1": 0.4
+    },
+    {
+      "query": "Can I use my rewards points for this purchase?",
+      "k": 5,
+      "system": "Infex",
+      "latency_ms": 51.328625000678585,
+      "precision": 0.4,
+      "recall": 1.0,
+      "f1": 0.5714285714285715
+    },
+    {
+      "query": "Can I use my rewards points for this purchase?",
+      "k": 10,
+      "system": "Infex",
+      "latency_ms": 51.328625000678585,
+      "precision": 0.2,
+      "recall": 1.0,
+      "f1": 0.33333333333333337
+    },
+    {
+      "query": "There's no sound coming from my speaker",
+      "k": 1,
+      "system": "Infex",
+      "latency_ms": 51.92827800055966,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    {
+      "query": "There's no sound coming from my speaker",
+      "k": 3,
+      "system": "Infex",
+      "latency_ms": 51.92827800055966,
+      "precision": 0.3333333333333333,
+      "recall": 1.0,
+      "f1": 0.5
+    },
+    {
+      "query": "There's no sound coming from my speaker",
+      "k": 5,
+      "system": "Infex",
+      "latency_ms": 51.92827800055966,
+      "precision": 0.2,
+      "recall": 1.0,
+      "f1": 0.33333333333333337
+    },
+    {
+      "query": "There's no sound coming from my speaker",
+      "k": 10,
+      "system": "Infex",
+      "latency_ms": 51.92827800055966,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f1": 0.18181818181818182
+    },
+    {
+      "query": "I'm traveling abroad, will my phone work?",
+      "k": 1,
+      "system": "Infex",
+      "latency_ms": 48.502437000024656,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    {
+      "query": "I'm traveling abroad, will my phone work?",
+      "k": 3,
+      "system": "Infex",
+      "latency_ms": 48.502437000024656,
+      "precision": 0.3333333333333333,
+      "recall": 1.0,
+      "f1": 0.5
+    },
+    {
+      "query": "I'm traveling abroad, will my phone work?",
+      "k": 5,
+      "system": "Infex",
+      "latency_ms": 48.502437000024656,
+      "precision": 0.2,
+      "recall": 1.0,
+      "f1": 0.33333333333333337
+    },
+    {
+      "query": "I'm traveling abroad, will my phone work?",
+      "k": 10,
+      "system": "Infex",
+      "latency_ms": 48.502437000024656,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f1": 0.18181818181818182
+    },
+    {
+      "query": "What's the cancellation policy for my reservation?",
+      "k": 1,
+      "system": "Infex",
+      "latency_ms": 52.58326399962243,
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1": 0.6666666666666666
+    },
+    {
+      "query": "What's the cancellation policy for my reservation?",
+      "k": 3,
+      "system": "Infex",
+      "latency_ms": 52.58326399962243,
+      "precision": 0.6666666666666666,
+      "recall": 1.0,
+      "f1": 0.8
+    },
+    {
+      "query": "What's the cancellation policy for my reservation?",
+      "k": 5,
+      "system": "Infex",
+      "latency_ms": 52.58326399962243,
+      "precision": 0.4,
+      "recall": 1.0,
+      "f1": 0.5714285714285715
+    },
+    {
+      "query": "What's the cancellation policy for my reservation?",
+      "k": 10,
+      "system": "Infex",
+      "latency_ms": 52.58326399962243,
+      "precision": 0.2,
+      "recall": 1.0,
+      "f1": 0.33333333333333337
+    },
+    {
+      "query": "My device is getting really hot",
+      "k": 1,
+      "system": "Infex",
+      "latency_ms": 54.60455100001127,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    {
+      "query": "My device is getting really hot",
+      "k": 3,
+      "system": "Infex",
+      "latency_ms": 54.60455100001127,
+      "precision": 0.3333333333333333,
+      "recall": 1.0,
+      "f1": 0.5
+    },
+    {
+      "query": "My device is getting really hot",
+      "k": 5,
+      "system": "Infex",
+      "latency_ms": 54.60455100001127,
+      "precision": 0.2,
+      "recall": 1.0,
+      "f1": 0.33333333333333337
+    },
+    {
+      "query": "My device is getting really hot",
+      "k": 10,
+      "system": "Infex",
+      "latency_ms": 54.60455100001127,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f1": 0.18181818181818182
+    },
+    {
+      "query": "How do I set up automatic bill pay?",
+      "k": 1,
+      "system": "Infex",
+      "latency_ms": 55.83550400024251,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    {
+      "query": "How do I set up automatic bill pay?",
+      "k": 3,
+      "system": "Infex",
+      "latency_ms": 55.83550400024251,
+      "precision": 0.3333333333333333,
+      "recall": 0.5,
+      "f1": 0.4
+    },
+    {
+      "query": "How do I set up automatic bill pay?",
+      "k": 5,
+      "system": "Infex",
+      "latency_ms": 55.83550400024251,
+      "precision": 0.4,
+      "recall": 1.0,
+      "f1": 0.5714285714285715
+    },
+    {
+      "query": "How do I set up automatic bill pay?",
+      "k": 10,
+      "system": "Infex",
+      "latency_ms": 55.83550400024251,
+      "precision": 0.2,
+      "recall": 1.0,
+      "f1": 0.33333333333333337
+    }
+  ],
+  "query_details": [
+    {
+      "id": "q001",
+      "query": "My battery drains too fast, what should I do?",
+      "intent": "technical_support",
+      "category": "battery_issues",
+      "relevant_docs": [
+        "technical_support_guide.txt"
+      ],
+      "retrieved_docs": [
+        "technical_support_guide.txt",
+        "telecommunications_internet.txt",
+        "sales_training_guide.txt"
+      ],
+      "latency_ms": 103.54192700015119
+    },
+    {
+      "id": "q002",
+      "query": "How do I return something I bought?",
+      "intent": "returns",
+      "category": "return_process",
+      "relevant_docs": [
+        "ecommerce_returns.txt",
+        "customer_service_faq.txt"
+      ],
+      "retrieved_docs": [
+        "ecommerce_returns.txt"
+      ],
+      "latency_ms": 63.080511999942246
+    },
+    {
+      "id": "q003",
+      "query": "I was charged twice on my credit card",
+      "intent": "billing",
+      "category": "double_charge",
+      "relevant_docs": [
+        "billing_payments_guide.txt",
+        "customer_service_faq.txt"
+      ],
+      "retrieved_docs": [
+        "billing_payments_guide.txt",
+        "banking_financial_services.txt",
+        "customer_service_faq.txt",
+        "ecommerce_returns.txt"
+      ],
+      "latency_ms": 54.988697999760916
+    },
+    {
+      "id": "q004",
+      "query": "Where is my package? I ordered it last week",
+      "intent": "order_tracking",
+      "category": "shipping_status",
+      "relevant_docs": [
+        "order_tracking_guide.txt"
+      ],
+      "retrieved_docs": [
+        "order_tracking_guide.txt"
+      ],
+      "latency_ms": 56.205651999334805
+    },
+    {
+      "id": "q005",
+      "query": "I need to schedule a doctor's appointment",
+      "intent": "appointment",
+      "category": "medical_scheduling",
+      "relevant_docs": [
+        "healthcare_medical.txt",
+        "appointment_scheduling_guide.txt"
+      ],
+      "retrieved_docs": [
+        "healthcare_medical.txt",
+        "appointment_scheduling_guide.txt"
+      ],
+      "latency_ms": 74.0964280003027
+    },
+    {
+      "id": "q006",
+      "query": "What's the difference between the Pro and Standard model?",
+      "intent": "sales",
+      "category": "product_comparison",
+      "relevant_docs": [
+        "sales_training_guide.txt"
+      ],
+      "retrieved_docs": [
+        "sales_training_guide.txt",
+        "telecommunications_internet.txt"
+      ],
+      "latency_ms": 65.23260200083314
+    },
+    {
+      "id": "q007",
+      "query": "My internet keeps disconnecting every few minutes",
+      "intent": "technical_support",
+      "category": "connectivity",
+      "relevant_docs": [
+        "telecommunications_internet.txt",
+        "technical_support_guide.txt"
+      ],
+      "retrieved_docs": [
+        "telecommunications_internet.txt",
+        "technical_support_guide.txt"
+      ],
+      "latency_ms": 52.427503999751934
+    },
+    {
+      "id": "q008",
+      "query": "Can I change my hotel reservation to a different date?",
+      "intent": "booking_modification",
+      "category": "hotel_change",
+      "relevant_docs": [
+        "hotel_travel_management.txt",
+        "appointment_scheduling_guide.txt"
+      ],
+      "retrieved_docs": [
+        "appointment_scheduling_guide.txt",
+        "hotel_travel_management.txt",
+        "billing_payments_guide.txt"
+      ],
+      "latency_ms": 52.79303900078958
+    },
+    {
+      "id": "q009",
+      "query": "How do I open a savings account?",
+      "intent": "banking",
+      "category": "account_opening",
+      "relevant_docs": [
+        "banking_financial_services.txt"
+      ],
+      "retrieved_docs": [
+        "banking_financial_services.txt",
+        "technical_support_guide.txt",
+        "customer_service_faq.txt"
+      ],
+      "latency_ms": 50.036687000101665
+    },
+    {
+      "id": "q010",
+      "query": "My device won't turn on at all",
+      "intent": "technical_support",
+      "category": "power_issues",
+      "relevant_docs": [
+        "technical_support_guide.txt"
+      ],
+      "retrieved_docs": [
+        "technical_support_guide.txt"
+      ],
+      "latency_ms": 50.64212600063911
+    },
+    {
+      "id": "q011",
+      "query": "Is my prescription covered by insurance?",
+      "intent": "healthcare",
+      "category": "insurance_coverage",
+      "relevant_docs": [
+        "healthcare_medical.txt"
+      ],
+      "retrieved_docs": [
+        "healthcare_medical.txt",
+        "sales_training_guide.txt",
+        "billing_payments_guide.txt"
+      ],
+      "latency_ms": 49.38038000000233
+    },
+    {
+      "id": "q012",
+      "query": "I want to cancel my subscription",
+      "intent": "billing",
+      "category": "subscription_cancel",
+      "relevant_docs": [
+        "billing_payments_guide.txt"
+      ],
+      "retrieved_docs": [
+        "billing_payments_guide.txt",
+        "hotel_travel_management.txt",
+        "appointment_scheduling_guide.txt"
+      ],
+      "latency_ms": 52.50725899986719
+    },
+    {
+      "id": "q013",
+      "query": "The package arrived but it's damaged",
+      "intent": "shipping",
+      "category": "damaged_package",
+      "relevant_docs": [
+        "order_tracking_guide.txt",
+        "ecommerce_returns.txt"
+      ],
+      "retrieved_docs": [
+        "order_tracking_guide.txt",
+        "customer_service_faq.txt",
+        "ecommerce_returns.txt"
+      ],
+      "latency_ms": 49.81906600005459
+    },
+    {
+      "id": "q014",
+      "query": "Can you recommend a good restaurant nearby?",
+      "intent": "concierge",
+      "category": "restaurant_recommendation",
+      "relevant_docs": [
+        "hotel_travel_management.txt"
+      ],
+      "retrieved_docs": [
+        "hotel_travel_management.txt",
+        "appointment_scheduling_guide.txt",
+        "banking_financial_services.txt",
+        "sales_training_guide.txt"
+      ],
+      "latency_ms": 55.73505699976522
+    },
+    {
+      "id": "q015",
+      "query": "I need to add a line to my family phone plan",
+      "intent": "telecom",
+      "category": "add_line",
+      "relevant_docs": [
+        "telecommunications_internet.txt"
+      ],
+      "retrieved_docs": [
+        "telecommunications_internet.txt",
+        "technical_support_guide.txt"
+      ],
+      "latency_ms": 52.95926700000564
+    },
+    {
+      "id": "q016",
+      "query": "What's your return policy for electronics?",
+      "intent": "returns",
+      "category": "return_policy",
+      "relevant_docs": [
+        "ecommerce_returns.txt",
+        "customer_service_faq.txt"
+      ],
+      "retrieved_docs": [
+        "ecommerce_returns.txt",
+        "technical_support_guide.txt",
+        "sales_training_guide.txt"
+      ],
+      "latency_ms": 49.2412459998377
+    },
+    {
+      "id": "q017",
+      "query": "I forgot my password and can't log in",
+      "intent": "account",
+      "category": "password_reset",
+      "relevant_docs": [
+        "customer_service_faq.txt",
+        "billing_payments_guide.txt"
+      ],
+      "retrieved_docs": [
+        "customer_service_faq.txt",
+        "billing_payments_guide.txt",
+        "technical_support_guide.txt"
+      ],
+      "latency_ms": 49.93752000063978
+    },
+    {
+      "id": "q018",
+      "query": "How much will my monthly payment be for a car loan?",
+      "intent": "banking",
+      "category": "auto_loan",
+      "relevant_docs": [
+        "banking_financial_services.txt"
+      ],
+      "retrieved_docs": [
+        "banking_financial_services.txt",
+        "billing_payments_guide.txt",
+        "telecommunications_internet.txt",
+        "healthcare_medical.txt"
+      ],
+      "latency_ms": 51.03072300062195
+    },
+    {
+      "id": "q019",
+      "query": "My camera is taking blurry photos",
+      "intent": "technical_support",
+      "category": "camera_issues",
+      "relevant_docs": [
+        "technical_support_guide.txt"
+      ],
+      "retrieved_docs": [
+        "technical_support_guide.txt",
+        "ecommerce_returns.txt"
+      ],
+      "latency_ms": 50.84581299979618
+    },
+    {
+      "id": "q020",
+      "query": "I need a referral to see a specialist",
+      "intent": "healthcare",
+      "category": "referral",
+      "relevant_docs": [
+        "healthcare_medical.txt"
+      ],
+      "retrieved_docs": [
+        "healthcare_medical.txt",
+        "technical_support_guide.txt",
+        "billing_payments_guide.txt",
+        "banking_financial_services.txt",
+        "telecommunications_internet.txt"
+      ],
+      "latency_ms": 52.36503299965989
+    },
+    {
+      "id": "q021",
+      "query": "Can I get a discount if I pay annually?",
+      "intent": "billing",
+      "category": "discount",
+      "relevant_docs": [
+        "billing_payments_guide.txt",
+        "sales_training_guide.txt"
+      ],
+      "retrieved_docs": [
+        "billing_payments_guide.txt",
+        "healthcare_medical.txt",
+        "customer_service_faq.txt",
+        "appointment_scheduling_guide.txt",
+        "hotel_travel_management.txt",
+        "sales_training_guide.txt"
+      ],
+      "latency_ms": 51.82629900082247
+    },
+    {
+      "id": "q022",
+      "query": "My screen keeps flickering",
+      "intent": "technical_support",
+      "category": "display_issues",
+      "relevant_docs": [
+        "technical_support_guide.txt"
+      ],
+      "retrieved_docs": [
+        "technical_support_guide.txt",
+        "sales_training_guide.txt"
+      ],
+      "latency_ms": 49.97790800007351
+    },
+    {
+      "id": "q023",
+      "query": "I want to book a room for my anniversary",
+      "intent": "booking",
+      "category": "special_occasion",
+      "relevant_docs": [
+        "hotel_travel_management.txt"
+      ],
+      "retrieved_docs": [
+        "hotel_travel_management.txt",
+        "appointment_scheduling_guide.txt",
+        "healthcare_medical.txt"
+      ],
+      "latency_ms": 50.53301699990698
+    },
+    {
+      "id": "q024",
+      "query": "Why is my medication so expensive?",
+      "intent": "healthcare",
+      "category": "prescription_cost",
+      "relevant_docs": [
+        "healthcare_medical.txt"
+      ],
+      "retrieved_docs": [
+        "ecommerce_returns.txt",
+        "healthcare_medical.txt",
+        "billing_payments_guide.txt",
+        "sales_training_guide.txt",
+        "customer_service_faq.txt"
+      ],
+      "latency_ms": 50.24722500002099
+    },
+    {
+      "id": "q025",
+      "query": "I think someone hacked my account",
+      "intent": "security",
+      "category": "account_compromise",
+      "relevant_docs": [
+        "billing_payments_guide.txt",
+        "banking_financial_services.txt"
+      ],
+      "retrieved_docs": [
+        "banking_financial_services.txt",
+        "customer_service_faq.txt",
+        "billing_payments_guide.txt"
+      ],
+      "latency_ms": 51.990725999530696
+    },
+    {
+      "id": "q026",
+      "query": "What time is checkout?",
+      "intent": "hotel",
+      "category": "checkout_time",
+      "relevant_docs": [
+        "hotel_travel_management.txt"
+      ],
+      "retrieved_docs": [
+        "hotel_travel_management.txt",
+        "appointment_scheduling_guide.txt",
+        "customer_service_faq.txt"
+      ],
+      "latency_ms": 53.00321499998972
+    },
+    {
+      "id": "q027",
+      "query": "I received the wrong item in my order",
+      "intent": "shipping",
+      "category": "wrong_item",
+      "relevant_docs": [
+        "order_tracking_guide.txt",
+        "ecommerce_returns.txt"
+      ],
+      "retrieved_docs": [
+        "ecommerce_returns.txt",
+        "customer_service_faq.txt",
+        "order_tracking_guide.txt"
+      ],
+      "latency_ms": 56.30363199998101
+    },
+    {
+      "id": "q028",
+      "query": "How do I transfer money to another bank?",
+      "intent": "banking",
+      "category": "transfer",
+      "relevant_docs": [
+        "banking_financial_services.txt"
+      ],
+      "retrieved_docs": [
+        "banking_financial_services.txt",
+        "customer_service_faq.txt",
+        "billing_payments_guide.txt",
+        "sales_training_guide.txt",
+        "ecommerce_returns.txt",
+        "appointment_scheduling_guide.txt"
+      ],
+      "latency_ms": 56.22975200003566
+    },
+    {
+      "id": "q029",
+      "query": "My phone keeps dropping calls",
+      "intent": "telecom",
+      "category": "call_quality",
+      "relevant_docs": [
+        "telecommunications_internet.txt"
+      ],
+      "retrieved_docs": [
+        "technical_support_guide.txt",
+        "ecommerce_returns.txt",
+        "telecommunications_internet.txt",
+        "customer_service_faq.txt",
+        "healthcare_medical.txt"
+      ],
+      "latency_ms": 54.44599000020389
+    },
+    {
+      "id": "q030",
+      "query": "Can I exchange this for a different size?",
+      "intent": "returns",
+      "category": "exchange",
+      "relevant_docs": [
+        "ecommerce_returns.txt"
+      ],
+      "retrieved_docs": [
+        "ecommerce_returns.txt",
+        "sales_training_guide.txt",
+        "order_tracking_guide.txt",
+        "technical_support_guide.txt",
+        "customer_service_faq.txt",
+        "billing_payments_guide.txt"
+      ],
+      "latency_ms": 54.01159299981373
+    },
+    {
+      "id": "q031",
+      "query": "I have chest pain and difficulty breathing",
+      "intent": "emergency",
+      "category": "medical_emergency",
+      "relevant_docs": [
+        "healthcare_medical.txt"
+      ],
+      "retrieved_docs": [
+        "healthcare_medical.txt",
+        "customer_service_faq.txt",
+        "billing_payments_guide.txt"
+      ],
+      "latency_ms": 53.527529000348295
+    },
+    {
+      "id": "q032",
+      "query": "What's the warranty on this product?",
+      "intent": "sales",
+      "category": "warranty",
+      "relevant_docs": [
+        "sales_training_guide.txt",
+        "customer_service_faq.txt"
+      ],
+      "retrieved_docs": [
+        "sales_training_guide.txt",
+        "technical_support_guide.txt",
+        "customer_service_faq.txt"
+      ],
+      "latency_ms": 50.620383999557816
+    },
+    {
+      "id": "q033",
+      "query": "I need to reschedule my haircut appointment",
+      "intent": "appointment",
+      "category": "reschedule",
+      "relevant_docs": [
+        "appointment_scheduling_guide.txt"
+      ],
+      "retrieved_docs": [
+        "appointment_scheduling_guide.txt",
+        "healthcare_medical.txt",
+        "customer_service_faq.txt"
+      ],
+      "latency_ms": 50.3166919997966
+    },
+    {
+      "id": "q034",
+      "query": "Why is my bill higher than usual this month?",
+      "intent": "billing",
+      "category": "bill_inquiry",
+      "relevant_docs": [
+        "billing_payments_guide.txt",
+        "telecommunications_internet.txt"
+      ],
+      "retrieved_docs": [
+        "billing_payments_guide.txt",
+        "telecommunications_internet.txt",
+        "banking_financial_services.txt",
+        "customer_service_faq.txt",
+        "appointment_scheduling_guide.txt"
+      ],
+      "latency_ms": 53.1484269995417
+    },
+    {
+      "id": "q035",
+      "query": "Do you have any payment plan options?",
+      "intent": "billing",
+      "category": "payment_plan",
+      "relevant_docs": [
+        "billing_payments_guide.txt",
+        "sales_training_guide.txt"
+      ],
+      "retrieved_docs": [
+        "customer_service_faq.txt",
+        "telecommunications_internet.txt",
+        "billing_payments_guide.txt",
+        "healthcare_medical.txt"
+      ],
+      "latency_ms": 48.37191000024177
+    },
+    {
+      "id": "q036",
+      "query": "The app keeps crashing on my phone",
+      "intent": "technical_support",
+      "category": "app_crash",
+      "relevant_docs": [
+        "technical_support_guide.txt"
+      ],
+      "retrieved_docs": [
+        "technical_support_guide.txt",
+        "telecommunications_internet.txt"
+      ],
+      "latency_ms": 62.75914600064425
+    },
+    {
+      "id": "q037",
+      "query": "I want to upgrade my internet speed",
+      "intent": "telecom",
+      "category": "upgrade",
+      "relevant_docs": [
+        "telecommunications_internet.txt"
+      ],
+      "retrieved_docs": [
+        "telecommunications_internet.txt",
+        "order_tracking_guide.txt",
+        "sales_training_guide.txt",
+        "technical_support_guide.txt"
+      ],
+      "latency_ms": 51.40891399969405
+    },
+    {
+      "id": "q038",
+      "query": "Can I keep my phone number if I switch carriers?",
+      "intent": "telecom",
+      "category": "port_number",
+      "relevant_docs": [
+        "telecommunications_internet.txt"
+      ],
+      "retrieved_docs": [
+        "telecommunications_internet.txt",
+        "customer_service_faq.txt",
+        "appointment_scheduling_guide.txt",
+        "technical_support_guide.txt",
+        "ecommerce_returns.txt",
+        "order_tracking_guide.txt"
+      ],
+      "latency_ms": 51.87792400010949
+    },
+    {
+      "id": "q039",
+      "query": "What's my deductible for this procedure?",
+      "intent": "healthcare",
+      "category": "insurance_deductible",
+      "relevant_docs": [
+        "healthcare_medical.txt"
+      ],
+      "retrieved_docs": [
+        "healthcare_medical.txt",
+        "billing_payments_guide.txt",
+        "banking_financial_services.txt",
+        "order_tracking_guide.txt",
+        "customer_service_faq.txt"
+      ],
+      "latency_ms": 57.141000000228814
+    },
+    {
+      "id": "q040",
+      "query": "I accidentally deleted important files, can I recover them?",
+      "intent": "technical_support",
+      "category": "data_recovery",
+      "relevant_docs": [
+        "technical_support_guide.txt"
+      ],
+      "retrieved_docs": [
+        "technical_support_guide.txt",
+        "billing_payments_guide.txt",
+        "customer_service_faq.txt",
+        "ecommerce_returns.txt"
+      ],
+      "latency_ms": 60.223903999940376
+    },
+    {
+      "id": "q041",
+      "query": "Do you ship internationally?",
+      "intent": "shipping",
+      "category": "international",
+      "relevant_docs": [
+        "order_tracking_guide.txt"
+      ],
+      "retrieved_docs": [
+        "order_tracking_guide.txt",
+        "customer_service_faq.txt",
+        "ecommerce_returns.txt"
+      ],
+      "latency_ms": 65.87235899951338
+    },
+    {
+      "id": "q042",
+      "query": "I need to speak to a manager",
+      "intent": "escalation",
+      "category": "manager_request",
+      "relevant_docs": [
+        "customer_service_faq.txt",
+        "sales_training_guide.txt"
+      ],
+      "retrieved_docs": [
+        "customer_service_faq.txt",
+        "hotel_travel_management.txt",
+        "telecommunications_internet.txt",
+        "technical_support_guide.txt",
+        "ecommerce_returns.txt",
+        "appointment_scheduling_guide.txt"
+      ],
+      "latency_ms": 50.036809000630456
+    },
+    {
+      "id": "q043",
+      "query": "What credit score do I need for a mortgage?",
+      "intent": "banking",
+      "category": "mortgage",
+      "relevant_docs": [
+        "banking_financial_services.txt"
+      ],
+      "retrieved_docs": [
+        "banking_financial_services.txt",
+        "ecommerce_returns.txt",
+        "telecommunications_internet.txt",
+        "sales_training_guide.txt",
+        "customer_service_faq.txt",
+        "technical_support_guide.txt"
+      ],
+      "latency_ms": 51.043180000306165
+    },
+    {
+      "id": "q044",
+      "query": "My package says delivered but I never got it",
+      "intent": "shipping",
+      "category": "missing_package",
+      "relevant_docs": [
+        "order_tracking_guide.txt"
+      ],
+      "retrieved_docs": [
+        "order_tracking_guide.txt",
+        "ecommerce_returns.txt",
+        "customer_service_faq.txt"
+      ],
+      "latency_ms": 51.7701130002024
+    },
+    {
+      "id": "q045",
+      "query": "Can I use my rewards points for this purchase?",
+      "intent": "loyalty",
+      "category": "rewards",
+      "relevant_docs": [
+        "hotel_travel_management.txt",
+        "banking_financial_services.txt"
+      ],
+      "retrieved_docs": [
+        "hotel_travel_management.txt",
+        "customer_service_faq.txt",
+        "sales_training_guide.txt",
+        "ecommerce_returns.txt",
+        "banking_financial_services.txt"
+      ],
+      "latency_ms": 51.328625000678585
+    },
+    {
+      "id": "q046",
+      "query": "There's no sound coming from my speaker",
+      "intent": "technical_support",
+      "category": "audio_issues",
+      "relevant_docs": [
+        "technical_support_guide.txt"
+      ],
+      "retrieved_docs": [
+        "technical_support_guide.txt"
+      ],
+      "latency_ms": 51.92827800055966
+    },
+    {
+      "id": "q047",
+      "query": "I'm traveling abroad, will my phone work?",
+      "intent": "telecom",
+      "category": "roaming",
+      "relevant_docs": [
+        "telecommunications_internet.txt"
+      ],
+      "retrieved_docs": [
+        "telecommunications_internet.txt",
+        "sales_training_guide.txt",
+        "customer_service_faq.txt",
+        "technical_support_guide.txt"
+      ],
+      "latency_ms": 48.502437000024656
+    },
+    {
+      "id": "q048",
+      "query": "What's the cancellation policy for my reservation?",
+      "intent": "booking",
+      "category": "cancellation_policy",
+      "relevant_docs": [
+        "hotel_travel_management.txt",
+        "appointment_scheduling_guide.txt"
+      ],
+      "retrieved_docs": [
+        "hotel_travel_management.txt",
+        "appointment_scheduling_guide.txt",
+        "billing_payments_guide.txt"
+      ],
+      "latency_ms": 52.58326399962243
+    },
+    {
+      "id": "q049",
+      "query": "My device is getting really hot",
+      "intent": "technical_support",
+      "category": "overheating",
+      "relevant_docs": [
+        "technical_support_guide.txt"
+      ],
+      "retrieved_docs": [
+        "technical_support_guide.txt",
+        "customer_service_faq.txt"
+      ],
+      "latency_ms": 54.60455100001127
+    },
+    {
+      "id": "q050",
+      "query": "How do I set up automatic bill pay?",
+      "intent": "billing",
+      "category": "autopay",
+      "relevant_docs": [
+        "billing_payments_guide.txt",
+        "banking_financial_services.txt"
+      ],
+      "retrieved_docs": [
+        "telecommunications_internet.txt",
+        "technical_support_guide.txt",
+        "banking_financial_services.txt",
+        "billing_payments_guide.txt",
+        "appointment_scheduling_guide.txt"
+      ],
+      "latency_ms": 55.83550400024251
+    }
+  ]
+}

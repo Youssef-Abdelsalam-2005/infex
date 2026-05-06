@@ -1,0 +1,36 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: infex-config
+  namespace: {{ include "infex.namespace" . }}
+  labels:
+    {{- include "infex.labels" . | nindent 4 }}
+data:
+  API_PORT: {{ .Values.api.port | quote }}
+  APP_URL: "https://{{ .Values.global.domain }}"
+  BETTER_AUTH_URL: "https://{{ .Values.global.apiDomain }}"
+  NEXT_PUBLIC_API_URL: "https://{{ .Values.global.apiDomain }}"
+
+  {{- if not .Values.postgres.enabled }}
+  DATABASE_URL: {{ .Values.external.postgresUrl | quote }}
+  {{- end }}
+
+  {{- if .Values.redis.enabled }}
+  REDIS_URL: "redis://redis:{{ .Values.redis.port }}"
+  {{- else }}
+  REDIS_URL: {{ .Values.external.redisUrl | quote }}
+  {{- end }}
+
+  {{- if .Values.qdrant.enabled }}
+  QDRANT_URL: "http://qdrant:{{ .Values.qdrant.port }}"
+  {{- else }}
+  QDRANT_URL: {{ .Values.external.qdrantUrl | quote }}
+  {{- end }}
+
+  {{- if .Values.ollama.enabled }}
+  OLLAMA_URL: "http://ollama:{{ .Values.ollama.port }}"
+  {{- end }}
+
+  {{- range $key, $value := .Values.api.env }}
+  {{ $key }}: {{ $value | quote }}
+  {{- end }}

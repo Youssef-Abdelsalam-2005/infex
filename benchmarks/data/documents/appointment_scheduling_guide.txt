@@ -1,0 +1,211 @@
+APPOINTMENT SCHEDULING & CALENDAR MANAGEMENT
+
+=== APPOINTMENT TYPES & BOOKING PROCESS ===
+
+MEDICAL/DENTAL APPOINTMENTS
+- Types: Regular checkup, cleaning, emergency visit, specialist consultation, surgery follow-up
+- Typical duration: 30 min (checkup), 60 min (specialist), 15 min (emergency intake)
+- Information needed: Patient name, DOB, phone, email, insurance, existing patient or new, reason for visit
+- Availability: Usually weekdays 8am-5pm, some weekend availability
+- Confirmation: Email + SMS to phone
+
+SALON/SPA APPOINTMENTS
+- Types: Haircut, color, massage, facial, manicure, full day package
+- Duration: 30 min to 3+ hours depending on service
+- Information: Name, phone, service type, stylist preference (if any), first-time or returning customer
+- Availability: Often extended hours (Tue-Sat 9am-8pm, Sun 10am-4pm)
+- Confirmation: SMS + phone call day before
+
+RESTAURANT RESERVATIONS
+- Types: Dinner reservation, special event, private room rental
+- Duration: Usually 2-2.5 hours estimated
+- Information: Name, phone, party size, dietary restrictions, occasion, preferred seating (booth/window/quiet area)
+- Availability: Lunch 11:30am-2pm, Dinner 5pm-10pm, varies by day
+- Confirmation: Email + reservation confirmation text
+
+HOTEL RESERVATIONS
+- Types: Nightly room booking, extended stay, special events, group reservations
+- Duration: Check-in time (typically 3pm), check-out (11am next day)
+- Information: Name, phone, email, dates, room preference (smoking/non-smoking, bed type, floor), guest count, loyalty number
+- Availability: Any date in future (up to 1-2 years out depending on hotel)
+- Confirmation: Email confirmation with reservation number, payment method, cancellation policy
+
+VEHICLE SERVICE APPOINTMENTS
+- Types: Oil change, tire rotation, major repair, inspection, warranty service
+- Duration: 30 min (simple) to 2-4 hours (major work)
+- Information: Name, phone, vehicle year/make/model, VIN or license plate, service type, preferred time
+- Availability: Mon-Fri 8am-5pm, some locations Sat morning
+- Confirmation: Email + text with service advisor name and recommended arrival time
+
+=== VOICE AGENT DIALOGUE EXAMPLES ===
+
+SCENARIO 1: New patient wants dental appointment
+Agent: "Welcome to Bright Smile Dental. I can help you schedule an appointment. Are you a new patient or returning?"
+Customer: "New patient"
+Agent: "Great! I'll get you set up. What date and time work best for you?"
+Customer: "Uh, maybe next week? Wednesday?"
+Agent: "Perfect. We have availability Wednesday at 9am, 10am, 1pm, or 3pm. Which works best?"
+Customer: "10am sounds good"
+Agent: "Excellent. Let me confirm your information. Full name?"
+Customer: "Sarah Johnson"
+Agent: "And your date of birth?"
+Customer: "March 15, 1989"
+Agent: "Phone number?"
+Customer: "555-0147"
+Agent: "Email?"
+Customer: "sarah.j@email.com"
+Agent: "Is this for a regular checkup and cleaning?"
+Customer: "Yeah, and my tooth has been aching on the right side"
+Agent: "I've noted that. We'll make sure Dr. Rodriguez takes a look. Your appointment is confirmed for Wednesday, February 12th at 10am. You'll receive an email and text confirmation shortly. Please arrive 10-15 minutes early to fill out new patient paperwork. See you Wednesday!"
+
+SCENARIO 2: Returning customer reschedules restaurant reservation
+Customer: "Hi, I need to change my reservation from tonight"
+Agent: "I'd be happy to help. Can I get your name?"
+Customer: "It's under Michael Chen"
+Agent: "Let me pull up your reservation... I see it for 6:30pm tonight for 4 people. What day and time would work better?"
+Customer: "We can do tomorrow at 7pm instead"
+Agent: "Let me check availability tomorrow at 7pm... Yes, I have a table for 4 at 7pm Friday. Is that window seating still your preference?"
+Customer: "Actually, can we get a quieter spot this time? The kids will be with us"
+Agent: "I'll note that - quieter table for your party of 4, including children. Friday 7pm is confirmed. I'll cancel tonight's reservation and send you a new confirmation email and text. Thank you for booking with us!"
+
+SCENARIO 3: Business traveler extends hotel stay
+Customer: "Hi, I need to extend my stay"
+Agent: "Of course. Can I get your reservation number or name?"
+Customer: "It's under John Martinez, confirmation... uh, let me find it... JHM47K2"
+Agent: "Perfect. I see your stay ends tomorrow, February 8th. How many additional nights would you like?"
+Customer: "Probably 3 more nights"
+Agent: "So that would be Friday through Sunday checkout, February 8th through 11th?"
+Customer: "Yeah, that works"
+Agent: "Great. That's 3 nights in a king room, non-smoking, same room rate of $189/night if available. Let me confirm... Yes, we can keep you in the same room. Your new checkout is Sunday, February 11th at 11am. I'm adding the 3 nights now. You'll see the updated charges on your billing method. Do you need anything else for your stay?"
+
+SCENARIO 4: Customer calls to cancel and rebook (hesitation)
+Customer: "Hey, I booked a haircut for Friday but... I don't think I can make it"
+Agent: "No problem at all. We can reschedule for you. What day would work better?"
+Customer: "I don't know, maybe 2 weeks from now?"
+Agent: "That would be February 21st? Let me check what we have available..."
+Agent: "We have morning slots at 9am or 10:30am, or evening at 5:30pm or 6:45pm. What works for your schedule?"
+Customer: "Um, evening is better usually"
+Agent: "Okay, either 5:30pm or 6:45pm?"
+Customer: "5:30 is probably safer"
+Agent: "Perfect. I'm canceling your Friday appointment and booking you for Friday, February 21st at 5:30pm. Is this with your usual stylist, Marcus?"
+Customer: "Yes please"
+Agent: "Done! You're all set. Marcus has you down for February 21st at 5:30pm. You'll get a text reminder 24 hours before. Looking forward to seeing you!"
+
+=== HANDLING COMMON APPOINTMENT ISSUES ===
+
+CUSTOMER IS UNSURE ABOUT AVAILABILITY
+Problem: "I'm not sure what times are best" or "I have flexible schedule"
+Solution: 
+- Offer 4-5 options across different times
+- Ask: "What part of the day usually works - morning, midday, or evening?"
+- Narrow down: "Morning narrows it to 8am, 9am, or 10am"
+- Confirm: "Let's lock in 9am"
+
+NO AVAILABILITY AT PREFERRED TIME
+Problem: "I really need 3pm on Saturday and you're full"
+Solution:
+- Show closest alternative: "3pm is booked, but we have 2:45pm or 3:15pm"
+- Offer next day: "Saturday is full, but Friday 3pm has availability"
+- Waitlist: "I can put you on our waitlist in case someone cancels"
+- Ask flexibility: "Is morning Saturday possible as backup?"
+
+CUSTOMER WANTS TO ADD SERVICES MID-BOOKING
+Problem: "Actually, can you also do a manicure?" (when appointment is already scheduled)
+Solution:
+- Confirm duration impact: "That adds 1 hour, so 2 hours total"
+- Check availability: "With manicure, we need 11am-1pm. Do we have that?"
+- If no: "Unfortunately that time is booked with both services. Would 10am-12pm work?"
+- Update confirmation: "Now booking 2 services with Sarah, 10am-12pm, Friday"
+
+CUSTOMER WANTS TO CANCEL APPOINTMENT
+Problem: "I need to cancel"
+Solution:
+- Confirm details: "Your appointment Wednesday at 10am with Dr. Rodriguez?"
+- Verify cancellation: "I can cancel that for you. You won't be charged if cancelled within 24 hours"
+- Offer rebooking: "Would you like to reschedule for another time?"
+- Send confirmation: "Cancellation confirmed, no charges. You'll get an email"
+
+CUSTOMER ARRIVES LATE/NEEDS RESCHEDULE DAY-OF
+Problem: "I'm running 20 minutes late" or "Can you reschedule me to tomorrow?"
+Solution:
+- Be flexible: "No problem, we can still fit you in if you arrive within 15-30 minutes"
+- Or reschedule: "We can move you to tomorrow 10am instead"
+- Confirm: "Just confirm - are you coming today or should I move you to tomorrow?"
+
+CUSTOMER ASKS ABOUT CANCELLATION POLICY
+Problem: "What if I can't make it?"
+Solution:
+- State policy: "Cancellations within 24 hours have no penalty"
+- State penalty: "Within 24 hours of appointment, there's a $25 cancellation fee"
+- Provide reassurance: "Just give us a call if plans change"
+
+CUSTOMER WANTS SPECIFIC PROVIDER/TIME AND IT'S NOT AVAILABLE
+Problem: "I need Dr. Smith at 2pm" (but they're booked)
+Solution:
+- Offer alternatives: "Dr. Smith doesn't have 2pm available, but has 3:15pm that day"
+- Suggest alternative provider: "Dr. Rodriguez is equally excellent and available at 2pm"
+- Waitlist: "I can add you to waitlist for Dr. Smith at 2pm in case someone cancels"
+- Set expectations: "Waitlist has 2 people ahead of you"
+
+=== CONFIRMATION & REMINDER BEST PRACTICES ===
+
+INITIAL CONFIRMATION (at time of booking)
+- Repeat back: "Your appointment is [day], [date], [time] with [provider], for [service]"
+- Confirm contact info: "We'll send details to [phone] and [email]"
+- Mention parking/location: "We're located at [address]. Street parking available in front"
+- Ask if needed: "Do you need any directions?"
+- Close positively: "We look forward to seeing you!"
+
+24-HOUR REMINDER
+- SMS/Email: "Reminder: Your appointment tomorrow at [time] with [provider]. Reply CONFIRM or call [number]"
+- Purpose: Catch cancellations/reschedules before they're a no-show
+- Include: Parking info, contact number if they need to reschedule
+
+DAY-OF REMINDER (if not confirmed)
+- Call/SMS if no response to 24-hour reminder: "We have your appointment in 2 hours. See you then?"
+- If customer needs to reschedule: offer next available slots
+
+NO-SHOW HANDLING
+- After 15 min past appointment time: mark as no-show
+- Later callback: "I noticed you missed your appointment today. Would you like to reschedule?"
+- Offer: "Next available is [day/time]"
+- No-show penalties vary: sometimes $25 fee, sometimes just loss of spot
+
+=== RED FLAGS & ESCALATION ===
+
+WHEN TO OFFER ALTERNATIVES:
+- Preferred provider fully booked: offer next-best provider
+- Preferred date/time not available: offer closest alternatives
+- Service not available: suggest alternative service or date
+- →  "That time isn't available, but [alternative] works. Does that help?"
+
+WHEN TO ESCALATE TO HUMAN:
+- Special requests (private room, custom menu, accessibility needs)
+- Medical questions ("Can I eat before my appointment?", "Is this procedure covered by insurance?")
+- Large group bookings (20+ people)
+- VIP/important client booking
+- Customer is upset about availability or policy
+- Booking won't process (payment issue, system error)
+- → "Let me connect you with our specialist who can help with that"
+
+WHEN TO CONFIRM PAYMENT:
+- For reserved seating (restaurant): confirm card on file or take payment
+- For deposits (salons, hotels): confirm payment method
+- For upfront payment: process at time of booking
+- For pay-at-location: "You'll pay when you arrive"
+
+=== SAMPLE CONFIRMATION SCRIPT ===
+
+Agent: "Let me confirm everything for you:
+- [Service type] appointment
+- [Day], [Date], [Time]
+- With [Provider name]
+- At [Location]
+- Phone: [XXX-XXXX]
+- Email: [email@example.com]
+
+Does everything look correct?"
+
+Customer: "Yes, looks good"
+
+Agent: "Perfect. You'll receive a confirmation email and text message shortly. If anything changes or you need to reschedule, just give us a call at [number]. See you on [day]!"

@@ -1,0 +1,27 @@
+{
+  "version": "5",
+  "dialect": "pg",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1765735622873,
+      "tag": "0000_cold_norrin_radd",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1770465967651,
+      "tag": "0001_worried_krista_starr",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1770651023580,
+      "tag": "0002_wonderful_randall_flagg",
+      "breakpoints": true
+    }
+  ]
+}

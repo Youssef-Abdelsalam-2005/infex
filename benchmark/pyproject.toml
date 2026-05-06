@@ -1,0 +1,8 @@
+[project]
+name = "benchmark"
+version = "0.1.0"
+description = "Raw-document ingestion benchmark (Morphik, OpenAI files, Ragie, Vectara) - uv-ready"
+authors = ["Youssef <youssef.abdelsalam1234@gmail.com>"]
+requires-python = ">=3.10"
+
+[tool.uv]

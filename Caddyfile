@@ -1,0 +1,7 @@
+{$APP_DOMAIN:infex.chorus-ai.co} {
+	reverse_proxy app:3000
+}
+
+{$API_DOMAIN:api-infex.chorus-ai.co} {
+	reverse_proxy api:4000
+}

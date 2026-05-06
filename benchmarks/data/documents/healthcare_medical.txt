@@ -1,0 +1,217 @@
+HEALTHCARE & MEDICAL APPOINTMENTS
+
+=== INSURANCE & COVERAGE ===
+
+INSURANCE TYPES
+- HMO (Health Maintenance Organization): Lower cost, required primary care doctor, in-network only
+- PPO (Preferred Provider Organization): Higher cost, flexible provider choice, partial out-of-network coverage
+- EPO (Exclusive Provider Organization): Middle ground, in-network required, no out-of-network
+- POS (Point of Service): HMO + PPO hybrid, requires referrals but out-of-network options
+
+COVERAGE DETAILS
+- Deductible: Amount you pay before insurance kicks in ($500-$5,000 typical)
+- Co-pay: Fixed amount per visit ($20-50 typical)
+- Co-insurance: Percentage of cost you pay after deductible (10-30% typical)
+- Out-of-pocket max: Most you pay per year before insurance pays 100% ($5,000-$15,000 typical)
+- Premium: Monthly cost ($150-800/month depending on plan/employer subsidy)
+
+IN-NETWORK VS OUT-OF-NETWORK
+- In-network: Doctors/hospitals contracted with your insurance, lower costs
+- Out-of-network: Not contracted, higher costs (50-200% more)
+- Emergency: Usually covered regardless of network
+- Referrals: Some plans require referral from PCP to see specialist
+
+COMMON INSURANCE QUESTIONS
+
+Q: "Is my doctor in-network?"
+A: "Let me check. I have your plan details. [Check] Yes, Dr. Smith is in-network. Your co-pay will be $30 and we cover 80% after deductible"
+
+Q: "What's my deductible?"
+A: "You have a $1,500 deductible. You've used $800 so far this year, so $700 remaining. Once you hit $1,500, insurance kicks in at 80%"
+
+Q: "How much will this procedure cost me?"
+A: "Let me look up the procedure code... Okay, our contracted rate is $1,200. With your $30 co-pay and 20% co-insurance after deductible, you'd owe approximately $270-300 depending on your deductible status"
+
+Q: "Is mental health covered?"
+A: "Yes, therapy is covered as mental health benefit. You may need referral. Same co-pay as regular doctor visit, $30"
+
+Q: "Do I need a referral to see a specialist?"
+A: "On your HMO plan, yes - you need a referral from your primary care doctor to see specialists. Without it, we won't cover it. Call your PCP to request a referral"
+
+Q: "Can I get prior authorization for this procedure?"
+A: "Yes, we can submit prior authorization. Doctor's office usually handles this. Give them 2 weeks. Without it, there's higher cost or we may deny if deemed unnecessary"
+
+=== SCHEDULING MEDICAL APPOINTMENTS ===
+
+DOCTOR'S OFFICE SCHEDULING
+
+Agent: "Welcome to City Medical. How can I help?"
+Customer: "I need an appointment with Dr. Johnson"
+Agent: "Is this your first visit or are you an established patient?"
+Customer: "First time"
+Agent: "Okay, new patients typically get a 1-hour appointment slot. Let me check availability... We have openings next week Tuesday or Thursday afternoon. Which works?"
+Customer: "Thursday afternoon"
+Agent: "What time - 1pm, 2pm, or 4pm?"
+Customer: "2pm"
+Agent: "Perfect. Now I need some information. Full name?"
+Customer: [provides info]
+Agent: "Insurance? I'll verify coverage"
+Customer: [provides insurance]
+Agent: "Great, your plan covers Dr. Johnson with $30 co-pay. Your appointment is confirmed for Thursday, February 13th at 2pm. Please arrive 15 minutes early to fill out new patient paperwork. See you then!"
+
+URGENT CARE / EMERGENCY VISITS
+
+Agent: "Thanks for calling. What's your emergency?"
+Customer: "My child has high fever and won't stop vomiting"
+Agent: "I'm so sorry. How high is the fever?"
+Customer: "105°F"
+Agent: "That's serious. For a high fever like that, I recommend going to the ER immediately - call 911 or go to [nearest hospital]. Don't wait for urgent care. Are you able to get there?"
+Customer: "Yeah, we're heading there now"
+Agent: "Good. Bring insurance card and photo ID. They'll take great care of your child. This isn't something to wait on"
+
+URGENT CARE SCHEDULING (non-life-threatening)
+
+Agent: "What's going on?"
+Customer: "I think I have strep throat"
+Agent: "Okay, when did this start?"
+Customer: "Two days ago"
+Agent: "We can fit you in today or tomorrow. We're open until 8pm. When can you come?"
+Customer: "Can I come today at 5pm?"
+Agent: "Perfect, 5pm works. I'll have you in and out in 30-45 minutes. We'll do a strep test and you'll know right away. Name and phone?"
+
+=== MEDICAL QUESTIONS & SYMPTOM TRIAGE ===
+
+CUSTOMER CALLS WITH MEDICAL QUESTION
+
+Agent: "I'm not a doctor, but I can help triage your situation or connect you with one. What's going on?"
+
+SEVERE SYMPTOMS → RECOMMEND EMERGENCY
+- Chest pain or difficulty breathing → "Call 911 immediately"
+- Severe allergic reaction (swelling, can't breathe) → "Go to ER now"
+- Severe head injury or loss of consciousness → "Call 911"
+- Severe bleeding that won't stop → "Call 911"
+- Sudden vision loss → "Go to ER"
+- Stroke symptoms (face drooping, arm weakness, speech issues) → "Call 911 immediately - these are stroke symptoms"
+
+MODERATE SYMPTOMS → RECOMMEND URGENT CARE / DOCTOR
+- High fever (>103°F) → "See urgent care today"
+- Severe pain → "See doctor today or urgent care"
+- Possible broken bone → "Go to urgent care or ER for X-ray"
+- Bad burn → "Go to urgent care or ER"
+- Severe allergic reaction (mild-moderate) → "Urgent care can help"
+
+MILD SYMPTOMS → RECOMMEND TELEMEDICINE / DOCTOR
+- Sore throat, cold symptoms → "Telemedicine or doctor appointment, usually 24-48 hours"
+- Mild rash → "Can wait for doctor appointment"
+- Upset stomach → "Usually gets better, telemedicine if persists"
+- Sleep issues, anxiety → "Telemedicine or counseling"
+
+CUSTOMER ASKS ABOUT MEDICATION
+
+Agent: "I can help with medication questions, but for specific medical advice, talk to your pharmacist or doctor. What's the question?"
+
+Common questions:
+- "Can I take this with alcohol?" → "Usually no - alcohol increases side effects. Ask pharmacist to confirm"
+- "What are the side effects?" → "Check the label or ask pharmacist. Common ones are [listed on bottle]"
+- "Do I take this with food?" → "Check the label. Usually says 'take with food' or 'take on empty stomach'"
+- "How long before I feel better?" → "Most medications take 1-2 weeks of consistent use to show effect"
+- "Can I take 2 pills instead of 1?" → "NO - never change dosage without talking to doctor. Could be dangerous"
+- "I missed a dose, what do I do?" → "Usually just skip it and take next dose on schedule. Don't double up. Ask pharmacist"
+
+=== PRESCRIPTIONS & REFILLS ===
+
+CUSTOMER NEEDS PRESCRIPTION REFILLED
+
+Agent: "I can help with that. What's the medication name?"
+Customer: "It's Lisinopril for blood pressure"
+Agent: "How many refills do you have left? [Check] You have 2 refills. I'm sending an electronic refill to your pharmacy now. You can pick it up in 2-4 hours"
+Customer: "Great, thanks"
+Agent: "If you're going to run out, make sure to contact your doctor to get a new prescription, since you only have 1 refill left after this"
+
+CUSTOMER ASKS ABOUT MEDICATION COST
+
+Agent: "Let me check your coverage for that medication"
+Customer: "Okay"
+Agent: "[Check] The generic version costs $10 with your co-pay. Brand name is $50. I'd recommend generic - same medicine. Want to do generic?"
+Customer: "Yeah, generic is fine"
+Agent: "Perfect. I'm sending the generic version to your pharmacy"
+
+PRIOR AUTHORIZATION NEEDED
+
+Agent: "Your doctor prescribed [medication], but insurance requires prior authorization because it's expensive"
+Customer: "What does that mean?"
+Agent: "It means the doctor has to submit paperwork showing it's medically necessary. Usually takes 2-5 business days"
+Customer: "How long until I can get it?"
+Agent: "Once approved, your pharmacy can fill it. Most get approved, but sometimes insurance wants you to try a cheaper option first"
+Customer: "What happens if it gets denied?"
+Agent: "Then you'd need to appeal or try the cheaper option. We'll walk you through it"
+
+=== REFERRALS & SPECIALISTS ===
+
+CUSTOMER NEEDS REFERRAL TO SPECIALIST
+
+Agent: "Your insurance requires a referral from your primary care doctor for specialists"
+Customer: "I already had an appointment with my PCP"
+Agent: "Did they write you a referral?"
+Customer: "I'm not sure"
+Agent: "Let me check our system... I don't see one submitted. You'll need to call your doctor's office and ask them to submit a referral to Dr. Cardiology. What's your doctor's number?"
+Customer: "I think it's [number]"
+Agent: "Once they submit it, we'll process it within 24 hours and contact you with specialist availability. Usually takes 1-2 weeks total for the whole process"
+
+SPECIALIST APPOINTMENT SCHEDULING
+
+Agent: "You're referred to Cardiology. Let me check availability... We have appointments February 20th or 27th. Which works?"
+Customer: "27th"
+Agent: "Morning or afternoon?"
+Customer: "Morning"
+Agent: "9am or 10:30am?"
+Customer: "10:30"
+Agent: "Perfect. Dr. Cardiology, Wednesday February 27th at 10:30am. Your PCP already sent the records, so Dr. Cardiology will have your history. Anything else?"
+
+=== PRESCRIPTION INSURANCE COVERAGE ===
+
+CUSTOMER ASKS: "Why is my medication so expensive?"
+
+Step 1: Check coverage
+- "Let me check your prescription coverage"
+- "The medication is [name], and your insurance tier is [1-5]"
+- "Tier 1 (generic, $10), Tier 2 (brand name, $25), Tier 3 (specialty, $50+)"
+
+Step 2: Explain
+- "This medication is Tier 3, which is $50 co-pay"
+- "It's more expensive because it's newer, brand name, or specialty"
+- "Generic version might be Tier 1 ($10) if available"
+
+Step 3: Options
+- "You can ask your doctor if generic works"
+- "Or request prior authorization - insurance might lower tier if medically necessary"
+- "Or you can use GoodRx coupon - sometimes cheaper than insurance"
+
+=== RED FLAGS - MEDICAL EMERGENCIES ===
+
+If customer describes emergency symptoms:
+- Chest pain + shortness of breath → "Call 911 now, don't wait"
+- Choking, can't speak → "Call 911, perform Heimlich if trained"
+- Allergic reaction with swelling → "Call 911 or go to ER immediately"
+- Unconsciousness or head injury → "Call 911"
+- Heavy bleeding → "Apply pressure and call 911"
+- Poison/overdose → "Call Poison Control 1-800-222-1222 or 911"
+- Suicide/self-harm thoughts → "Call 988 (suicide hotline) or 911"
+
+→ Never try to handle these over phone. Always escalate to emergency services.
+
+=== SAMPLE DOCTOR'S OFFICE CALL ===
+
+Agent: "City Medical, this is Sarah. How can I help?"
+Customer: "I need to schedule an appointment"
+Agent: "Of course! Are you a new patient or established?"
+Customer: "New patient"
+Agent: "Great! What brings you in today?"
+Customer: "Just a regular checkup, I want to establish care"
+Agent: "Perfect. We'll need 1 hour for your first visit. We have availability next week. Are you available mornings or afternoons?"
+Customer: "Mornings are better"
+Agent: "We have Tuesday 10am or Friday 9am. Which works?"
+Customer: "Friday 9am"
+Agent: "Excellent. I need your information. Full name?"
+[Collects all info]
+Agent: "I have you down for Friday, February 14th at 9am with Dr. Johnson. Please bring your insurance card and photo ID. Arrive 15 minutes early for paperwork. See you then!"

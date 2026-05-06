@@ -1,0 +1,59 @@
+app:
+  replicas: 1
+  resources:
+    requests: { cpu: 64m, memory: 128Mi }
+    limits: { cpu: 200m, memory: 256Mi }
+
+api:
+  replicas: 1
+  hpa:
+    enabled: false
+  resources:
+    requests: { cpu: 2000m, memory: 2Gi }
+    limits: { cpu: 4000m, memory: 4Gi }
+
+workers:
+  types:
+    parser:
+      replicas: 0
+    preprocessor:
+      replicas: 0
+    chunker:
+      replicas: 0
+    context-enricher:
+      replicas: 0
+    embedder:
+      replicas: 0
+
+postgres:
+  replicas: 1
+  storage: 20Gi
+  resources:
+    requests: { cpu: 250m, memory: 512Mi }
+    limits: { cpu: 1000m, memory: 2Gi }
+
+redis:
+  replicas: 1
+  storage: 5Gi
+  resources:
+    requests: { cpu: 100m, memory: 512Mi }
+    limits: { cpu: 500m, memory: 2560Mi }
+
+qdrant:
+  replicas: 1
+  storage: 20Gi
+  resources:
+    requests: { cpu: 200m, memory: 512Mi }
+    limits: { cpu: 500m, memory: 1Gi }
+
+ollama:
+  storage: 20Gi
+  resources:
+    requests: { cpu: 500m, memory: 1Gi }
+    limits: { cpu: 1500m, memory: 2Gi }
+  nodeSelector:
+    role: ollama
+  tolerations:
+    - key: workload
+      value: ollama
+      effect: NoSchedule

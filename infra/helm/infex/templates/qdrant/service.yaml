@@ -1,0 +1,21 @@
+{{- if .Values.qdrant.enabled }}
+apiVersion: v1
+kind: Service
+metadata:
+  name: qdrant
+  namespace: {{ include "infex.namespace" . }}
+  labels:
+    app: qdrant
+    {{- include "infex.labels" . | nindent 4 }}
+spec:
+  type: ClusterIP
+  ports:
+    - port: {{ .Values.qdrant.port }}
+      targetPort: {{ .Values.qdrant.port }}
+      name: http
+    - port: {{ .Values.qdrant.grpcPort }}
+      targetPort: {{ .Values.qdrant.grpcPort }}
+      name: grpc
+  selector:
+    app: qdrant
+{{- end }}

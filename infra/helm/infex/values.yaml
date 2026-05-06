@@ -1,0 +1,212 @@
+global:
+  namespace: infex
+  domain: infex.chorus-ai.co
+  apiDomain: api-infex.chorus-ai.co
+  storageClass: gp2
+  imageRegistry: ""
+
+nameOverride: ""
+fullnameOverride: ""
+
+app:
+  image:
+    repository: infex-app
+    tag: latest
+    pullPolicy: IfNotPresent
+  replicas: 1
+  port: 3000
+  resources:
+    requests:
+      cpu: 64m
+      memory: 128Mi
+    limits:
+      cpu: 200m
+      memory: 256Mi
+  livenessProbe:
+    path: /api/health
+    initialDelaySeconds: 30
+    periodSeconds: 20
+  readinessProbe:
+    path: /api/health
+    initialDelaySeconds: 10
+    periodSeconds: 10
+  env:
+    NEXT_PUBLIC_API_URL: ""
+
+api:
+  image:
+    repository: infex-api
+    tag: latest
+    pullPolicy: IfNotPresent
+  replicas: 1
+  port: 4000
+  resources:
+    requests:
+      cpu: 200m
+      memory: 256Mi
+    limits:
+      cpu: 500m
+      memory: 512Mi
+  livenessProbe:
+    path: /health
+    initialDelaySeconds: 30
+    periodSeconds: 20
+  readinessProbe:
+    path: /health
+    initialDelaySeconds: 10
+    periodSeconds: 10
+  hpa:
+    enabled: false
+    minReplicas: 1
+    maxReplicas: 10
+    cpuUtilization: 70
+  env:
+    API_PORT: "4000"
+    NODE_ENV: production
+    LOG_LEVEL: info
+    EMBEDDING_PROVIDER: ollama
+    OLLAMA_MODEL: nomic-embed-text-v2-moe
+    OPENROUTER_MODEL: "qwen/qwen3-235b-a22b-2507"
+    UPLOADS_DIR: /app/uploads
+    QUEUE_CONCURRENCY: "10"
+    QUEUE_RATE_LIMIT_MAX: "100"
+    QUEUE_RATE_LIMIT_DURATION: "60000"
+    ENABLE_RERANKING: "false"
+    RERANK_MODEL: "llama3.2"
+    VLM_ENABLED: "true"
+    VLM_MODEL: "qwen/qwen3.5-flash-02-23"
+
+workers:
+  image:
+    repository: infex-api
+    tag: latest
+    pullPolicy: IfNotPresent
+  types:
+    parser:
+      replicas: 1
+      resources:
+        requests: { cpu: 100m, memory: 128Mi }
+        limits: { cpu: 500m, memory: 512Mi }
+    preprocessor:
+      replicas: 1
+      resources:
+        requests: { cpu: 100m, memory: 128Mi }
+        limits: { cpu: 500m, memory: 512Mi }
+    chunker:
+      replicas: 1
+      resources:
+        requests: { cpu: 100m, memory: 128Mi }
+        limits: { cpu: 500m, memory: 512Mi }
+    context-enricher:
+      replicas: 1
+      resources:
+        requests: { cpu: 250m, memory: 256Mi }
+        limits: { cpu: 1000m, memory: 1Gi }
+    embedder:
+      replicas: 1
+      resources:
+        requests: { cpu: 500m, memory: 512Mi }
+        limits: { cpu: 1000m, memory: 1Gi }
+
+postgres:
+  enabled: true
+  image: postgres:15-alpine
+  replicas: 1
+  port: 5432
+  storage: 20Gi
+  resources:
+    requests:
+      cpu: 250m
+      memory: 512Mi
+    limits:
+      cpu: 1000m
+      memory: 2Gi
+  config:
+    POSTGRES_USER: postgres
+    POSTGRES_DB: infex
+
+redis:
+  enabled: true
+  image: redis:alpine
+  replicas: 1
+  port: 6379
+  storage: 5Gi
+  resources:
+    requests:
+      cpu: 100m
+      memory: 512Mi
+    limits:
+      cpu: 500m
+      memory: 2560Mi
+  config:
+    maxmemory: 2gb
+    maxmemoryPolicy: noeviction
+
+qdrant:
+  enabled: true
+  image: qdrant/qdrant:latest
+  replicas: 1
+  port: 6333
+  grpcPort: 6334
+  storage: 20Gi
+  resources:
+    requests:
+      cpu: 200m
+      memory: 512Mi
+    limits:
+      cpu: 500m
+      memory: 1Gi
+
+ollama:
+  enabled: true
+  image: ollama/ollama:latest
+  model: nomic-embed-text-v2-moe
+  port: 11434
+  storage: 20Gi
+  resources:
+    requests:
+      cpu: 500m
+      memory: 1Gi
+    limits:
+      cpu: 1500m
+      memory: 2Gi
+  nodeSelector: {}
+  tolerations: []
+  gpu:
+    enabled: false
+    resources:
+      limits:
+        nvidia.com/gpu: 1
+
+ingress:
+  enabled: true
+  className: nginx
+  annotations:
+    nginx.ingress.kubernetes.io/ssl-redirect: "true"
+    nginx.ingress.kubernetes.io/proxy-body-size: "100m"
+    nginx.ingress.kubernetes.io/proxy-read-timeout: "600"
+    nginx.ingress.kubernetes.io/proxy-send-timeout: "600"
+  tls:
+    enabled: true
+    clusterIssuer: letsencrypt-prod
+
+networkPolicies:
+  enabled: true
+
+secrets:
+  betterAuthSecret: ""
+  openrouterApiKey: ""
+  postgresPassword: ""
+
+external:
+  postgresHost: ""
+  postgresPort: "5432"
+  postgresUser: ""
+  postgresPassword: ""
+  postgresDb: "infex"
+  postgresUrl: ""
+  redisHost: ""
+  redisPort: "6379"
+  redisUrl: ""
+  qdrantHost: ""
+  qdrantUrl: ""

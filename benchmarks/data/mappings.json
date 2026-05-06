@@ -1,0 +1,15 @@
+{
+  "Infex": {
+    "appointment_scheduling_guide": "b26fbf4d-688b-47cf-9dcd-93e2bfcc8390",
+    "banking_financial_services": "58652853-e5eb-47a5-8c68-b2672a76fd90",
+    "billing_payments_guide": "48639f62-bd84-4230-a3b3-da017a19bbd4",
+    "customer_service_faq": "cff7fcea-1e70-425f-9328-e36c104f06d3",
+    "ecommerce_returns": "68b13e34-459a-4148-b84b-6f1effb71a57",
+    "healthcare_medical": "da21d1d5-e31b-4010-938f-ad40516cdb13",
+    "hotel_travel_management": "6eb21909-5f90-425c-8b8d-90e21da3a3f5",
+    "order_tracking_guide": "b39cedcd-3da9-4f24-b29c-3d95645547d4",
+    "sales_training_guide": "78aa28a1-36bf-43ed-a170-433b8ae0714d",
+    "technical_support_guide": "e3ed447c-7964-4eee-a1d5-9fada96d9961",
+    "telecommunications_internet": "96e90617-0d74-4294-9d38-3cc6ad0b9cdb"
+  }
+}

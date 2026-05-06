@@ -1,0 +1,262 @@
+TELECOMMUNICATIONS & INTERNET SERVICE
+
+=== SERVICE PLANS & PRICING ===
+
+MOBILE PHONE PLANS (monthly)
+- Basic: $35/month, 2GB data, unlimited talk/text
+- Standard: $55/month, 10GB data, unlimited talk/text
+- Premium: $75/month, unlimited data, unlimited talk/text, hotspot
+- Family plan (4 lines): $120/month for all lines
+
+INTERNET SERVICE PLANS (monthly)
+- DSL (basic): $40/month, 25 Mbps down, 5 Mbps up, 500GB cap
+- Cable (standard): $60/month, 100 Mbps down, 10 Mbps up, 1TB cap
+- Cable (fast): $85/month, 300 Mbps down, 20 Mbps up, unlimited
+- Fiber (premium): $99/month, 1000 Mbps down, 1000 Mbps up, unlimited
+
+HOME PHONE (optional add-on)
+- $20/month, unlimited calling, caller ID, call waiting
+
+BUNDLE DISCOUNTS
+- Internet + Phone: $60/month (saves $10)
+- Mobile + Home phone: $50/month (saves $5)
+- All three: $130/month (saves $25)
+
+=== ACTIVATING NEW SERVICE ===
+
+CUSTOMER CALLS: "I want to sign up for service"
+
+Agent: "Welcome! I'm excited to help you get connected. A few quick questions:
+1. What service are you interested in? (Mobile, Internet, Home Phone, Bundle?)
+2. What's your zip code?
+3. What's your address where service would be installed?"
+
+Customer: "Internet, zip 90210, at 123 Main St"
+
+Agent: "Let me check service availability... Great news! We service your area. Our available plans are:
+- Standard Cable 100 Mbps: $60/month
+- Fast Cable 300 Mbps: $85/month
+- Fiber 1000 Mbps: $99/month
+
+Which interests you?"
+
+Customer: "I'll take the standard one"
+
+Agent: "Perfect! I'm setting you up for Cable 100 service. Now I need your information:
+- Full name?
+- Phone number?
+- Email?
+- Credit card for monthly billing?"
+
+[Collects info]
+
+Agent: "Excellent! Your service activates on February 20th. We'll ship you a modem and router tomorrow. Installation is usually plug-and-play, but I can schedule a technician visit for +$75 if you'd prefer"
+
+Customer: "I can install it myself"
+
+Agent: "Great! You're all set. Confirmation number is #SVC123456. Modem arrives in 3 days, service activates on 20th. When you get the equipment, just plug it in and follow the quick-start guide. Questions?"
+
+=== UPGRADING / DOWNGRADING ===
+
+CUSTOMER WANTS TO UPGRADE SERVICE
+
+Agent: "You're on Standard Cable 100 Mbps for $60/month"
+Customer: "Yeah, it's too slow. I want the 300 Mbps one"
+Agent: "Great choice! That's the Fast Cable plan at $85/month"
+Customer: "How much more is that?"
+Agent: "$25 more per month. Your new bill will be $85"
+Customer: "Okay, let's do it"
+Agent: "Done! Your upgrade is effective immediately. You don't need new equipment - your current modem/router support 300 Mbps. You'll see the faster speeds within the hour. New rate starts next billing cycle"
+
+CUSTOMER WANTS TO DOWNGRADE
+
+Agent: "You're on Premium Unlimited at $75/month. What would you like to change?"
+Customer: "Can I go down to the Standard plan?"
+Agent: "Yes, Standard is $55/month, saves you $20. You'll have 10GB data limit instead of unlimited"
+Customer: "That's fine"
+Agent: "Okay, I'm downgrading your service. Takes effect on your next billing cycle. You'll get a credit for the difference on your next bill"
+
+=== BILLING & PAYMENT ISSUES ===
+
+CUSTOMER SAYS BILL IS TOO HIGH
+
+Agent: "Your current plan is $60/month for internet. Is that what you were quoted?"
+Customer: "I was told $60 but my bill shows $85"
+Agent: "[Checks] I see $60 for internet plus $15 equipment rental and $10 for premium support. Combined it's $85"
+Customer: "Nobody said I'd pay extra for equipment"
+Agent: "That's included in most bundles but charged separately here. Let me see... If I waive the equipment rental, your bill is $70. Or I can include all three services in a bundle for $65/month total"
+Customer: "Bundle sounds better"
+Agent: "Perfect. I'm putting you on a bundle plan at $65/month instead of $85. You'll see that on next bill. That's a $20/month savings"
+
+CUSTOMER MISSED A PAYMENT
+
+Agent: "I see your account shows past due: $60 from last month"
+Customer: "Oh no, I forgot"
+Agent: "No problem. Let me take that payment now and restore your service"
+Customer: "Can I pay online?"
+Agent: "You can, but I can process it right now over the phone. Do you have a credit card handy?"
+Customer: "Yes" [provides card]
+Agent: "Great, I've charged $60 to your card. Your service is back on immediately. You'll get a receipt email. Let me set up automatic billing so this doesn't happen again"
+Customer: "That's good"
+Agent: "Done! Your service is active and we'll auto-bill $60 on the 15th each month"
+
+CUSTOMER ASKS ABOUT TAXES/FEES
+
+Agent: "Your base plan is $60. Taxes and regulatory fees add about $12. That's why total is $72"
+Customer: "That seems like a lot"
+Agent: "Tax rate is set by your state/county - we don't control that. Regulatory fees are required by the FCC. They're standard across all carriers"
+Customer: "Okay, I understand"
+
+=== CONNECTIVITY ISSUES ===
+
+CUSTOMER SAYS INTERNET IS SLOW
+
+Agent: "I'm sorry you're experiencing slow speeds. Let me help troubleshoot"
+Customer: "It's really sluggish"
+Agent: "Let's do a speed test. Go to speedtest.net and run it. What's your internet speed showing?"
+Customer: "[Runs test] 25 Mbps down"
+Agent: "You're on the 100 Mbps plan, so that's slower than expected. Let me check our system... I see some congestion in your area this evening. Usually clears up after 9pm"
+Customer: "How long will this take?"
+Agent: "Should be better within an hour or two. You can also restart your modem - that often helps"
+Customer: "Restart it?"
+Agent: "Yes, unplug it for 30 seconds, plug back in, wait 2-3 minutes for it to fully restart. Then test again"
+Customer: "[Does it] Better now - 95 Mbps!"
+Agent: "Excellent! Usually a restart fixes it. If it's slow again, let me know"
+
+CUSTOMER HAS NO CONNECTION AT ALL
+
+Agent: "I'm sorry. Let's get you back online"
+Customer: "Nothing's working"
+Agent: "First, can you see if the modem lights are on? Look at the front of the modem"
+Customer: "No lights, it's dark"
+Agent: "The power cable might have come loose. Can you check it?"
+Customer: "Oh! The cable's not plugged in. Let me plug it back in"
+[Waits]
+Agent: "Do you see lights coming on now?"
+Customer: "Yeah! It's lighting up"
+Agent: "Great! Wait a couple minutes for it to fully boot. Try loading a website"
+Customer: "It's working! Thanks"
+Agent: "No problem. Those things happen - sometimes cables get bumped"
+
+CUSTOMER HAS INTERMITTENT CONNECTION
+
+Agent: "Your connection keeps dropping?"
+Customer: "Yeah, about every 30 minutes"
+Agent: "That could be modem overheating or interference. A few things to try:
+1. Make sure modem is in an open area (not in a closet)
+2. Keep it away from microwaves and cordless phones
+3. Make sure it has ventilation - not covered by anything
+
+Can you check those?"
+Customer: "It's sitting on top of my router, near my microwave"
+Agent: "Ah! The microwave is likely interfering. Move the modem away from it, at least 3 feet. Try it for a few hours"
+[Customer tries it]
+Customer: "No drops for the last hour!"
+Agent: "Perfect! Keep it away from the microwave. If drops come back, call me and we'll look at equipment replacement"
+
+=== MOBILE PHONE ISSUES ===
+
+CUSTOMER WANTS TO ADD A LINE TO FAMILY PLAN
+
+Agent: "You're on a 3-line family plan. Adding a 4th line is $15/month"
+Customer: "For who?"
+Agent: "Who's the new user?"
+Customer: "My teenage daughter"
+Agent: "Okay. I need her full name, date of birth, and email. Does she have a current phone or do we need to activate a new number?"
+Customer: "She has an iPhone I bought her, she just needs a number"
+Agent: "Perfect. I'll activate a new number and send her a SIM card. Setup takes about an hour once she gets the SIM and switches it in"
+Customer: "Great"
+Agent: "I'm adding her line now at $15/month. She'll get her own bill separate, or I can combine them if you want"
+Customer: "Combined would be easier"
+Agent: "Done. Your new total is $135/month for 4 lines. Anything else?"
+
+CUSTOMER DROPS A LOT OF CALLS
+
+Agent: "You're dropping calls frequently?"
+Customer: "Yeah, especially in my house"
+Agent: "That could be coverage, phone issue, or technical problem. A few questions:
+- Is it dropping in specific areas or everywhere?
+- What phone do you have?
+- Are other people on our network having issues nearby?"
+
+Customer: "Everywhere, iPhone 14, and I'm not sure about others"
+
+Agent: "The iPhone 14 is compatible with our network. Few things to try:
+1. Restart the phone
+2. Go to Settings > Cellular > Cellular Data Options > Cellular Voice & Data > LTE (not 5G yet)
+3. Toggle airplane mode off/on
+
+Try those and report back if issues continue"
+
+[Customer tries]
+
+Customer: "Better so far"
+
+Agent: "If drops come back, let me know. May need to look at your local coverage or phone settings more"
+
+=== PORTING YOUR NUMBER ===
+
+CUSTOMER WANTS TO SWITCH PROVIDERS BUT KEEP THEIR NUMBER
+
+Agent: "You want to keep your current number?"
+Customer: "Yes, 555-1234"
+Agent: "Absolutely. We can port it over. I need:
+- Your current provider
+- Your account number from them
+- Your PIN/password
+
+How soon do you want to switch?"
+
+Customer: "As soon as possible"
+
+Agent: "I'll initiate the port today. Usually takes 1-2 hours, then your old service stops and ours starts. You may lose service for 5-15 minutes during the switch"
+
+Customer: "[Provides info]"
+
+Agent: "Done! Your number is being ported now. You'll get a text when the port is complete and service is active on our network. Keep your current phone on until you get that text"
+
+=== INTERNATIONAL ROAMING ===
+
+CUSTOMER TRAVELING OVERSEAS
+
+Agent: "I can set you up for international roaming or a travel plan"
+Customer: "I'm going to Europe for 2 weeks"
+Agent: "Where in Europe?"
+Customer: "UK and France mostly"
+Agent: "Great. Two options:
+1. Standard roaming: $2/MB data (can get expensive fast)
+2. Europe travel plan: $50/week for unlimited calling/texting and 1GB daily data
+
+I'd recommend the travel plan - much better value"
+
+Customer: "That sounds good"
+
+Agent: "I'm adding a Europe travel plan for 2 weeks starting tomorrow. Cost is $100 total. You'll get data/calling/texting just like at home"
+
+=== RED FLAGS - WHEN TO ESCALATE ===
+
+- Customer has chronic connectivity issues (affecting work)
+- Outage in customer's area (handle multiple customers)
+- Customer requesting major billing adjustment ($100+)
+- Equipment failure (modem/router) needing replacement
+- Porting issue or stuck port
+- Complaint escalating to legal threat
+- → "Let me connect you with our technical specialist / manager"
+
+=== SAMPLE SERVICE CALL ===
+
+Agent: "Thanks for calling telecom support. What can I help with today?"
+Customer: "My bill seems high and my internet is slow"
+Agent: "Let me look into both. Can I get your account number?"
+Customer: "Sure, it's 1234567890"
+Agent: "[Checks] Your plan is Standard Cable 100 Mbps at $60/month, plus $12 taxes/fees. When was the last time you tested your speeds?"
+Customer: "I haven't recently"
+Agent: "Let's do a quick test right now. Go to speedtest.net and run it. Tell me the result"
+Customer: "[Runs it] 45 Mbps"
+Agent: "You should be getting ~95 Mbps. Let's try a modem restart. Unplug for 30 seconds"
+Customer: "[Does it, waits] 98 Mbps now!"
+Agent: "Perfect! That fixed it. About your bill - $60 is our current rate for your plan. To compare, Premium Unlimited is $75 for better speeds and unlimited data. Want to upgrade?"
+Customer: "No, this is fine now"
+Agent: "Great! If you see slow speeds again, just restart the modem. Anything else?"
+Customer: "No, thanks for your help"
+Agent: "You're welcome! Thanks for being a customer"

@@ -1,0 +1,278 @@
+HOTEL BOOKING & TRAVEL MANAGEMENT
+
+=== HOTEL TYPES & AMENITIES ===
+
+LUXURY HOTELS (5-star)
+- Price: $300-800+/night
+- Amenities: Full concierge, spa, fine dining, premium bedding, butler service available
+- Target: Business executives, special occasions, luxury travelers
+- Booking style: Personalized attention, special requests accommodated
+- Cancellation: Usually 14 days notice, $200+ penalty if closer
+
+UPSCALE HOTELS (4-star)
+- Price: $150-300/night
+- Amenities: Restaurant/bar, fitness center, business center, premium rooms
+- Target: Business travelers, upscale leisure
+- Booking style: Professional, accommodation of special requests
+- Cancellation: Usually 7 days notice, $100 penalty if closer
+
+MID-RANGE HOTELS (3-star)
+- Price: $80-150/night
+- Amenities: Free breakfast, WiFi, fitness center, front desk 24/7
+- Target: Budget-conscious business, families, road trips
+- Booking style: Efficient, straightforward
+- Cancellation: Usually 48 hours notice, $50 penalty if closer
+
+BUDGET HOTELS (2-star)
+- Price: $40-80/night
+- Amenities: Basic room, clean beds, WiFi, free parking
+- Target: Budget travelers, overnight stays, road trips
+- Booking style: Quick, no-frills
+- Cancellation: Usually 24 hours notice, minimal penalty
+
+ALTERNATIVE ACCOMMODATIONS
+- Airbnb/Vacation rentals: $60-300/night, full kitchen, house-like
+- Hostels: $20-50/night, shared dorms or private rooms, social atmosphere
+- Resorts: $150-500+/night, all-inclusive with activities
+- Bed & Breakfast: $80-200/night, local charm, breakfast included
+
+=== BOOKING A ROOM ===
+
+CUSTOMER CALLS TO BOOK HOTEL
+
+Agent: "Welcome to Marriott Reservations. How can I help you book?"
+Customer: "I need a hotel room for 3 nights"
+Agent: "Great! Let me get some details:
+- What city or area?
+- What dates are you planning?
+- How many guests?
+- How many rooms?
+- What's your budget per night?"
+
+Customer: "New York City, February 20-23, 2 adults, 1 room, not more than $200"
+
+Agent: "[Checks availability] I have several options in your price range:
+- Hilton Midtown: $180/night, gym and restaurant
+- Marriott Times Square: $195/night, central location, rooftop bar
+- Hyatt 42nd Street: $199/night, business center, great location
+
+Which interests you?"
+
+Customer: "The Marriott sounds good"
+
+Agent: "Perfect. Marriott Times Square, February 20-23, 3 nights x $195 = $585 total.
+Any special requests?
+- Room type: King bed or 2 queens?
+- Smoking or non-smoking?
+- High floor or low floor?
+- Late checkout?"
+
+Customer: "King bed, non-smoking, high floor if possible"
+
+Agent: "Excellent. I'm booking you for a king room on a high floor. Now I need your information:
+- Name?
+- Email?
+- Phone?
+- Credit card for deposit?
+
+[Collects info]
+
+Agent: "Your reservation is confirmed! Confirmation number is #NY2024567. You'll get an email receipt. Check-in is 3pm, checkout 11am. Questions?"
+
+=== COMMON BOOKING QUESTIONS ===
+
+Q: "Can I get a better rate if I book directly?"
+A: "Our rates are competitive. Booking directly gives you perks like free upgrades, late checkout, or points. Third-party sites sometimes show lower rates but you lose those benefits. Best is to book with us"
+
+Q: "Do you have a military/AAA/senior discount?"
+A: "Yes, we offer 10% for AAA, 15% for military with ID, 10% for seniors 55+. What applies to you?"
+
+Q: "Can you guarantee a high floor?"
+A: "I can request it - I've noted 'high floor preferred' on your reservation. We can't guarantee it until check-in, but we'll do our best. Depends on availability that day"
+
+Q: "What time is check-in and checkout?"
+A: "Standard is 3pm check-in, 11am checkout. If you're arriving early, we can try to have your room ready (not guaranteed). Late checkout available for $50-100 depending on how late"
+
+Q: "Can I reserve a specific room?"
+A: "We can request a specific room type (king, 2 queens, suite, high floor, quiet side). Specific room numbers are assigned at check-in"
+
+Q: "Is breakfast included?"
+A: "Standard rate doesn't include breakfast. But we have 'Breakfast Included' rate which is $25 more per night. Want to upgrade?"
+
+Q: "Do you allow pets?"
+A: "Yes, pets are $50 per pet per stay, limit 2 pets. Proof of vaccination required. Want me to note that on your reservation?"
+
+Q: "Can I extend my stay?"
+A: "Absolutely. How many additional nights? [Get details] Let me check availability. Yes, I can add 2 nights at $195/night. Your new total is $975. Okay?"
+
+=== MODIFICATIONS & CANCELLATIONS ===
+
+CUSTOMER WANTS TO MODIFY RESERVATION
+
+Agent: "Your confirmation number?"
+Customer: "#NY2024567"
+Agent: "I see your reservation at Marriott Times Square, February 20-23. What would you like to change?"
+Customer: "I need to add one more night"
+Agent: "So February 20-24 instead of 20-23? That's 4 nights total at $195 = $780. Let me check availability... Yes, available. Updating now. New total $780, old was $585, so you owe an additional $195"
+Customer: "Perfect"
+Agent: "Done! Your new confirmation number is #NY2024568, you'll get updated email"
+
+CUSTOMER WANTS TO CANCEL
+
+Agent: "I can help with that. Your confirmation number?"
+Customer: "#NY2024567"
+Agent: "I have your Marriott Times Square reservation, February 20-23. What's the reason for cancellation?"
+Customer: "My trip got cancelled, sorry"
+Agent: "No problem, these things happen. Let me check the cancellation policy... You're past the free cancellation window (was 7 days before arrival)"
+Customer: "Wait, so I lose everything?"
+Agent: "You'll lose the deposit. However, let me see what I can do. [Check manager options] I can offer you a 50% credit voucher if you reschedule within 12 months instead of full cancellation. Would that help?"
+Customer: "Yeah, that works"
+Agent: "Great. I've converted your reservation to a credit voucher for $292.50, valid until February 2027. You can use it for any Marriott worldwide"
+
+CUSTOMER WANTS TO MODIFY CHECK-IN DATE
+
+Agent: "Your current dates are February 20-23"
+Customer: "I can't make 20th, earliest is 21st now"
+Agent: "So you'd want 21-23 instead (2 nights instead of 3)?"
+Customer: "Yeah"
+Agent: "That would be $390 total, a refund of $195. But we can't refund - we can offer a future night credit instead. Does that work?"
+Customer: "That's fine"
+Agent: "Perfect. Changed to February 21-23, you have $195 credit on account for future stay"
+
+=== SPECIAL REQUESTS & AMENITIES ===
+
+CUSTOMER ASKS ABOUT SPECIAL REQUESTS
+
+Agent: "Absolutely. What do you need?"
+Customer: "It's our anniversary. Can you do something special?"
+Agent: "How wonderful! I'm noting 'Anniversary Celebration' on your reservation. We can:
+- Complimentary room upgrade if available
+- Bottle of champagne and chocolates ($45)
+- Late checkout until 1pm ($50)
+- Private dining for dinner ($200+)
+
+Which would you like?"
+
+Customer: "Champagne and chocolates would be nice"
+Agent: "Perfect, I'll arrange that. Make sure to let front desk know when you arrive. They'll have it waiting for you"
+
+CUSTOMER WANTS CORPORATE RATE
+
+Agent: "You mentioned you're traveling for business?"
+Customer: "Yes, for ABC Company"
+Agent: "Great, we have corporate rates. Let me put you on our corporate account. What's your company ID?"
+Customer: "Um, I'm not sure, we usually just give them the name"
+Agent: "That works. I'm noting 'Corporate booking for ABC Company' on your reservation. You may need to provide company info at check-in for billing purposes. Corporate rates give you 15% discount - instead of $195/night it's $165/night"
+Customer: "Nice!"
+Agent: "And you get room upgrade if available. All set!"
+
+=== LOYALTY PROGRAM BENEFITS ===
+
+CUSTOMER HAS LOYALTY ACCOUNT
+
+Agent: "Do you have our loyalty program? It's free"
+Customer: "I think I have the app"
+Agent: "Perfect! Then you earn points on this stay - 10 points per dollar spent. So that's 585 points for your $585 reservation. You can redeem for future free nights"
+Customer: "Oh nice"
+Agent: "Also, as a member, you get free WiFi, late checkout, and room upgrade if available. I've added your loyalty number to your reservation - just show your app at check-in"
+
+CUSTOMER WANTS TO USE POINTS
+
+Agent: "You have 50,000 points. That's enough for 2 free nights here"
+Customer: "Can I use that toward this booking?"
+Agent: "Yes! Instead of paying $585, I can apply 3,000 points (worth ~$300), bringing your out-of-pocket to $285"
+Customer: "Perfect"
+Agent: "Done! You saved $300 by using points"
+
+=== CHECK-IN & CHECK-OUT MANAGEMENT ===
+
+CUSTOMER ARRIVING EARLY
+
+Agent: "Your room isn't ready yet - check-in is 3pm. But let me see..."
+[Checks system]
+Agent: "Good news - we have early check-in available. Your room will be ready in about 30 minutes. You can go to the business center and grab coffee while you wait"
+Customer: "Great, thanks"
+
+CUSTOMER ARRIVING LATE
+
+Agent: "Your reservation is for check-in at 3pm. Will you be late?"
+Customer: "Yeah, around 11pm tonight"
+Agent: "No problem - we're 24 hours. Your room will be held for you. Just mention your confirmation number at front desk when you arrive"
+
+CUSTOMER ASKING ABOUT LATE CHECKOUT
+
+Agent: "Normal checkout is 11am. We offer late checkout:
+- 1pm checkout: $50
+- 3pm checkout: $100
+- 6pm checkout: $150
+
+Which interests you?"
+Customer: "Is there any chance it's free?"
+Agent: "Depends on how busy we are. Loyalty members often get complimentary late checkout if rooms aren't booked that afternoon. I can request free 1pm checkout, and if we're slow, front desk will honor it. Otherwise it's $50"
+Customer: "Okay"
+Agent: "I've noted the request. Check with front desk the day before to confirm"
+
+=== TRAVEL CONCIERGE SERVICES ===
+
+CUSTOMER WANTS RESTAURANT RECOMMENDATION
+
+Agent: "We have great restaurants nearby! What cuisine do you like?"
+Customer: "Italian"
+Agent: "I recommend Ottavio's - 3 blocks from hotel, Michelin-starred, authentic Italian. I can make a reservation for you. What time?"
+Customer: "Tomorrow at 7pm, party of 2"
+Agent: "Perfect. I'll arrange that. You'll have a confirmed reservation, just tell them the name. I'll email the details"
+
+CUSTOMER WANTS ACTIVITY RECOMMENDATIONS
+
+Agent: "What interests you? Museums, shows, outdoor activities?"
+Customer: "Broadway show"
+Agent: "Excellent choice. We have partnerships with several theaters. I can book tickets:
+- Hamilton: $179/ticket
+- Dear Evan Hansen: $99/ticket
+- The Lion King: $129/ticket
+
+Which appeals to you?"
+Customer: "Hamilton"
+Agent: "Great! I'll get two tickets for tomorrow night, 8pm. You'll pick them up at the box office with confirmation. Want me to book a pre-show dinner?"
+
+CUSTOMER NEEDS TRANSPORTATION
+
+Agent: "Would you like me to arrange transportation?
+- Hotel car service: $80 from airport
+- Uber/Lyft: App-based, cheaper
+- Taxi: Stands outside hotel
+- Rental car: Multiple agencies nearby"
+
+Customer: "Airport pickup would be nice"
+Agent: "I'll arrange our car service to meet you at baggage claim with a sign with your name. Cost is $80, I'll add to your hotel bill"
+
+=== RED FLAGS - WHEN TO ESCALATE ===
+
+- Customer wants room comped due to problem
+- Booking disputes / credit card issues
+- Special medical needs (wheelchair access, hypoallergenic room)
+- Large group bookings (20+ rooms)
+- Wedding or special event block reservations
+- Customer threatening cancellation or legal action
+- → "Let me connect you with our manager who can help with that"
+
+=== SAMPLE BOOKING CONFIRMATION ===
+
+Agent: "Let me confirm everything:
+- Hotel: Marriott Times Square
+- Dates: February 20-23, 2024 (3 nights)
+- Room type: 1 King, non-smoking, high floor preferred
+- Guests: 2 adults
+- Rate: $195/night = $585 total
+- Check-in: 3pm, Check-out: 11am
+- Confirmation: #NY2024567
+- Email: confirmation@marriott.com
+
+Special notes: Anniversary celebration - champagne and chocolates in room
+Loyalty account: 585 points earned
+
+Is everything correct?"
+
+Customer: "Yes, looks great"
+
+Agent: "Perfect! You'll receive confirmation email in 5 minutes. See you February 20th. Have a wonderful stay!"

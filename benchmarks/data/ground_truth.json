@@ -1,0 +1,404 @@
+{
+  "queries": [
+    {
+      "id": "q001",
+      "query": "My battery drains too fast, what should I do?",
+      "intent": "technical_support",
+      "category": "battery_issues",
+      "relevant_docs": ["technical_support_guide.txt"],
+      "expected_keywords": ["usage intensity", "background apps", "screen brightness", "battery age", "defective"]
+    },
+    {
+      "id": "q002",
+      "query": "How do I return something I bought?",
+      "intent": "returns",
+      "category": "return_process",
+      "relevant_docs": ["ecommerce_returns.txt", "customer_service_faq.txt"],
+      "expected_keywords": ["30 days", "receipt", "refund", "return label", "condition"]
+    },
+    {
+      "id": "q003",
+      "query": "I was charged twice on my credit card",
+      "intent": "billing",
+      "category": "double_charge",
+      "relevant_docs": ["billing_payments_guide.txt", "customer_service_faq.txt"],
+      "expected_keywords": ["refund", "duplicate", "3-5 business days", "verify charges"]
+    },
+    {
+      "id": "q004",
+      "query": "Where is my package? I ordered it last week",
+      "intent": "order_tracking",
+      "category": "shipping_status",
+      "relevant_docs": ["order_tracking_guide.txt"],
+      "expected_keywords": ["tracking number", "in transit", "delivery", "carrier"]
+    },
+    {
+      "id": "q005",
+      "query": "I need to schedule a doctor's appointment",
+      "intent": "appointment",
+      "category": "medical_scheduling",
+      "relevant_docs": ["healthcare_medical.txt", "appointment_scheduling_guide.txt"],
+      "expected_keywords": ["new patient", "availability", "insurance", "co-pay"]
+    },
+    {
+      "id": "q006",
+      "query": "What's the difference between the Pro and Standard model?",
+      "intent": "sales",
+      "category": "product_comparison",
+      "relevant_docs": ["sales_training_guide.txt"],
+      "expected_keywords": ["$499", "$299", "processor", "storage", "warranty"]
+    },
+    {
+      "id": "q007",
+      "query": "My internet keeps disconnecting every few minutes",
+      "intent": "technical_support",
+      "category": "connectivity",
+      "relevant_docs": ["telecommunications_internet.txt", "technical_support_guide.txt"],
+      "expected_keywords": ["modem", "restart", "interference", "microwave", "router"]
+    },
+    {
+      "id": "q008",
+      "query": "Can I change my hotel reservation to a different date?",
+      "intent": "booking_modification",
+      "category": "hotel_change",
+      "relevant_docs": ["hotel_travel_management.txt", "appointment_scheduling_guide.txt"],
+      "expected_keywords": ["confirmation number", "availability", "rate", "credit"]
+    },
+    {
+      "id": "q009",
+      "query": "How do I open a savings account?",
+      "intent": "banking",
+      "category": "account_opening",
+      "relevant_docs": ["banking_financial_services.txt"],
+      "expected_keywords": ["interest rate", "minimum balance", "APY", "monthly fee"]
+    },
+    {
+      "id": "q010",
+      "query": "My device won't turn on at all",
+      "intent": "technical_support",
+      "category": "power_issues",
+      "relevant_docs": ["technical_support_guide.txt"],
+      "expected_keywords": ["charge", "power button", "15 seconds", "force restart", "hardware issue"]
+    },
+    {
+      "id": "q011",
+      "query": "Is my prescription covered by insurance?",
+      "intent": "healthcare",
+      "category": "insurance_coverage",
+      "relevant_docs": ["healthcare_medical.txt"],
+      "expected_keywords": ["tier", "co-pay", "generic", "prior authorization", "formulary"]
+    },
+    {
+      "id": "q012",
+      "query": "I want to cancel my subscription",
+      "intent": "billing",
+      "category": "subscription_cancel",
+      "relevant_docs": ["billing_payments_guide.txt"],
+      "expected_keywords": ["effective immediately", "billing period", "refund", "reactivate"]
+    },
+    {
+      "id": "q013",
+      "query": "The package arrived but it's damaged",
+      "intent": "shipping",
+      "category": "damaged_package",
+      "relevant_docs": ["order_tracking_guide.txt", "ecommerce_returns.txt"],
+      "expected_keywords": ["replacement", "photo", "claim", "refund", "return label"]
+    },
+    {
+      "id": "q014",
+      "query": "Can you recommend a good restaurant nearby?",
+      "intent": "concierge",
+      "category": "restaurant_recommendation",
+      "relevant_docs": ["hotel_travel_management.txt"],
+      "expected_keywords": ["cuisine", "reservation", "blocks", "recommend"]
+    },
+    {
+      "id": "q015",
+      "query": "I need to add a line to my family phone plan",
+      "intent": "telecom",
+      "category": "add_line",
+      "relevant_docs": ["telecommunications_internet.txt"],
+      "expected_keywords": ["$15/month", "SIM card", "activate", "combined bill"]
+    },
+    {
+      "id": "q016",
+      "query": "What's your return policy for electronics?",
+      "intent": "returns",
+      "category": "return_policy",
+      "relevant_docs": ["ecommerce_returns.txt", "customer_service_faq.txt"],
+      "expected_keywords": ["14 days", "original packaging", "restocking fee", "electronics"]
+    },
+    {
+      "id": "q017",
+      "query": "I forgot my password and can't log in",
+      "intent": "account",
+      "category": "password_reset",
+      "relevant_docs": ["customer_service_faq.txt", "billing_payments_guide.txt"],
+      "expected_keywords": ["reset", "email", "link", "security", "verify"]
+    },
+    {
+      "id": "q018",
+      "query": "How much will my monthly payment be for a car loan?",
+      "intent": "banking",
+      "category": "auto_loan",
+      "relevant_docs": ["banking_financial_services.txt"],
+      "expected_keywords": ["credit score", "down payment", "60 months", "APR", "rate"]
+    },
+    {
+      "id": "q019",
+      "query": "My camera is taking blurry photos",
+      "intent": "technical_support",
+      "category": "camera_issues",
+      "relevant_docs": ["technical_support_guide.txt"],
+      "expected_keywords": ["clean lens", "focus", "lighting", "case", "tap screen"]
+    },
+    {
+      "id": "q020",
+      "query": "I need a referral to see a specialist",
+      "intent": "healthcare",
+      "category": "referral",
+      "relevant_docs": ["healthcare_medical.txt"],
+      "expected_keywords": ["primary care", "HMO", "submit", "24 hours", "specialist"]
+    },
+    {
+      "id": "q021",
+      "query": "Can I get a discount if I pay annually?",
+      "intent": "billing",
+      "category": "discount",
+      "relevant_docs": ["billing_payments_guide.txt", "sales_training_guide.txt"],
+      "expected_keywords": ["20%", "annual", "monthly", "save", "switch"]
+    },
+    {
+      "id": "q022",
+      "query": "My screen keeps flickering",
+      "intent": "technical_support",
+      "category": "display_issues",
+      "relevant_docs": ["technical_support_guide.txt"],
+      "expected_keywords": ["brightness", "restart", "safe mode", "water damage", "hardware"]
+    },
+    {
+      "id": "q023",
+      "query": "I want to book a room for my anniversary",
+      "intent": "booking",
+      "category": "special_occasion",
+      "relevant_docs": ["hotel_travel_management.txt"],
+      "expected_keywords": ["champagne", "upgrade", "anniversary", "late checkout", "romantic"]
+    },
+    {
+      "id": "q024",
+      "query": "Why is my medication so expensive?",
+      "intent": "healthcare",
+      "category": "prescription_cost",
+      "relevant_docs": ["healthcare_medical.txt"],
+      "expected_keywords": ["tier", "generic", "prior authorization", "GoodRx", "co-pay"]
+    },
+    {
+      "id": "q025",
+      "query": "I think someone hacked my account",
+      "intent": "security",
+      "category": "account_compromise",
+      "relevant_docs": ["billing_payments_guide.txt", "banking_financial_services.txt"],
+      "expected_keywords": ["freeze", "password", "unauthorized", "refund", "two-factor"]
+    },
+    {
+      "id": "q026",
+      "query": "What time is checkout?",
+      "intent": "hotel",
+      "category": "checkout_time",
+      "relevant_docs": ["hotel_travel_management.txt"],
+      "expected_keywords": ["11am", "late checkout", "$50", "3pm check-in"]
+    },
+    {
+      "id": "q027",
+      "query": "I received the wrong item in my order",
+      "intent": "shipping",
+      "category": "wrong_item",
+      "relevant_docs": ["order_tracking_guide.txt", "ecommerce_returns.txt"],
+      "expected_keywords": ["correct item", "return label", "no charge", "mistake", "prepaid"]
+    },
+    {
+      "id": "q028",
+      "query": "How do I transfer money to another bank?",
+      "intent": "banking",
+      "category": "transfer",
+      "relevant_docs": ["banking_financial_services.txt"],
+      "expected_keywords": ["ACH", "wire", "routing number", "1-3 business days", "external"]
+    },
+    {
+      "id": "q029",
+      "query": "My phone keeps dropping calls",
+      "intent": "telecom",
+      "category": "call_quality",
+      "relevant_docs": ["telecommunications_internet.txt"],
+      "expected_keywords": ["coverage", "restart", "settings", "LTE", "airplane mode"]
+    },
+    {
+      "id": "q030",
+      "query": "Can I exchange this for a different size?",
+      "intent": "returns",
+      "category": "exchange",
+      "relevant_docs": ["ecommerce_returns.txt"],
+      "expected_keywords": ["ship", "return label", "size", "large", "medium"]
+    },
+    {
+      "id": "q031",
+      "query": "I have chest pain and difficulty breathing",
+      "intent": "emergency",
+      "category": "medical_emergency",
+      "relevant_docs": ["healthcare_medical.txt"],
+      "expected_keywords": ["911", "emergency", "immediately", "don't wait"]
+    },
+    {
+      "id": "q032",
+      "query": "What's the warranty on this product?",
+      "intent": "sales",
+      "category": "warranty",
+      "relevant_docs": ["sales_training_guide.txt", "customer_service_faq.txt"],
+      "expected_keywords": ["1 year", "2 years", "extended", "defects", "covers"]
+    },
+    {
+      "id": "q033",
+      "query": "I need to reschedule my haircut appointment",
+      "intent": "appointment",
+      "category": "reschedule",
+      "relevant_docs": ["appointment_scheduling_guide.txt"],
+      "expected_keywords": ["cancel", "available", "time", "stylist", "reminder"]
+    },
+    {
+      "id": "q034",
+      "query": "Why is my bill higher than usual this month?",
+      "intent": "billing",
+      "category": "bill_inquiry",
+      "relevant_docs": ["billing_payments_guide.txt", "telecommunications_internet.txt"],
+      "expected_keywords": ["equipment rental", "fees", "taxes", "usage", "breakdown"]
+    },
+    {
+      "id": "q035",
+      "query": "Do you have any payment plan options?",
+      "intent": "billing",
+      "category": "payment_plan",
+      "relevant_docs": ["billing_payments_guide.txt", "sales_training_guide.txt"],
+      "expected_keywords": ["Affirm", "interest-free", "3-month", "6-month", "12-month"]
+    },
+    {
+      "id": "q036",
+      "query": "The app keeps crashing on my phone",
+      "intent": "technical_support",
+      "category": "app_crash",
+      "relevant_docs": ["technical_support_guide.txt"],
+      "expected_keywords": ["force stop", "clear cache", "reinstall", "update", "uninstall"]
+    },
+    {
+      "id": "q037",
+      "query": "I want to upgrade my internet speed",
+      "intent": "telecom",
+      "category": "upgrade",
+      "relevant_docs": ["telecommunications_internet.txt"],
+      "expected_keywords": ["Mbps", "$85/month", "effective immediately", "modem", "faster"]
+    },
+    {
+      "id": "q038",
+      "query": "Can I keep my phone number if I switch carriers?",
+      "intent": "telecom",
+      "category": "port_number",
+      "relevant_docs": ["telecommunications_internet.txt"],
+      "expected_keywords": ["port", "account number", "PIN", "1-2 hours", "current provider"]
+    },
+    {
+      "id": "q039",
+      "query": "What's my deductible for this procedure?",
+      "intent": "healthcare",
+      "category": "insurance_deductible",
+      "relevant_docs": ["healthcare_medical.txt"],
+      "expected_keywords": ["$1,500", "used", "remaining", "80%", "co-insurance"]
+    },
+    {
+      "id": "q040",
+      "query": "I accidentally deleted important files, can I recover them?",
+      "intent": "technical_support",
+      "category": "data_recovery",
+      "relevant_docs": ["technical_support_guide.txt"],
+      "expected_keywords": ["recently deleted", "30 days", "cloud backup", "recovery service", "restore"]
+    },
+    {
+      "id": "q041",
+      "query": "Do you ship internationally?",
+      "intent": "shipping",
+      "category": "international",
+      "relevant_docs": ["order_tracking_guide.txt"],
+      "expected_keywords": ["customs", "duties", "7-14 business days", "country", "documentation"]
+    },
+    {
+      "id": "q042",
+      "query": "I need to speak to a manager",
+      "intent": "escalation",
+      "category": "manager_request",
+      "relevant_docs": ["customer_service_faq.txt", "sales_training_guide.txt"],
+      "expected_keywords": ["specialist", "supervisor", "hold", "review", "situation"]
+    },
+    {
+      "id": "q043",
+      "query": "What credit score do I need for a mortgage?",
+      "intent": "banking",
+      "category": "mortgage",
+      "relevant_docs": ["banking_financial_services.txt"],
+      "expected_keywords": ["pre-approval", "down payment", "rate", "30-year", "income"]
+    },
+    {
+      "id": "q044",
+      "query": "My package says delivered but I never got it",
+      "intent": "shipping",
+      "category": "missing_package",
+      "relevant_docs": ["order_tracking_guide.txt"],
+      "expected_keywords": ["search", "front door", "mailroom", "neighbor", "claim", "replacement"]
+    },
+    {
+      "id": "q045",
+      "query": "Can I use my rewards points for this purchase?",
+      "intent": "loyalty",
+      "category": "rewards",
+      "relevant_docs": ["hotel_travel_management.txt", "banking_financial_services.txt"],
+      "expected_keywords": ["points", "redeem", "free nights", "credit", "save"]
+    },
+    {
+      "id": "q046",
+      "query": "There's no sound coming from my speaker",
+      "intent": "technical_support",
+      "category": "audio_issues",
+      "relevant_docs": ["technical_support_guide.txt"],
+      "expected_keywords": ["volume", "mute switch", "audio output", "restart", "water damage"]
+    },
+    {
+      "id": "q047",
+      "query": "I'm traveling abroad, will my phone work?",
+      "intent": "telecom",
+      "category": "roaming",
+      "relevant_docs": ["telecommunications_internet.txt"],
+      "expected_keywords": ["roaming", "travel plan", "$50/week", "data", "Europe"]
+    },
+    {
+      "id": "q048",
+      "query": "What's the cancellation policy for my reservation?",
+      "intent": "booking",
+      "category": "cancellation_policy",
+      "relevant_docs": ["hotel_travel_management.txt", "appointment_scheduling_guide.txt"],
+      "expected_keywords": ["24 hours", "48 hours", "penalty", "fee", "free cancellation"]
+    },
+    {
+      "id": "q049",
+      "query": "My device is getting really hot",
+      "intent": "technical_support",
+      "category": "overheating",
+      "relevant_docs": ["technical_support_guide.txt"],
+      "expected_keywords": ["stop charging", "safety", "30 minutes", "cool down", "replacement"]
+    },
+    {
+      "id": "q050",
+      "query": "How do I set up automatic bill pay?",
+      "intent": "billing",
+      "category": "autopay",
+      "relevant_docs": ["billing_payments_guide.txt", "banking_financial_services.txt"],
+      "expected_keywords": ["mobile app", "payments", "schedule", "date", "free"]
+    }
+  ]
+}

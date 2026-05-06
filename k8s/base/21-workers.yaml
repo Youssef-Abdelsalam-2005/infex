@@ -1,0 +1,477 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: infex-worker-parser
+  namespace: infex
+  labels:
+    app: infex-worker
+    worker-type: parser
+spec:
+  replicas: 2
+  strategy:
+    type: RollingUpdate
+    rollingUpdate:
+      maxSurge: 1
+      maxUnavailable: 0
+  selector:
+    matchLabels:
+      app: infex-worker
+      worker-type: parser
+  template:
+    metadata:
+      labels:
+        app: infex-worker
+        worker-type: parser
+    spec:
+      containers:
+        - name: worker
+          image: infex/api:latest
+          imagePullPolicy: IfNotPresent
+          command: ["bun", "run", "src/workers/parser.worker.ts"]
+          envFrom:
+            - configMapRef:
+                name: infex-config
+          env:
+            - name: BETTER_AUTH_SECRET
+              valueFrom:
+                secretKeyRef:
+                  name: infex-secrets
+                  key: BETTER_AUTH_SECRET
+            - name: OPENROUTER_API_KEY
+              valueFrom:
+                secretKeyRef:
+                  name: infex-secrets
+                  key: OPENROUTER_API_KEY
+            - name: S3_ACCESS_KEY
+              valueFrom:
+                secretKeyRef:
+                  name: infex-secrets
+                  key: S3_ACCESS_KEY
+            - name: S3_SECRET_KEY
+              valueFrom:
+                secretKeyRef:
+                  name: infex-secrets
+                  key: S3_SECRET_KEY
+            - name: WORKER_TYPE
+              value: parser
+          resources:
+            requests:
+              memory: "128Mi"
+              cpu: "100m"
+            limits:
+              memory: "512Mi"
+              cpu: "500m"
+          livenessProbe:
+            exec:
+              command:
+                - pgrep
+                - bun
+            initialDelaySeconds: 30
+            periodSeconds: 30
+            timeoutSeconds: 5
+---
+apiVersion: autoscaling/v2
+kind: HorizontalPodAutoscaler
+metadata:
+  name: infex-worker-parser-hpa
+  namespace: infex
+spec:
+  scaleTargetRef:
+    apiVersion: apps/v1
+    kind: Deployment
+    name: infex-worker-parser
+  minReplicas: 2
+  maxReplicas: 10
+  metrics:
+    - type: External
+      external:
+        metric:
+          name: redis_queue_depth
+          selector:
+            matchLabels:
+              queue: parser
+        target:
+          type: AverageValue
+          averageValue: "10"
+    - type: Resource
+      resource:
+        name: cpu
+        target:
+          type: Utilization
+          averageUtilization: 70
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: infex-worker-preprocessor
+  namespace: infex
+  labels:
+    app: infex-worker
+    worker-type: preprocessor
+spec:
+  replicas: 2
+  strategy:
+    type: RollingUpdate
+    rollingUpdate:
+      maxSurge: 1
+      maxUnavailable: 0
+  selector:
+    matchLabels:
+      app: infex-worker
+      worker-type: preprocessor
+  template:
+    metadata:
+      labels:
+        app: infex-worker
+        worker-type: preprocessor
+    spec:
+      containers:
+        - name: worker
+          image: infex/api:latest
+          imagePullPolicy: IfNotPresent
+          command: ["bun", "run", "src/workers/preprocessor.worker.ts"]
+          envFrom:
+            - configMapRef:
+                name: infex-config
+          env:
+            - name: BETTER_AUTH_SECRET
+              valueFrom:
+                secretKeyRef:
+                  name: infex-secrets
+                  key: BETTER_AUTH_SECRET
+            - name: OPENROUTER_API_KEY
+              valueFrom:
+                secretKeyRef:
+                  name: infex-secrets
+                  key: OPENROUTER_API_KEY
+            - name: S3_ACCESS_KEY
+              valueFrom:
+                secretKeyRef:
+                  name: infex-secrets
+                  key: S3_ACCESS_KEY
+            - name: S3_SECRET_KEY
+              valueFrom:
+                secretKeyRef:
+                  name: infex-secrets
+                  key: S3_SECRET_KEY
+            - name: WORKER_TYPE
+              value: preprocessor
+          resources:
+            requests:
+              memory: "128Mi"
+              cpu: "100m"
+            limits:
+              memory: "512Mi"
+              cpu: "500m"
+---
+apiVersion: autoscaling/v2
+kind: HorizontalPodAutoscaler
+metadata:
+  name: infex-worker-preprocessor-hpa
+  namespace: infex
+spec:
+  scaleTargetRef:
+    apiVersion: apps/v1
+    kind: Deployment
+    name: infex-worker-preprocessor
+  minReplicas: 2
+  maxReplicas: 10
+  metrics:
+    - type: External
+      external:
+        metric:
+          name: redis_queue_depth
+          selector:
+            matchLabels:
+              queue: preprocessor
+        target:
+          type: AverageValue
+          averageValue: "10"
+    - type: Resource
+      resource:
+        name: cpu
+        target:
+          type: Utilization
+          averageUtilization: 70
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: infex-worker-chunker
+  namespace: infex
+  labels:
+    app: infex-worker
+    worker-type: chunker
+spec:
+  replicas: 3
+  strategy:
+    type: RollingUpdate
+    rollingUpdate:
+      maxSurge: 1
+      maxUnavailable: 0
+  selector:
+    matchLabels:
+      app: infex-worker
+      worker-type: chunker
+  template:
+    metadata:
+      labels:
+        app: infex-worker
+        worker-type: chunker
+    spec:
+      containers:
+        - name: worker
+          image: infex/api:latest
+          imagePullPolicy: IfNotPresent
+          command: ["bun", "run", "src/workers/chunker.worker.ts"]
+          envFrom:
+            - configMapRef:
+                name: infex-config
+          env:
+            - name: BETTER_AUTH_SECRET
+              valueFrom:
+                secretKeyRef:
+                  name: infex-secrets
+                  key: BETTER_AUTH_SECRET
+            - name: OPENROUTER_API_KEY
+              valueFrom:
+                secretKeyRef:
+                  name: infex-secrets
+                  key: OPENROUTER_API_KEY
+            - name: S3_ACCESS_KEY
+              valueFrom:
+                secretKeyRef:
+                  name: infex-secrets
+                  key: S3_ACCESS_KEY
+            - name: S3_SECRET_KEY
+              valueFrom:
+                secretKeyRef:
+                  name: infex-secrets
+                  key: S3_SECRET_KEY
+            - name: WORKER_TYPE
+              value: chunker
+          resources:
+            requests:
+              memory: "128Mi"
+              cpu: "100m"
+            limits:
+              memory: "512Mi"
+              cpu: "500m"
+---
+apiVersion: autoscaling/v2
+kind: HorizontalPodAutoscaler
+metadata:
+  name: infex-worker-chunker-hpa
+  namespace: infex
+spec:
+  scaleTargetRef:
+    apiVersion: apps/v1
+    kind: Deployment
+    name: infex-worker-chunker
+  minReplicas: 3
+  maxReplicas: 15
+  metrics:
+    - type: External
+      external:
+        metric:
+          name: redis_queue_depth
+          selector:
+            matchLabels:
+              queue: chunker
+        target:
+          type: AverageValue
+          averageValue: "10"
+    - type: Resource
+      resource:
+        name: cpu
+        target:
+          type: Utilization
+          averageUtilization: 70
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: infex-worker-context-enricher
+  namespace: infex
+  labels:
+    app: infex-worker
+    worker-type: context-enricher
+spec:
+  replicas: 2
+  strategy:
+    type: RollingUpdate
+    rollingUpdate:
+      maxSurge: 1
+      maxUnavailable: 0
+  selector:
+    matchLabels:
+      app: infex-worker
+      worker-type: context-enricher
+  template:
+    metadata:
+      labels:
+        app: infex-worker
+        worker-type: context-enricher
+    spec:
+      containers:
+        - name: worker
+          image: infex/api:latest
+          imagePullPolicy: IfNotPresent
+          command: ["bun", "run", "src/workers/context-enricher.worker.ts"]
+          envFrom:
+            - configMapRef:
+                name: infex-config
+          env:
+            - name: BETTER_AUTH_SECRET
+              valueFrom:
+                secretKeyRef:
+                  name: infex-secrets
+                  key: BETTER_AUTH_SECRET
+            - name: OPENROUTER_API_KEY
+              valueFrom:
+                secretKeyRef:
+                  name: infex-secrets
+                  key: OPENROUTER_API_KEY
+            - name: S3_ACCESS_KEY
+              valueFrom:
+                secretKeyRef:
+                  name: infex-secrets
+                  key: S3_ACCESS_KEY
+            - name: S3_SECRET_KEY
+              valueFrom:
+                secretKeyRef:
+                  name: infex-secrets
+                  key: S3_SECRET_KEY
+            - name: WORKER_TYPE
+              value: context-enricher
+          resources:
+            requests:
+              memory: "256Mi"
+              cpu: "250m"
+            limits:
+              memory: "1Gi"
+              cpu: "1000m"
+---
+apiVersion: autoscaling/v2
+kind: HorizontalPodAutoscaler
+metadata:
+  name: infex-worker-context-enricher-hpa
+  namespace: infex
+spec:
+  scaleTargetRef:
+    apiVersion: apps/v1
+    kind: Deployment
+    name: infex-worker-context-enricher
+  minReplicas: 2
+  maxReplicas: 10
+  metrics:
+    - type: External
+      external:
+        metric:
+          name: redis_queue_depth
+          selector:
+            matchLabels:
+              queue: context-enricher
+        target:
+          type: AverageValue
+          averageValue: "10"
+    - type: Resource
+      resource:
+        name: cpu
+        target:
+          type: Utilization
+          averageUtilization: 70
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: infex-worker-embedder
+  namespace: infex
+  labels:
+    app: infex-worker
+    worker-type: embedder
+spec:
+  replicas: 5
+  strategy:
+    type: RollingUpdate
+    rollingUpdate:
+      maxSurge: 2
+      maxUnavailable: 1
+  selector:
+    matchLabels:
+      app: infex-worker
+      worker-type: embedder
+  template:
+    metadata:
+      labels:
+        app: infex-worker
+        worker-type: embedder
+    spec:
+      containers:
+        - name: worker
+          image: infex/api:latest
+          imagePullPolicy: IfNotPresent
+          command: ["bun", "run", "src/workers/embedder.worker.ts"]
+          envFrom:
+            - configMapRef:
+                name: infex-config
+          env:
+            - name: BETTER_AUTH_SECRET
+              valueFrom:
+                secretKeyRef:
+                  name: infex-secrets
+                  key: BETTER_AUTH_SECRET
+            - name: OPENROUTER_API_KEY
+              valueFrom:
+                secretKeyRef:
+                  name: infex-secrets
+                  key: OPENROUTER_API_KEY
+            - name: S3_ACCESS_KEY
+              valueFrom:
+                secretKeyRef:
+                  name: infex-secrets
+                  key: S3_ACCESS_KEY
+            - name: S3_SECRET_KEY
+              valueFrom:
+                secretKeyRef:
+                  name: infex-secrets
+                  key: S3_SECRET_KEY
+            - name: WORKER_TYPE
+              value: embedder
+          resources:
+            requests:
+              memory: "512Mi"
+              cpu: "500m"
+            limits:
+              memory: "1Gi"
+              cpu: "1000m"
+---
+apiVersion: autoscaling/v2
+kind: HorizontalPodAutoscaler
+metadata:
+  name: infex-worker-embedder-hpa
+  namespace: infex
+spec:
+  scaleTargetRef:
+    apiVersion: apps/v1
+    kind: Deployment
+    name: infex-worker-embedder
+  minReplicas: 5
+  maxReplicas: 30
+  metrics:
+    - type: External
+      external:
+        metric:
+          name: redis_queue_depth
+          selector:
+            matchLabels:
+              queue: embedder
+        target:
+          type: AverageValue
+          averageValue: "10"
+    - type: Resource
+      resource:
+        name: cpu
+        target:
+          type: Utilization
+          averageUtilization: 70

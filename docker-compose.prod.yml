@@ -1,0 +1,118 @@
+services:
+  caddy:
+    image: caddy:2-alpine
+    restart: always
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+    depends_on:
+      - app
+      - api
+
+  app:
+    build:
+      context: ./app
+      dockerfile: Dockerfile
+      args:
+        - NEXT_PUBLIC_API_URL=https://${API_DOMAIN:-api-infex.chorus-ai.co}
+    restart: always
+    expose:
+      - "3000"
+    environment:
+      - DATABASE_URL=postgresql://postgres:${POSTGRES_PASSWORD:-postgres}@postgres:5432/infex
+      - REDIS_URL=redis://redis:6379
+      - QDRANT_URL=http://qdrant:6333
+      - OLLAMA_URL=http://ollama:11434
+      - NEXT_PUBLIC_API_URL=https://${API_DOMAIN:-api-infex.chorus-ai.co}
+    depends_on:
+      - postgres
+      - redis
+      - qdrant
+      - ollama
+
+  api:
+    build:
+      context: ./api
+      dockerfile: Dockerfile
+    restart: always
+    expose:
+      - "4000"
+    environment:
+      - DATABASE_URL=postgresql://postgres:${POSTGRES_PASSWORD:-postgres}@postgres:5432/infex
+      - REDIS_URL=redis://redis:6379
+      - QDRANT_URL=http://qdrant:6333
+      - OLLAMA_URL=http://ollama:11434
+      - EMBEDDING_PROVIDER=ollama
+      - OLLAMA_MODEL=nomic-embed-text-v2-moe
+      - API_PORT=4000
+      - UPLOADS_DIR=/app/uploads
+      - OPENROUTER_API_KEY=${OPENROUTER_API_KEY}
+      - OPENROUTER_MODEL=${OPENROUTER_MODEL:-qwen/qwen3-235b-a22b-2507}
+      - VLM_ENABLED=${VLM_ENABLED:-true}
+      - VLM_MODEL=${VLM_MODEL:-qwen/qwen3.5-flash-02-23}
+      - ENABLE_RERANKING=${ENABLE_RERANKING:-false}
+      - RERANK_MODEL=${RERANK_MODEL:-llama3.2}
+      - BETTER_AUTH_SECRET=${BETTER_AUTH_SECRET}
+      - BETTER_AUTH_URL=https://${API_DOMAIN:-api-infex.chorus-ai.co}
+      - APP_URL=https://${APP_DOMAIN:-infex.chorus-ai.co}
+      - NODE_ENV=production
+    depends_on:
+      - postgres
+      - redis
+      - qdrant
+      - ollama
+    volumes:
+      - uploads_data:/app/uploads
+
+  postgres:
+    image: postgres:15-alpine
+    restart: always
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-postgres}
+      POSTGRES_DB: infex
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+  redis:
+    image: redis:alpine
+    restart: always
+    command: redis-server --appendonly yes --maxmemory 2gb --maxmemory-policy noeviction
+    volumes:
+      - redis_data:/data
+
+  qdrant:
+    image: qdrant/qdrant:latest
+    restart: always
+    volumes:
+      - qdrant_data:/qdrant/storage
+
+  ollama:
+    image: ollama/ollama:latest
+    restart: always
+    volumes:
+      - ollama_data:/root/.ollama
+
+  ollama-pull:
+    image: ollama/ollama:latest
+    volumes:
+      - ollama_data:/root/.ollama
+    environment:
+      - OLLAMA_HOST=http://ollama:11434
+    entrypoint: ["/bin/sh", "-c", "sleep 15 && ollama pull nomic-embed-text-v2-moe"]
+    depends_on:
+      - ollama
+    restart: "no"
+
+volumes:
+  caddy_data:
+  caddy_config:
+  postgres_data:
+  redis_data:
+  qdrant_data:
+  ollama_data:
+  uploads_data:

@@ -1,0 +1,163 @@
+SALES ENABLEMENT: PRODUCT GUIDE & TALKING POINTS
+
+=== PRODUCT LINEUP ===
+
+MODEL PRO-500 (Premium)
+- Price: $499.99
+- Storage: 500GB SSD
+- RAM: 16GB DDR4
+- Processor: Intel i7-11th Gen
+- Battery: 12-hour (real-world use)
+- Warranty: 2 years included
+- Best for: Professionals, content creators, power users
+- Key differentiator: Longest battery, fastest processor in our line
+- Common objection: "It's expensive" → "With 2-year warranty included (saves $200 vs other brands) and Intel's processor, you get 3-4 years of top performance"
+
+MODEL STANDARD-300 (Mid-range)
+- Price: $299.99
+- Storage: 256GB SSD
+- RAM: 8GB DDR4
+- Processor: Intel i5-11th Gen
+- Battery: 8-hour
+- Warranty: 1 year
+- Best for: Students, casual users, business professionals
+- Key differentiator: Best value-to-performance ratio, proven reliability
+- Common objection: "Does it handle multitasking?" → "Yes, 8GB RAM handles 30+ tabs and Office/Zoom simultaneously without lag. Real customer feedback: 4.7/5 stars"
+
+MODEL BUDGET-100 (Entry-level)
+- Price: $99.99
+- Storage: 128GB SSD
+- RAM: 4GB DDR4
+- Processor: Intel Celeron 5th Gen
+- Battery: 6-hour
+- Warranty: 6 months
+- Best for: Light browsing, emails, media consumption
+- Key differentiator: Most affordable entry point, lightweight design
+- Common objection: "Will it get slow?" → "After 2 years: ~10-20% slower. But for web/email it stays snappy. We sell many units to schools that keep them 4+ years"
+
+=== COMPARISON TO COMPETITORS ===
+
+VERSUS COMPETITOR "TechMax" ($450)
+OUR ADVANTAGE: $50 cheaper, 2-year vs 1-year warranty, faster processor (i7 vs i5), 500GB vs 256GB
+THEIR ADVANTAGE: Slightly lighter weight, slightly smaller screen
+OBJECTION HANDLER: "We match their warranty + beat price + give you 50% more storage. Better value overall"
+
+VERSUS COMPETITOR "BudgetBox" ($89)
+OUR ADVANTAGE: 4GB vs 2GB RAM (2x faster multitasking), 128GB vs 64GB storage, better build quality
+THEIR ADVANTAGE: $10 cheaper
+OBJECTION HANDLER: "For $10 more, you get double the RAM and storage. Lasts longer before feeling slow. $10 is one coffee - worth it"
+
+VERSUS COMPETITOR "ProMax" ($599)
+OUR ADVANTAGE: $100 cheaper, equally fast processor, lighter weight (better for travel)
+THEIR ADVANTAGE: Slightly newer tech, bigger screen option
+OBJECTION HANDLER: "You're paying $100 premium for features most people don't use. We give you 95% of the performance for 85% of the price"
+
+=== COMMON SALES QUESTIONS & RESPONSES ===
+
+Q: "Which model should I choose?"
+A: Depends on use case. Ask: "What will you mainly do? Work/multitasking → Pro-500. School/casual browsing → Standard-300. Light emails/reading → Budget-100" Then confirm processing power needs. Most customers choose based on budget first, so ask that first.
+
+Q: "How long will it last?"
+A: Budget-100: 2-3 years, Standard-300: 3-4 years, Pro-500: 4-5 years with proper care. Battery degrades ~20% after 2 years (still usable, just charge more often). Not obsolete after warranty - just slower.
+
+Q: "What if I want to upgrade later?"
+A: Trade-in program: 20-40% credit toward newer model based on condition. Standard-300 worth ~$120 trade-in after 2 years. That brings new Pro-500 down to $380. Or keep as secondary device. Many do both.
+
+Q: "Is the warranty worth it?"
+A: Standard warranty covers defects (not accidents). Extended warranty (2 or 3 year) covers accidental damage too. For Pro-500: extended 2-year is $20 (typical repair is $150-300). Good value if you're concerned about drops. Standard-300: extended often not worth it (budget model, easier to replace).
+
+Q: "Can I return it if I don't like it?"
+A: Yes, 30-day money-back guarantee. Keep all packaging. Unopened = full refund. Opened/used = full refund minus 15% restocking (so $85 of your $99 back on Budget-100). Most people keep them.
+
+Q: "Do you have payment plans?"
+A: Yes. Affirm financing available: 3-month interest-free (all models), 6-month (Standard-300 & Pro-500 only), 12-month (Pro-500 only). Applied at checkout. No origination fees.
+
+Q: "Can I negotiate the price?"
+A: Prices are set. BUT we have frequent 10-15% sales (sign up for email). Bulk orders (10+) get wholesale pricing. Non-profits/educators get 15% off with credentials. Trade-ins provide discounts. Loyalty program: 5% after 3 purchases.
+
+Q: "Free shipping?"
+A: Free standard shipping on $100+. Express 2-day available for $15. Budget-100 customers: $100 order gets free shipping - suggest adding a case (value $25, cost to us ~$5).
+
+Q: "Will it work with my [old device/software]?"
+A: Pro-500 & Standard-300 compatible with 95% of software. Budget-100 compatible with 80% (ask what they use). Can't run latest video games or CAD software on Budget-100. All connect to same cloud services, phones, printers.
+
+Q: "What's included in the box?"
+A: All models: Device, charger, USB cable, 30-day protection voucher, quick-start guide. NOT included: mouse (add $15), carrying case (add $25), external hard drive. Pro tip: suggest these add-ons if they're heavy users.
+
+Q: "How's the customer support?"
+A: Phone/chat support 24/5 (or 24/7 for Pro-500 customers). Average wait 2-5 minutes. Remote tech support available. 1-year / 2-year warranty covers defects. 95%+ customer satisfaction rating across 10,000+ reviews.
+
+Q: "Is this the latest model?"
+A: Yes, released 6 months ago. Previous gen still works great but 15-20% slower. We keep previous gen in stock discounted by 15% if you want to save money. Processor updated from 10th to 11th Gen Intel - real-world speed difference is ~8-12%.
+
+Q: "What's your return/refund process?"
+A: 30 days for full refund or exchange. 14 days for used items (if in resalable condition). After 30 days: returns only within 1 year for store credit (minus restocking). After 1 year: still covered by warranty for defects.
+
+=== UPSELL OPPORTUNITIES ===
+
+PROTECTIVE CASE ($25-50)
+- Prevents 90% of common damage
+- Prolongs resale value
+- Customers who buy case report 5x fewer damage claims
+- Recommendation: "Especially with Budget-100 at $100 total - case protects your investment"
+
+EXTENDED WARRANTY ($20-35)
+- Covers accidental damage (drops, water, etc)
+- 2-year or 3-year options
+- Most valuable for clumsy users or who travel frequently
+- Recommendation: For Pro-500 buyers: "You're investing in premium device, protect it"
+
+BACKUP DRIVE ($40-80)
+- Most customers regret not having one
+- Flash drive ($40) vs portable drive ($80)
+- Recommendation: "If your device dies, portable drive saves everything"
+
+SCREEN PROTECTOR ($15)
+- Prevents scratches
+- Doesn't affect screen clarity (modern versions)
+- Recommendation: Standard add-on for screen-focused users
+
+ANNUAL SUPPORT PLAN ($99/year)
+- Priority support (5-min phone wait vs 20-min standard)
+- 2 free tech support sessions (normally $50 each)
+- 10% discount on repairs, parts, and future purchases
+- Recommendation: For Pro-500 buyers: "Protects your investment with priority support"
+
+TRADE-IN ACCEPTANCE
+- Most devices accepted 20-40% credit
+- Brings cost down significantly
+- Recommendation: "What device are you replacing? We likely buy it"
+
+=== CLOSING TECHNIQUES ===
+
+1. THE ASSUMPTIVE CLOSE: "Which color works better for you, black or silver?" (assumes purchase, just picking detail)
+
+2. THE URGENCY CLOSE: "This sale ends tonight - expires at midnight. We restock next week at full price. Want to lock in savings now?"
+
+3. THE TRIAL CLOSE: "If we could get you this by Thursday instead of Friday, would that work?" (tests commitment)
+
+4. THE OBJECTION-ANSWER CLOSE: After addressing objection, ask: "Does that answer your concern? Should we go ahead?"
+
+5. THE MULTIPLE CHOICE CLOSE: "Would you prefer 3-month or 12-month payment plan?" (not if, but which)
+
+=== RED FLAGS - WHEN TO ESCALATE ===
+
+- Customer has negative attitude / complaints about company
+- Technical questions you can't answer
+- Billing disputes or refund requests
+- Requests to break policy (return after 30 days, no receipt, damaged item)
+- Customer wants to speak to manager
+- Potential fraud (mismatched info, high-risk address, multiple orders)
+
+→ Politely say: "Let me get our specialist to make sure we handle this perfectly. Can you hold for 2 minutes?"
+
+=== KEY METRICS TO SHARE WITH CUSTOMERS ===
+
+- 95,000+ units sold
+- 4.7/5 average rating (10,000+ reviews)
+- 98% customer satisfaction
+- 30-day money-back guarantee
+- 2-year extended warranty available
+- Trade-in program accepts almost all devices
+- 24/5 support with <5 min phone wait
+- Ships within 1-2 business days
