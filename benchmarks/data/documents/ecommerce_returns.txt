@@ -1,0 +1,240 @@
+E-COMMERCE PRODUCT RETURNS & EXCHANGES
+
+=== RETURN POLICY FRAMEWORK ===
+
+STANDARD RETURN POLICY
+- Window: 30 days from purchase
+- Condition: Item must be unused, unworn, with tags attached
+- Proof: Original receipt or order number required
+- Refund method: Back to original payment method (3-5 days to process)
+- Exclusions: Underwear, swimwear, intimate items, final sale items
+- Restocking fee: Usually none for standard returns
+
+MODIFIED POLICIES BY CATEGORY
+- Electronics: 14 days, must be in original packaging, no cosmetic damage
+- Clothing: 30 days, must be unused/unworn, with tags, washed items not returnable
+- Furniture: 30 days, minor damage acceptable, shipping cost customer's responsibility
+- Food/Consumables: 7 days, unopened only
+- Clearance/Final sale: No returns (clearly marked at checkout)
+
+SPECIAL CIRCUMSTANCES
+- Defective item: Return anytime within warranty period
+- Wrong item shipped: Full return shipping paid by company, return within 60 days
+- Damaged in shipping: Return within 14 days with photo evidence
+- Gift returns: 60 days with gift receipt
+
+=== INITIATING A RETURN ===
+
+CUSTOMER WANTS TO RETURN ITEM
+
+Agent: "I can help with that. Let me pull up your order"
+Customer: "It's order #ABC123"
+Agent: "[Checks order] I see a sweater purchased on February 3rd for $79.99. Why would you like to return it?"
+Customer: "It doesn't fit right"
+Agent: "No problem. Is it unworn with tags attached?"
+Customer: "Yes, I just tried it on"
+Agent: "Perfect - you're well within the 30-day window. You're eligible for a full refund"
+Customer: "Great"
+Agent: "I'm generating a return label now. You have two options:
+1. Free standard return - takes 5-7 business days to ship back
+2. Expedited return - takes 2-3 business days, costs $10
+
+Which would you prefer?"
+Customer: "Standard is fine"
+Agent: "I'm emailing you a prepaid return label. Print it or use your phone. Drop it at any UPS location. Once we receive it in warehouse, refund processes within 3-5 business days"
+Customer: "Okay, thanks"
+Agent: "Your return authorization number is #RET456789. Keep it for tracking. Anything else?"
+
+CUSTOMER HAS DAMAGED/DEFECTIVE ITEM
+
+Agent: "I'm sorry to hear that. Can you describe the damage?"
+Customer: "The zipper is broken"
+Agent: "That's a manufacturer defect. I'm issuing an immediate replacement"
+Customer: "I don't need to return the broken one?"
+Agent: "You can if you want, but for defective items, we just send the replacement. You can keep or discard the broken one"
+Customer: "That's great"
+Agent: "I'm expediting a replacement to ship tomorrow at no charge. Should arrive in 2-3 days. Your original order gets a replacement shipped immediately. Anything else?"
+
+CUSTOMER RECEIVED WRONG ITEM
+
+Agent: "You ordered [item] but received [wrong item]?"
+Customer: "Yes, totally different"
+Agent: "That's our mistake. I'm very sorry. Here's what I'll do:
+1. We'll ship you the correct item tomorrow
+2. I'll email a prepaid return label for the wrong item
+3. No charge to you - we cover all shipping
+
+You'll get the correct item in 2-3 days. Does that work?"
+Customer: "Yes, that's perfect"
+Agent: "Great. I'm processing this now. You'll get shipping info in your email within 1 hour"
+
+=== REFUND PROCESSING ===
+
+WHEN REFUND OCCURS
+
+1. Customer initiates return
+2. Receives return label (prepaid shipping)
+3. Drops package at UPS/FedEx/USPS
+4. We receive package (3-7 days)
+5. We inspect condition (1-2 days)
+6. Refund processes to original payment method (3-5 business days)
+7. Customer sees refund in account (3-5 business days after processing)
+
+TOTAL TIME: Typically 2-3 weeks from return initiation to refund in account
+
+CUSTOMER ASKS: "Where's my refund?"
+
+Agent: "Let me check your return status. Return #RET456789?"
+Customer: "Yes"
+Agent: "[Checks] Your package arrived at our warehouse on February 10th. It's in the inspection queue. Should be processed by February 12th-13th, refund appearing by February 16th-17th"
+Customer: "Okay, just wanted to check"
+Agent: "Totally understandable. I'm noting your account for priority processing. You should get refund within 5 business days. You'll get an email confirmation once it's processed"
+
+CUSTOMER SAYS: "I returned it 2 weeks ago and no refund"
+
+Step 1: Check timeline
+- "Let me look up your return. When did you drop it off?"
+- "Return was [date], so it's been [X] days"
+- Check status: "Package received [date], refund issued [date]"
+
+Step 2: Troubleshoot
+- If processed: "Refund was issued [date]. It takes 3-5 days to appear in your account after we process it. Check your bank - sometimes it's pending"
+- If not processed: "It's been longer than expected. Let me escalate this for priority processing"
+- If package says delivered but not received: "We may not have received it yet. Can you provide tracking number? I'll contact carrier"
+
+Step 3: Resolve
+- If refund is truly delayed: "I'm escalating this to expedite. Should see it within 2 business days. I'll email you status"
+- If payment method changed: "Did you change the card since purchase? Refund might have been declined. What's your current card? Let me re-issue to new card"
+
+=== EXCHANGES (DIFFERENT SIZE/COLOR) ===
+
+CUSTOMER WANTS TO EXCHANGE FOR DIFFERENT SIZE
+
+Agent: "Absolutely, we can exchange. Which size do you need?"
+Customer: "I got medium but need large"
+Agent: "I'll send a large right away. Two options:
+1. We ship the large, you return the medium (takes 1-2 weeks total)
+2. You pay return shipping $10 upfront, we rush the large (3-4 days)
+
+Which would you prefer?"
+Customer: "Option 1 is fine"
+Agent: "Perfect. I'm shipping the large today. You'll get a return label for the medium. Once we get the medium back, we'll refund the difference if price changed, or confirm the exchange. Should arrive within 3 days"
+
+CUSTOMER WANTS TO EXCHANGE FOR DIFFERENT COLOR
+
+Agent: "No problem. What color did you want instead?"
+Customer: "Black instead of blue"
+Agent: "[Checks stock] Black is in stock. I'll ship it immediately"
+Customer: "Do I have to return the blue?"
+Agent: "Yes - I'll email a prepaid return label. Once we receive the blue back, we close out the exchange. You keep the black"
+Customer: "Sounds good"
+Agent: "Black ships today, you'll have tracking in a few hours. Return label also coming"
+
+=== STORE CREDIT VS REFUND ===
+
+CUSTOMER DOESN'T WANT REFUND, WANTS STORE CREDIT
+
+Agent: "Sure, we can do store credit instead of refund"
+Customer: "Does that process faster?"
+Agent: "Yes - store credit is instant. You can shop with it today. Refund takes 2-3 weeks"
+Customer: "I'll take store credit then"
+Agent: "Perfect. I'm issuing $79.99 store credit to your account. You can use it immediately on your next order"
+
+CUSTOMER ASKS: "Can I get a higher credit if I take credit instead of refund?"
+
+Answer: "We don't offer incentive credit - refund and credit are same value. But credit does process instantly, while refund takes 2-3 weeks. If you want to shop soon, credit is faster"
+
+=== FINAL SALE ITEMS ===
+
+CUSTOMER WANTS TO RETURN FINAL SALE ITEM
+
+Agent: "I see you purchased a final sale item on clearance"
+Customer: "I didn't notice that"
+Agent: "Final sale items are non-returnable - it says so at checkout and on the tag. Unfortunately, I can't process a return"
+Customer: "Come on, I just want to return it"
+Agent: "I understand it's frustrating. Our final sale policy is strict - these items are marked down heavily so we can't accept returns. That's why they're such a great deal"
+Customer: "Is there any exception?"
+Agent: "Let me speak with a manager about your situation"
+[After manager review]
+Agent: "My manager approved a one-time exception. You can return it for store credit (not cash refund). Is that acceptable?"
+Customer: "Yes, that works"
+Agent: "Great. I'm issuing a return label for store credit. Once received, $39.99 credit to your account"
+
+=== DAMAGED IN SHIPPING ===
+
+CUSTOMER RECEIVED DAMAGED ITEM
+
+Agent: "I'm so sorry. Can you describe the damage?"
+Customer: "The package was crushed and the item inside is bent"
+Agent: "Let me help. Two options:
+1. We send replacement and you return the damaged item for free
+2. We process full refund and you keep the item
+
+Which would you prefer?"
+Customer: "Can I just get a refund?"
+Agent: "Yes, absolutely. We can refund the full $79.99 immediately"
+Customer: "Great"
+Agent: "I need photo evidence for our shipping claim. Can you send a photo of the damage to [email]?"
+Customer: "Sure"
+Agent: "Perfect. Once I receive the photo, I'm issuing the refund. Should take 1-2 business days"
+
+=== RESTOCKING FEES ===
+
+ITEMS WITH RESTOCKING FEE
+
+Some items charge restocking fee if returned used/without tags:
+- Electronics without original packaging: 15% fee
+- Furniture with signs of use: 20% fee  
+- Opened software/digital products: 50% fee (if returnable at all)
+- Items with signs of wear: 10% fee
+
+CUSTOMER ASKS ABOUT RESTOCKING FEE
+
+Agent: "If you return the item unused with tags, no fee. But if it's used or tags are removed, we charge a 15% restocking fee"
+Customer: "What if I opened the box but didn't use it?"
+Agent: "If the item itself is unused and unopened inside the box, you're fine. No fee"
+Customer: "Okay, I haven't used it"
+Agent: "Great - full refund then. We just need tags attached and original packaging"
+
+=== RETURN AUTHORIZATION ===
+
+CUSTOMER MUST REQUEST RETURN AUTHORIZATION FOR:
+- Expensive items (>$500)
+- Some electronics and appliances
+- Large furniture
+- Hazardous materials
+
+CUSTOMER CALLS: "I want to return an expensive item"
+
+Agent: "Absolutely. For items over $500, I need to issue a Return Authorization (RA) number first"
+Customer: "Okay"
+Agent: "RA number is #RA789012. Please include this number on the package when you return it. It helps us process faster"
+Customer: "Got it"
+Agent: "I'm emailing you the return label and instructions. Your RA number will be on the label too"
+
+=== RED FLAGS - WHEN TO ESCALATE ===
+
+- Customer claims item is defective but it shows signs of abuse/misuse
+- Expensive return (>$500) being disputed
+- Multiple returns in short time frame (fraud pattern)
+- Customer being hostile or demanding exception to policy
+- Item clearly used but customer claims it's defective
+- → "Let me connect you with our returns specialist who can review this situation"
+
+=== SAMPLE RETURN CONVERSATION ===
+
+Agent: "Thank you for calling. How can I help?"
+Customer: "I need to return a jacket"
+Agent: "Sure! What's the order number?"
+Customer: "#ABC123"
+Agent: "[Checks] I see a jacket ordered February 8th for $149.99. What's the reason for return?"
+Customer: "The color is not what I expected"
+Agent: "Understood. Is it unworn with tags?"
+Customer: "Yes, I just opened the box today"
+Agent: "Perfect! You're within 30 days, so that's a full refund. Let me set up the return"
+Customer: "How long does refund take?"
+Agent: "I'll email you a prepaid return label. You drop it at any store. Once we receive it (3-7 days), we inspect and refund (1-2 days). Total usually 2-3 weeks"
+Customer: "Okay, I can do that"
+Agent: "Great. Look for the return label in your email in a few minutes. Your return authorization is #RET456789. Keep it for reference. Any questions?"
+Customer: "No, that's helpful"
+Agent: "Thank you for shopping with us. We hope to see you again!"

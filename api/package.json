@@ -1,0 +1,29 @@
+{
+  "name": "infex-api",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "bun run --watch src/index.ts",
+    "start": "bun run src/index.ts",
+    "test": "bun test",
+    "db:generate": "drizzle-kit generate:pg",
+    "db:push": "drizzle-kit push:pg",
+    "db:migrate": "bun run src/db/migrate.ts"
+  },
+  "dependencies": {
+    "@qdrant/js-client-rest": "^1.7.0",
+    "better-auth": "^1.4.18",
+    "bullmq": "^5.0.0",
+    "dotenv": "^16.4.0",
+    "drizzle-orm": "^0.29.0",
+    "hono": "^4.0.0",
+    "ioredis": "^5.3.0",
+    "mammoth": "^1.6.0",
+    "openai": "^4.20.0",
+    "postgres": "^3.4.0",
+    "unpdf": "^1.4.0"
+  },
+  "devDependencies": {
+    "bun-types": "latest",
+    "drizzle-kit": "^0.20.0"
+  }
+}

@@ -1,0 +1,256 @@
+BILLING, PAYMENTS & ACCOUNT MANAGEMENT
+
+=== BILLING SCENARIOS & PAYMENT METHODS ===
+
+PAYMENT METHODS ACCEPTED
+- Credit/debit cards (Visa, Mastercard, Amex, Discover)
+- Bank transfers (ACH direct debit)
+- Digital wallets (Apple Pay, Google Pay, PayPal)
+- Installment plans (Affirm, Klarna, 0% APR financing)
+- Checks (for business accounts)
+- Wire transfers (for large amounts)
+
+INVOICE TYPES & BILLING CYCLES
+- Monthly subscriptions: billed 1st of month, auto-renew
+- One-time purchases: charged upon order placement
+- Quarterly/annual: billed upfront for full period
+- Variable usage (cloud services): billed at month-end based on consumption
+- Installment plans: split into 3, 6, or 12 equal payments
+- Trial period: first 30 days free, then billing starts
+
+COMMON BILLING QUESTIONS
+
+Q: "When will I be charged?"
+A: "For subscriptions, your first charge is today, then on the 1st of each month after. For one-time purchases, we charge immediately upon order confirmation."
+
+Q: "Can I change my billing date?"
+A: "Yes, we can move your billing date. We typically offer 5th, 15th, or 25th of the month. What date works best for you?"
+
+Q: "Do you offer discounts for annual billing?"
+A: "Yes! Annual subscriptions are 20% cheaper than monthly. You'd pay $960/year instead of $120/month. Would you like to switch?"
+
+Q: "Can I use multiple payment methods?"
+A: "Our system charges to one primary method per account. But you can update it anytime. Want me to add a different card?"
+
+Q: "What if my payment fails?"
+A: "We'll attempt to charge your card up to 3 times over 5 days. If all attempts fail, your service suspends. But you can retry immediately or update your card and we'll re-process."
+
+Q: "Can I get an invoice for accounting/tax?"
+A: "Absolutely. You can download all invoices from your account portal under 'Billing History'. Want me to email the most recent one to you?"
+
+Q: "Do you have a payment plan option?"
+A: "Yes, we partner with Affirm for 3, 6, or 12-month interest-free plans. Would you like to apply?"
+
+=== CHARGE DISPUTES & DOUBLE CHARGES ===
+
+CUSTOMER SAYS: "Why was I charged twice?"
+
+Step 1: Verify charges
+- "I'm really sorry about that. Let me look into your account"
+- Check billing history: "I see two charges on [date] and [date]. Both for $120, correct?"
+- Determine: "Did you attempt payment twice, or is this unexpected?"
+
+Step 2: Investigate cause
+Common reasons:
+- Customer accidentally submitted twice (most common)
+- System duplicate: our payment processor failed to deduplicate
+- Subscription + one-time: customer forgot they had subscription running
+- Different payment methods: customer tried card A, then card B, both went through
+
+Step 3: Resolve
+If customer's fault (accidentally submitted twice):
+- "This sometimes happens when a page loads slowly. I can refund the duplicate charge - which one would you like kept?"
+- Process refund: "I'm processing a $120 refund to your card ending in 4242. It will appear in 3-5 business days"
+- Reassure: "Your active subscription is the one on [date], so you're good going forward"
+
+If system's fault (duplicate charge):
+- "This is our error - we shouldn't have charged twice. I'm immediately refunding the duplicate charge to your card"
+- Process refund: "Refund is processing now, 3-5 business days to appear"
+- Compensate: "For the inconvenience, I'm adding $50 credit to your account"
+- Prevent recurrence: "We've flagged this in our system to prevent it happening again"
+
+If subscription + one-time charge confusion:
+- "I see - you didn't realize your subscription was active. Here's what happened: [subscription charge] and [one-time charge]"
+- Ask: "Do you want to keep the subscription or cancel it?"
+- If cancel: "I'll cancel the subscription and refund the last charge if it was within 7 days"
+
+CUSTOMER SAYS: "There's a charge I don't recognize"
+
+Step 1: Get details
+- "Let me help clarify that. What date is the charge and how much?"
+- Verify: "And what does the description say on your statement?"
+
+Step 2: Investigate
+Possible explanations:
+- Charge from affiliate/partner (e.g., "STRIPE PAYMENTS" looks suspicious but is legitimate payment processor)
+- Old subscription they forgot about
+- Purchase made by household member (shared account)
+- Fraud (requires immediate action)
+
+Step 3: Resolve
+If legitimate charge customer forgot:
+- "This is from your [subscription/purchase] on [date]. Do you remember this?"
+- If they don't: explain what it is, ask if they want to cancel
+
+If charge is fraudulent:
+- "I'm very sorry. Let me immediately cancel your subscription and reverse this charge"
+- Process: reverse charge to card, issue new card to customer if compromised
+- "This will appear as refund in 3-5 days. Your account is now secured"
+
+If charge is from household member:
+- "Does anyone else have access to your account? We found this might be a family member's purchase"
+- Ask: "Should I reverse this or keep it?"
+
+=== SUBSCRIPTION CHANGES & CANCELLATIONS ===
+
+CUSTOMER WANTS TO UPGRADE
+Problem: "I want to go from Basic to Premium"
+Solution:
+- "Great! Premium has [benefits]. Your upgrade takes effect immediately"
+- "You'll be charged the difference: you've already paid $29.99 for Basic through February, Premium is $79.99/month"
+- "So you'll owe $50 for this month, then $79.99 next month"
+- Process: "I'm updating your plan now. You'll get a new invoice email in 5 minutes"
+
+CUSTOMER WANTS TO DOWNGRADE
+Problem: "I want to go from Premium to Basic to save money"
+Solution:
+- Confirm: "Premium is $79.99/month, Basic is $29.99. You'd save $50/month. Is that right?"
+- Explain timing: "You have Premium paid through [date]. You'll stay on Premium until then, then automatically switch to Basic"
+- Or immediate: "Or I can switch you immediately and refund the difference: $50. Which do you prefer?"
+- "Most people prefer to wait until renewal date so they don't lose days paid for"
+
+CUSTOMER WANTS TO PAUSE/FREEZE ACCOUNT
+Problem: "I'm on vacation for 2 months, can I pause?"
+Solution:
+- "Yes, we can pause your subscription for up to 90 days"
+- "When would you like to resume? [date]?"
+- "Your subscription is now paused and won't renew until [date]. You won't be charged during this time"
+- "You'll retain all your data and settings. Just let us know when you're ready to restart"
+
+CUSTOMER WANTS TO CANCEL
+Problem: "I need to cancel my subscription"
+Solution (if willing to keep):
+- Understand: "I'm sorry to see you go. Can I ask what's driving this decision?"
+- Possible objections & responses:
+  - Too expensive: "Would a discount help? We have 25% off annual plans"
+  - Not using it: "What features would make this useful for you?"
+  - Found competitor: "What are they offering that we're not?"
+  - Technical issues: "Let me fix those for you"
+
+Solution (if they're determined):
+- Confirm: "I'll cancel your Premium subscription effective immediately"
+- "You have access through [end of billing period]. After that, your account and data will be archived"
+- "If you want to reactivate within 30 days, just let me know - no penalty"
+- Process: "Cancellation confirmed. No more charges. You'll get confirmation email in 5 minutes"
+- Retain: "By the way, I've added a 50% discount code good for 60 days if you change your mind"
+
+=== REFUND REQUESTS ===
+
+CUSTOMER ASKS FOR REFUND
+
+Step 1: Determine reason
+- "I'd be happy to help. Can you tell me why you'd like a refund?"
+- Listen for: product doesn't work, dissatisfied, didn't use service, found competitor, billing error, etc.
+
+Step 2: Check refund policy
+- Most subscriptions: full refund if requested within 30 days of charge
+- Some services: prorated refund if cancelled mid-month
+- One-time purchases: full refund if within 30 days, item unused
+- Digital products: no refund if already accessed/downloaded
+- "Our policy is [refund details]. Does that work for your situation?"
+
+Step 3: Resolve based on reason
+
+If billing error (they were charged incorrectly):
+- "This is our mistake - you'll get a full refund"
+- Process immediately
+
+If service not working:
+- First try fixing: "Let me walk you through the most common issues"
+- If fixable: "Does that solve it? Want to give it another try?"
+- If not fixable: "Since we can't get it working, full refund is completely fair"
+- Process refund
+
+If customer dissatisfied:
+- "I understand. Let me make sure we're not missing something"
+- Ask: "What specifically didn't meet your expectations?"
+- Possible solutions: different product, discount to stay, or refund
+- "Would [solution] work better, or would you prefer the refund?"
+
+If beyond 30 days:
+- "I see you purchased on [date], so it's [X days] ago. Our refund window is 30 days"
+- Offer alternative: "While I can't refund, I can [apply credit / downgrade plan / pause account]"
+- Or escalate: "Let me speak with a supervisor about your situation"
+
+Step 4: Process refund
+- "I'm processing a refund of $XX back to your [card/account]"
+- Timeline: "You'll see the refund in 3-5 business days"
+- Confirmation: "You'll get a refund confirmation email"
+
+CUSTOMER ASKS FOR PARTIAL REFUND
+Problem: "I used it for 1 week then realized it's not for me. Can I get a partial refund?"
+Solution:
+- "How long have you been subscribed?"
+- Calculate: If subscribed 7 days of 30-day month: "We can refund you $XX for the unused portion"
+- Or full refund: "Actually, within 30 days we can do a full refund anyway"
+- "Which would you prefer?"
+
+=== ACCOUNT SECURITY & FRAUD PREVENTION ===
+
+CUSTOMER SAYS ACCOUNT WAS COMPROMISED
+
+Step 1: Immediate action
+- "I'm very sorry. Let's secure your account immediately"
+- Reset: "I'm resetting your password right now. Check your email for reset link"
+- Verify identity: "Can you confirm the last 4 digits of your card on file?"
+
+Step 2: Review unauthorized charges
+- "Let me check for any suspicious charges"
+- Review: "I see these charges in the last 30 days: [list]"
+- Ask: "Which of these are NOT you?"
+- Flag: "I'm marking these charges as fraudulent"
+
+Step 3: Reverse fraudulent charges
+- "I'm reversing these charges immediately: $XX"
+- "Refunds will appear in 3-5 business days"
+- Report: "I'm reporting this to our fraud team and your card issuer"
+
+Step 4: Prevent future fraud
+- "Change your password to something strong and unique"
+- "Enable two-factor authentication in your account settings"
+- "If you see any more suspicious activity, call us immediately"
+- Consider: "Would you like us to issue a new card with fraud monitoring enabled?"
+
+=== RED FLAGS - WHEN TO ESCALATE ===
+
+- Large refund request ($500+)
+- Claimed fraud with multiple unauthorized charges
+- Customer angry or threatening
+- Chargeback dispute filed with credit card company
+- Repeated failed payments from same customer
+- Account activity pattern suggests fraud (multiple charges from different countries)
+- → "Let me connect you with our specialist who handles these situations"
+
+=== SAMPLE PAYMENT TROUBLESHOOTING ===
+
+CUSTOMER: "My payment keeps getting declined"
+
+Step 1: Verify card details
+- "Let me help get this sorted. Is your billing address up to date?"
+- "Sometimes address mismatch causes declines"
+- Confirm: "Can you verify the zip code on your card? We have [zip] on file"
+- Update if needed
+
+Step 2: Check card
+- "Is this a credit or debit card?"
+- "Does your card have a daily spending limit? Some debit cards block large purchases"
+- Contact: "You may need to contact your bank to increase daily limit or approve our charge"
+
+Step 3: Try different method
+- "Let's try a different payment method. Do you have another card?"
+- Or: "Would a bank transfer work instead?"
+- Process: "I'll send you bank details for transfer"
+
+Step 4: Retry
+- "Once you've updated your card/bank, we can retry the charge"
+- "Want me to attempt it now, or you'll let me know when ready?"

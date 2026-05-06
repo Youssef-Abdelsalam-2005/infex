@@ -1,0 +1,583 @@
+TECHNICAL SUPPORT TROUBLESHOOTING GUIDE
+
+=== POWER & BATTERY ISSUES ===
+
+CUSTOMER PROBLEM: "My device won't turn on"
+
+Step 1: Battery check
+- "First, let's make sure the battery has charge. Can you plug it in and wait 5 minutes?"
+- Wait 5 minutes, then ask: "Do you see a charging light on the side?"
+- If YES → proceed to Step 2
+- If NO → "Could be the charger. Let's try a different USB port on your wall outlet. Then wait 5 more minutes"
+
+Step 2: Force restart (if no power after charging)
+- "Even with full battery, sometimes it needs a reset. Hold the power button for 15 seconds - it should vibrate. Don't release"
+- Wait 15 seconds, then release
+- "Any change? Do you see the startup screen?"
+- If YES → "Great! You're back up. Let's verify everything works"
+- If NO → "Let's try plugging it in while holding power button for 30 seconds"
+
+Step 3: Hardware issue (if still nothing)
+- "Sounds like a hardware issue. Let's get you a replacement"
+- Check warranty status → if in warranty: free replacement, if expired: explain repair cost (~$80-120)
+- "You have two options: (1) we overnight a replacement and you send back the broken one, or (2) we repair it (3-week turnaround)"
+
+CUSTOMER PROBLEM: "Battery drains too fast"
+
+Common causes (ask in order):
+1. Usage intensity: "What are you doing when battery drains? Gaming, streaming, web browsing?"
+   - Intense usage (gaming/video) = normal 4-6 hour battery
+   - Light usage (email/web) = should get 8-12 hours
+2. Background apps: "Go to Settings > Battery. What app uses the most percentage?"
+   - If app unknown: "Let's disable it"
+   - If known app (YouTube, games): "Using those constantly does drain battery fast. That's normal"
+3. Screen brightness: "Is your screen brightness at 100%?"
+   - If YES: "Try 70-80%. Screen is usually 30-40% of battery drain"
+4. Battery age: "How long have you had the device?"
+   - 1 year: normal degradation (~10% reduction in capacity)
+   - 2+ years: battery may be worn. Can replace for $40
+5. Defective battery: "Let's run a diagnostic. Go to Settings > Device Health > Battery Test. What does it say?"
+   - If shows "Poor" or "Needs replacement": offer replacement ($40 if out of warranty)
+   - If shows "Good": likely software issue
+
+ACTION:
+- If software issue → walk through disabling apps, lower brightness, restart device
+- If battery age → offer replacement battery ($40) or new device ($30-50 trade-in credit on new purchase)
+- If defective → check warranty (free if in warranty, $40 if not)
+
+CUSTOMER PROBLEM: "Device gets hot while charging"
+
+Ask: "Is it extremely hot (can't hold it) or just warm to the touch?"
+
+If extremely hot (can't hold):
+- "STOP charging immediately. Unplug it now"
+- "Don't use the device for 30 minutes. This is a safety issue"
+- "Once cool, try charging with a different USB outlet. If it gets hot again, don't use it - contact us for immediate replacement"
+- This is warranty-covered safety issue → free replacement, may overnight if customer reports inability to use
+- DO NOT ask customer to continue using
+
+If just warm (normal):
+- "That's completely normal. Lithium batteries warm up when charging. Warm to touch (not hot) is expected, especially on fast charging"
+- "If it COOLS DOWN after 1-2 hours, you're fine. If it stays hot or gets hotter, then we have an issue"
+- Reassure: "All our devices do this. Battery management system controls temperature"
+
+CUSTOMER PROBLEM: "Device won't charge"
+
+Step 1: Check charger
+- "Let's rule out the charger. Do you have another USB outlet? Try a different wall outlet"
+- If charges in different outlet: "Your wall outlet may be faulty. That's not our issue, but charging will work elsewhere"
+- If still doesn't charge: "Try a different charger if you have one (any USB-C charger works)"
+
+Step 2: Check charging port
+- "Look at the charging port on the bottom. Do you see lint or dirt inside?"
+- If YES: "Use a toothpick or dry cloth to gently remove it. Be very gentle - don't force"
+- After cleaning: "Try charging again. Dirt on the port is the #1 reason devices won't charge"
+
+Step 3: Force restart while charging
+- "Plug it in to charge, then hold power button for 15 seconds. Keep it plugged in"
+- "Do you see the charging icon on screen now?"
+- If YES → "You're good. Sometimes it just needed a restart"
+- If NO → proceed to Step 4
+
+Step 4: Hardware issue
+- "Sounds like a hardware issue with the port or battery"
+- If in warranty: free replacement
+- If out of warranty: explain $60-80 repair cost
+- Offer: "We can send you a refurbished replacement for $50 as an alternative to $60 repair"
+
+---
+
+=== PERFORMANCE & SLOWNESS ===
+
+CUSTOMER PROBLEM: "My device is really slow / programs lag"
+
+Step 1: Check storage space
+- "First, we need to free up space. Go to Settings > Storage. How much space shows as used?"
+- If >85% used: "Your storage is almost full. That definitely causes slowness. Let's delete some files"
+- Action: "Delete old photos/videos, clear app cache, uninstall apps you don't use"
+- Expected result: Once below 70% used, should see ~40% speed improvement immediately
+
+Step 2: Check RAM usage
+- "Go to Settings > Device Health > Memory. What percentage shows?"
+- If >90% consistently: "Too many apps running at once. Let's close them"
+- Action: "Close all background apps. Don't keep 20+ tabs open. Restart the device nightly"
+
+Step 3: Check for malware/viruses
+- "Go to Settings > Security > Run Virus Scan"
+- Let scan complete (2-5 minutes)
+- If threats found: "We're removing them now. This should speed things up significantly"
+- If no threats: "Your device is clean. Slowness is storage/RAM/software"
+
+Step 4: Update software
+- "Go to Settings > About Device > System Updates. Is there an update available?"
+- If YES: "Install it. Updates often include performance improvements"
+- "This may take 10-15 minutes. Plug in while updating"
+
+Step 5: Factory reset (last resort)
+- "If you've freed storage, closed apps, updated software, and it's STILL slow, the device may have a software glitch"
+- WARNING: "A factory reset erases everything. Make sure you backed up important files first"
+- Action: "Go to Settings > About Device > Reset Device"
+- After reset: "Restore files from backup. Don't install too many apps at once"
+- Expected result: Should feel like new device
+
+If still slow after reset: hardware issue, may need warranty service
+
+CUSTOMER PROBLEM: "Specific app keeps crashing"
+
+Step 1: Force stop & clear cache
+- "Go to Settings > Apps > [App Name] > Force Stop"
+- Then "Clear Cache" (NOT "Clear Data" - that erases your login)
+- Restart the app
+- If fixed: "Done! The app had corrupted temporary files"
+
+Step 2: Update the app
+- "Go to App Store > [App] > Check for Updates"
+- If update available: "Install it. This usually fixes crashes"
+
+Step 3: Reinstall
+- "If crash continues, let's reinstall. Go to Settings > Apps > [App] > Uninstall"
+- Then download from App Store fresh
+- "Crashes usually happen because the app install got corrupted. Fresh install almost always fixes it"
+
+Step 4: Contact app maker
+- "If it crashes after reinstalling, it's an issue with the app itself, not your device"
+- "Contact [App] support directly. They may have a fix"
+- Note: "We can help if it's our device, but app developers have to fix their own apps"
+
+CUSTOMER PROBLEM: "Device restarts randomly / keeps rebooting"
+
+Step 1: Check temperature
+- "Is the device hot to touch?"
+- If YES: "It's overheating and restarting as a safety measure. Stop using it and let cool down"
+- "Remove case, keep it out of sun, use in cooler area"
+- "If it keeps overheating, there's a hardware issue - let's get you a replacement"
+
+Step 2: Check storage
+- "Storage full can cause random restarts"
+- "Go to Settings > Storage. How full is it?"
+- If >90%: Delete files/apps, should stop restarting
+
+Step 3: Update software
+- "Go to Settings > System Updates. Install any pending updates"
+- "Software bugs sometimes cause restarts. Latest version usually fixes it"
+
+Step 4: Safe mode test
+- "Let's test if it's an app problem. Restart in Safe Mode"
+- Hold power button, tap "Restart in Safe Mode"
+- "Use it for 10 minutes. Does it restart randomly in Safe Mode?"
+- If NO restarts in Safe Mode: a downloaded app is the problem
+  - "Uninstall recently downloaded apps one by one until restarts stop"
+- If STILL restarts in Safe Mode: hardware issue
+  - "This is a device problem, not app. Needs warranty service. Let's send replacement"
+
+---
+
+=== CONNECTIVITY ISSUES ===
+
+CUSTOMER PROBLEM: "Can't connect to Wi-Fi"
+
+Step 1: Toggle Wi-Fi
+- "Go to Settings > Wi-Fi. Is Wi-Fi turned ON?"
+- If OFF: "Turn it on"
+- If ON: "Turn it OFF, wait 10 seconds, turn it back ON"
+
+Step 2: Forget and reconnect
+- "See your network in the list? Tap and hold it, choose 'Forget Network'"
+- Then select it again and re-enter password
+- "Sometimes connection data gets corrupted. Forgetting and reconnecting fixes it"
+
+Step 3: Restart router
+- "Unplug your Wi-Fi router, wait 10 seconds, plug back in"
+- "Wait 1 minute for it to restart"
+- "Try connecting again"
+- "This fixes 70% of Wi-Fi issues - routers need resets too"
+
+Step 4: Check password
+- "Is the Wi-Fi password correct?"
+- "passwords are case-sensitive. Try password again carefully"
+- "If you forgot password, check your router (usually label on back says Wi-Fi name/password)"
+
+Step 5: Check device compatibility
+- "Some older routers don't support new devices well"
+- "What's your router model? [Check customer's router]"
+- "Your router is 7 years old. It may not be compatible with our newer Wi-Fi 6 device"
+- Options: (1) restart router regularly (temporary fix), (2) upgrade to modern router ($100-200), (3) use mobile hotspot instead
+
+Step 6: Factory reset Wi-Fi
+- "Go to Settings > System > Reset Options > Reset Wi-Fi & Bluetooth"
+- "This clears all saved Wi-Fi networks. You'll have to reconnect to everything"
+- After reset: try connecting to Wi-Fi network again
+
+If still can't connect: hardware issue with Wi-Fi chip, may need warranty service
+
+CUSTOMER PROBLEM: "Bluetooth not working / can't connect to headphones"
+
+Step 1: Toggle Bluetooth
+- "Go to Settings > Bluetooth. Is it turned ON?"
+- If OFF: turn it on
+- If ON: turn it OFF, wait 10 seconds, turn it ON
+
+Step 2: Forget and re-pair
+- "In Bluetooth settings, find your headphones. Tap and hold, choose 'Forget Device'"
+- "On the headphones, hold the pairing button until you see a pairing light"
+- "Then search for them on your device and select them to re-pair"
+- "Sometimes the Bluetooth connection data corrupts. Fresh pairing fixes it"
+
+Step 3: Restart both devices
+- "Restart your device completely"
+- "Restart your headphones (hold power button 10 seconds)"
+- "Once both restarted, pair them again"
+
+Step 4: Distance & interference
+- "Are you within 10 meters of the device?"
+- "Any wireless devices nearby (microwave, cordless phone)? These interfere with Bluetooth"
+- "Move away from interference. Bluetooth range is ~10 meters"
+
+Step 5: Reset Bluetooth
+- "Go to Settings > System > Reset Options > Reset Wi-Fi & Bluetooth"
+- "This will unpair all Bluetooth devices. You'll need to re-pair everything"
+- After reset: pair your headphones again
+
+If Bluetooth still doesn't work: hardware issue, may need warranty service
+
+CUSTOMER PROBLEM: "Can't make/receive calls"
+
+Step 1: Check airplane mode
+- "Go to Settings > Airplane Mode. Is it turned ON?"
+- If YES: "Turn it OFF. Airplane mode disables all wireless"
+
+Step 2: Check signal strength
+- "Look at the top of your screen. How many signal bars do you see?"
+- 0 bars: "You have no cell signal. Move to a different area or go outside"
+- 1-2 bars: "Weak signal. Move closer to window or go outside"
+- 3+ bars: You should have signal, proceed to Step 3
+
+Step 3: Toggle cellular
+- "Go to Settings > Mobile. Turn it OFF, wait 10 seconds, turn back ON"
+- Try making a call again
+- "This reconnects you to the network. Usually fixes temporary issues"
+
+Step 4: Check carrier settings update
+- "Go to Settings > About Device > Carrier Settings. Is an update available?"
+- If YES: Install it
+- "Carriers sometimes push updates to fix connection issues"
+
+Step 5: Restart device
+- "Completely restart your device"
+- Try calling again
+- "Restart often reconnects you properly to the network"
+
+Step 6: Contact carrier
+- "If you still can't make calls but have signal bars, contact your carrier (Verizon/AT&T/etc)"
+- "It could be an account issue or network outage in your area"
+
+If calling works but SMS doesn't: separate issue, may need carrier support
+
+---
+
+=== AUDIO & SPEAKER ISSUES ===
+
+CUSTOMER PROBLEM: "No sound / Speaker is muted"
+
+Step 1: Check volume
+- "Look at the side of your device. There's a volume rocker. Press the UP arrow"
+- "You should see a volume bar on screen. Is it at maximum?"
+- If not maximum: keep pressing UP until it is
+
+Step 2: Check mute switch
+- "Some devices have a physical mute switch on the side. Is it in the RED position?"
+- If RED: it's muted. Flip it to the OFF position
+- "The mute switch physically disables speaker"
+
+Step 3: Check app volume
+- "Are you trying to watch a video or listen to music in an app?"
+- "The app may have its own volume control. Look for a speaker icon in the app and turn it up"
+- Some apps don't respect device volume
+
+Step 4: Check audio output
+- "Go to Settings > Sound > Output. What's selected?"
+- If shows "Headphones" but you have no headphones plugged in: "Select Speaker instead"
+- "Sometimes device thinks headphones are plugged in when they're not"
+
+Step 5: Restart device
+- "Restart your device. Audio settings sometimes get stuck"
+- Try playing sound again
+
+Step 6: Check for water damage
+- "Has the device gotten wet recently?"
+- If YES: "Even small moisture in the speaker can block sound. Let it dry in a warm place (not hot) for 24 hours"
+- "If it got heavily wet, speaker may need replacement"
+
+If still no sound: hardware issue, may need warranty service
+
+CUSTOMER PROBLEM: "Sound coming from speaker is distorted/crackly"
+
+Step 1: Check volume level
+- "What volume level are you using?"
+- If at maximum (100%): "Turn it down to 70-80%. Audio distorts at max volume, especially on bass-heavy music"
+- Try again at lower volume
+- If fixed: "Audio distorts at maximum. Keep at 80% or lower for clean sound"
+
+Step 2: Clean speaker
+- "Dust blocks sound quality. Use a soft dry cloth to gently clean the speaker grille"
+- Don't use liquid - can damage speaker
+- Try playing sound again
+
+Step 3: Restart device
+- "Restart your device. Audio drivers sometimes need to refresh"
+
+Step 4: Check audio file quality
+- "What's the source of the audio? YouTube, Spotify, etc?"
+- Lower-quality sources (compressed audio, low bitrate) sound worse
+- "Premium streaming services sound better than free versions"
+
+Step 5: Check for water damage
+- "Has it gotten wet or humid?"
+- "Moisture inside the speaker causes crackling"
+- Let dry in warm place for 24 hours
+
+If distortion continues: hardware issue, may need warranty service
+
+---
+
+=== SCREEN & DISPLAY ISSUES ===
+
+CUSTOMER PROBLEM: "Screen is cracked / physically damaged"
+
+If glass is broken, liquid leaking, or internal damage visible:
+- "Unfortunately, physical damage isn't covered by standard warranty"
+- Offer options:
+  - "Repair through us: $80-150 depending on damage (3-week turnaround)"
+  - "Use insurance if you have device protection plan (usually $100-200 depending on plan)"
+  - "Replace device: check trade-in value for new purchase"
+
+If only minor crack (doesn't affect usage):
+- "It's cosmetic damage. Device will still work fine"
+- "Screen protector won't help now, but for future - always use case and protector"
+
+CUSTOMER PROBLEM: "Screen is flickering / lines appear"
+
+Step 1: Check brightness
+- "Go to Settings > Display > Brightness. Is it set to automatic?"
+- If not: set to automatic
+- Flickering sometimes caused by manual brightness fighting with auto
+
+Step 2: Restart device
+- "Restart your device. Sometimes display driver glitches"
+
+Step 3: Check for interference
+- "Is there strong magnetic interference near you? Magnets can cause display issues"
+- Move away from magnets
+- "Keep your device away from magnets - they interfere with the screen"
+
+Step 4: Safe mode test
+- "Restart in Safe Mode to see if it's an app problem"
+- Hold power button, tap "Restart in Safe Mode"
+- Use device for 5 minutes - does flickering continue?
+- If GONE in Safe Mode: an app is causing it
+  - "Uninstall recently installed apps one by one"
+- If STILL flickering: hardware issue
+
+Step 5: Check for water damage
+- "Has the device gotten wet recently?"
+- "Moisture between screen and device causes flickering"
+- Let dry completely
+
+If flickering persists: hardware issue, likely needs warranty service
+
+CUSTOMER PROBLEM: "Display brightness won't adjust / stuck too dim"
+
+Step 1: Check auto-brightness
+- "Go to Settings > Display. Is Auto-Brightness turned ON?"
+- If OFF: turn it ON
+- "Auto-brightness uses ambient light to set brightness"
+
+Step 2: Check adaptive brightness
+- "Some apps (especially maps, cameras) override brightness"
+- Close all apps and try adjusting brightness
+- If brightness adjusts: app was interfering
+
+Step 3: Adjust manually
+- "Go to Settings > Display > Brightness Slider. Can you drag the slider?"
+- If slider moves but doesn't change brightness: software issue
+- Proceed to restart
+
+Step 4: Restart device
+- "Restart your device. Display software sometimes gets stuck"
+
+Step 5: Factory reset (last resort)
+- "If brightness is still stuck, a software glitch may need factory reset"
+- WARNING: "Backup important files first - reset erases everything"
+- After reset: test brightness
+- If still stuck: hardware issue (requires service)
+
+---
+
+=== CAMERA ISSUES ===
+
+CUSTOMER PROBLEM: "Camera app won't open / crashes"
+
+Step 1: Force stop camera
+- "Go to Settings > Apps > Camera > Force Stop"
+- Try opening camera again
+- "If it opens now, the app had a glitch"
+
+Step 2: Restart device
+- "Restart your device completely"
+- Try camera again
+
+Step 3: Clear camera cache
+- "Go to Settings > Apps > Camera > Storage > Clear Cache"
+- (NOT "Clear Data" - that erases photos)
+- Try opening camera
+
+Step 4: Reinstall camera app
+- "Go to Settings > Apps > Camera > Uninstall Updates"
+- "This restores the default camera app"
+- If you want latest version: go to App Store, reinstall Camera
+
+If camera still won't open: hardware issue, may need warranty service
+
+CUSTOMER PROBLEM: "Camera photos are blurry / out of focus"
+
+Step 1: Clean lens
+- "The camera lens needs to be clean"
+- "Use a soft, lint-free cloth (like a microfiber cloth) to gently wipe the lens"
+- "Don't press hard - just gently wipe"
+- Take a test photo
+
+Step 2: Remove protective case
+- "Sometimes protective cases block the lens or misalign the camera"
+- Take the device out of case and try a photo
+- If photo is clearer: case is blocking camera or blocking light
+- Action: use a case with a larger camera cutout, or remove case when taking photos
+
+Step 3: Check focus mode
+- "In the camera app, tap the screen where you want to focus"
+- "Do you see a focus box appear?"
+- If no focus box: camera may have a hardware issue
+- If focus box appears: camera is working, may just need focus training
+  - "Try tapping different areas and waiting 2 seconds for focus to lock"
+
+Step 4: Check lighting
+- "Photos are also blurry if lighting is too low"
+- "Move to a brighter area or turn on lights"
+- "Camera needs light to focus properly"
+
+Step 5: Check if phone is moving
+- "Blurry photos also happen from motion during the photo"
+- "Hold the device still, or use the self-timer (tap timer icon, counts down so you're stable)"
+
+If photos are STILL blurry after cleaning: hardware issue (focus motor problem), needs service
+
+CUSTOMER PROBLEM: "Camera app is slow / laggy"
+
+Step 1: Close background apps
+- "Close all other apps running. Camera needs RAM"
+- "Double-tap home button, swipe up on other apps to close"
+- Open camera again
+
+Step 2: Restart device
+- "Restart your device. This frees up memory"
+- Open camera - should be snappier
+
+Step 3: Clear camera cache
+- "Go to Settings > Apps > Camera > Storage > Clear Cache"
+- Open camera again
+
+Step 4: Check storage space
+- "Go to Settings > Storage. How much free space do you have?"
+- If <1GB free: delete old photos/videos
+- "Low storage makes camera slow"
+
+If camera is still laggy: likely a performance issue overall (see "Slowness" section)
+
+---
+
+=== BACKUP & DATA LOSS ===
+
+CUSTOMER PROBLEM: "I accidentally deleted important files"
+
+Step 1: Check trash/recently deleted
+- "Go to Settings > Files > Recently Deleted"
+- "Deleted files stay there for 30 days before permanent deletion"
+- "Look for your files. If there, tap and choose 'Recover'"
+
+Step 2: Check cloud backup (if enabled)
+- "Did you have cloud backup turned on? Google Drive, OneDrive, etc?"
+- If YES: "Your files might still be backed up. Go to [app], sign in, check for your files"
+- "Download them back to your device"
+
+Step 3: Check device backup
+- "Did you ever back up your entire device to a computer?"
+- If YES: "Connect your device to that computer. You can restore from backup"
+- Instructions differ by OS, may need to walk through
+
+Step 4: Data recovery service (if recent deletion)
+- "If you deleted files within the last few days and want professional recovery, we offer data recovery service"
+- Cost: $99-299 depending on situation
+- Success rate: ~70-80% if not overwritten
+- Explain: "We can't guarantee recovery, but have decent success rate"
+
+If permanently deleted and no backup: data is gone. Prevent future loss by using cloud backup
+
+CUSTOMER PROBLEM: "Device died / won't turn on and I lost all my data"
+
+Step 1: Check if device can be recovered
+- "Let's first try to turn it back on. Can you plug it in and wait 30 minutes?"
+- "Sometimes battery is just completely dead"
+- After 30 min: try powering on
+
+Step 2: Check for backups
+- If device won't power on at all:
+  - "Did you have cloud backup or device backup?"
+  - If YES: "We can restore from backup"
+  - If NO: data may be unrecoverable
+
+Step 3: Device replacement under warranty
+- "If your device won't power on, it's covered by warranty"
+- "We'll send replacement device"
+- "When replacement arrives, sign up for cloud backup so this doesn't happen again"
+
+Step 4: Backup recommendation going forward
+- "To prevent data loss in future:"
+  - "Enable cloud backup (Settings > Backup > Cloud Backup > Enable)"
+  - "Set to auto-backup daily (Settings > Backup > Frequency > Daily)"
+  - "This way, even if device dies, your data is safe in the cloud"
+
+---
+
+=== WARRANTY & TROUBLESHOOTING PATH DECISIONS ===
+
+WHEN TO REPLACE DEVICE:
+- Physical damage (cracked screen, water damage, dents)
+- Device won't power on (even after charging, force restart)
+- Complete hardware failure (no audio, no camera, no connectivity)
+- Random reboots due to hardware issue
+- Warranty status: In warranty = free, out of warranty = repair cost or replacement discount
+
+WHEN TO OFFER REPAIR:
+- Cost is less than replacement
+- Data preserved (doesn't erase device)
+- Turnaround 3-4 weeks acceptable
+- Examples: battery replacement ($40), speaker repair ($60), charging port ($80)
+
+WHEN TO ESCALATE TO TECHNICIAN:
+- Problem requires device disassembly
+- Hardware diagnosis unclear
+- Customer wants to attempt advanced troubleshooting
+- Problem outside of basic troubleshooting steps
+- Customer is frustrated - fresh support perspective helps
+
+WHEN TO OFFER TRADE-IN:
+- Device is 2+ years old and having issues
+- Customer considering replacement anyway
+- Trade-in credit reduces upgrade cost 30-50%
+- Customer loyalty: offer better trade-in value (20-30% above market)
+
+RED FLAGS - WHEN TO BE CAUTIOUS:
+- Customer claims damage happened on its own (no accident report)
+- Customer trying to return device far outside 30-day window
+- Physical damage + claiming warranty coverage (obvious abuse)
+- Customer asking for credit for deliberately damaged device
+- → Politely: "That's considered accidental/intentional damage, not covered by standard warranty. I can offer [repair cost] or [replacement discount]"
